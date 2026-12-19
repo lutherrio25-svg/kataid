@@ -4,7 +4,7 @@
 
 | Aspek | Nilai |
 |---|---|
-| Arti terverifikasi | **159.583** [6 bahasa: ch 22.518 · en 20.314 · in 30.131 · ja 27.470 · ko 18.463 · ru 40.687] |
+| Arti terverifikasi | **159.584** [6 bahasa: ch 22.518 · en 20.314 · in 30.131 · ja 27.470 · ko 18.464 · ru 40.687] |
 | Sifat | **makna tunggal** (kata ganda 0 — gerbang P3) |
 | Invarian | **07 ⊆ 01** (07-di-luar-01 = 0 — gerbang P1) |
 

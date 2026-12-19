@@ -244,7 +244,10 @@ def _ko(token, ada):
         sisa = token
         while sisa:
             for surf, hlp in _KUPAS_KO:
-                if sisa.endswith(surf) and len(sisa) > len(surf) + 1:
+                # [2026-12-20] sisakan >=1 huruf [dulu >=2: '먹는다' tak bisa
+                # kupas '는다'/'는' -> lemma basi '먹는da' tak pernah kena
+                # bank '먹다'/'먹' -> OOV ko bocor mentah ke output]
+                if sisa.endswith(surf) and len(sisa) > len(surf):
                     if hlp:
                         bantu.append(hlp)
                     sisa = sisa[:-len(surf)]
@@ -254,8 +257,13 @@ def _ko(token, ada):
         stem = sisa
     if not stem:
         stem = token
-    lemma = stem + "다" if pos == "kata kerja" and not stem.endswith("다") \
-        else stem
+    if pos == "kata kerja" and not stem.endswith("다"):
+        # bentuk dasar ko = stem+다; validasi di BANK dulu [anti over-stemming]:
+        # '집은' jangan jadi '집da' bila bank cuma punya '집'
+        kand = stem + "다"
+        lemma = kand if (not ada or ada(kand) or not ada(stem)) else stem
+    else:
+        lemma = stem
     return _hasil(token, lemma or token, pos,
                   " ".join(_urut_prefix(bantu)), "")
 

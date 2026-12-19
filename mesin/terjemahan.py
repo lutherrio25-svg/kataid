@@ -1278,6 +1278,53 @@ def _kata_indonesia(teks):
     return any(x in _FREK_IND for x in str(teks).lower().split())
 
 
+def _token_arti(kode, t):
+    """Arti per-kata dr bank 07 [bentuk penuh -> lemmatisasi OOV]."""
+    bank = muat(kode)[0]
+    kk = _kunci(kode, t)
+    isi = bank.get(kk)
+    if isi and isi[1] and isi[1] != "\u2014":
+        return _bersih_kandidat(isi[1]) or ""
+    try:
+        try:
+            from .lemmatizer import lemmatize_token
+        except ImportError:
+            from lemmatizer import lemmatize_token
+        ada = lambda c: bank.get(_kunci(kode, c), ("", ""))[1] not in ("", "\u2014")
+        dl = lemmatize_token(t, kode, ada)
+        ar = bank.get(_kunci(kode, dl.get("lemma") or ""), ("", ""))[1]
+        if ar and ar != "\u2014":
+            return _bersih_kandidat(ar) or ""
+    except Exception:
+        return ""
+    return ""
+
+
+def _unit_didukung(kode, toks, i, L, opsi_unit):
+    """[2026-12-20] Unit frasa multi-token SAH bila padanannya masih MEMUAT
+    arti token TERAKHIR cakupan. '너는 사과를' -> 'kamu suka' membuang objek
+    'apel' [tertelan tanpa jejak] -> tolak, jatuh ke jalur per kata.
+    Token tanpa arti sendiri [partikel/bantu] -> lolos [vacuous]."""
+    if L < 2:
+        return True
+    t = toks[i + L - 1]
+    if not t or not re.search(r"\w", str(t)):
+        return True
+    ar = _token_arti(kode, t)
+    if not ar:
+        return True
+    p = " ".join(str(x) for x in opsi_unit if x).lower()
+    if not p:
+        return False
+    for a in ar.split(","):
+        a = a.strip().lower()
+        if not a or a == "\u2014":
+            continue
+        if re.search(r"(?<!\w)" + re.escape(a) + r"(?!\w)", p):
+            return True
+    return False
+
+
 def _cari_unit(kode, toks, i):
     """LOOKUP FRASA-UNIT [gelombang L]: gabungan 2-4 token BERURUTAN dicari
     dulu SEBELUM jalur per kata — bentuk segmen ['\u0e42\u0e17\u0e23'+'\u0e2b\u0e32' -> '\u0e42\u0e17\u0e23\u0e2b\u0e32']
@@ -2898,6 +2945,32 @@ def _nbest(kata, titik, beam=24, atas=5):
     return [[tuple(x) for x in c] for c in kandidat[:atas]]
 
 
+_KONKAT_FRASA = {}
+
+
+def _konkat_frasa(kode, frasa, bel):
+    """Peta TEKS TANPA SPASI -> padanan frasa [aksara tanpa batas kata].
+    Kunci frasa disimpan per segmen ['这 本书'] sedangkan tokenizer bisa
+    menggabung ['这本书'] — konkat menyamakan keduanya [idempoten, cache]."""
+    if kode in _KONKAT_FRASA:
+        return _KONKAT_FRASA[kode]
+    peta = {}
+    for sumber in (frasa or {}, bel or {}):
+        for k, v in sumber.items():
+            kunci = ("".join(k) if isinstance(k, (tuple, list))
+                     else str(k).replace(" ", ""))
+            if not kunci:
+                continue
+            daftar = list(v) if isinstance(v, (list, tuple)) else [v]
+            kolam = peta.setdefault(kunci, [])
+            for a in daftar:
+                a = str(a)
+                if a and a not in kolam:
+                    kolam.append(a)
+    _KONKAT_FRASA[kode] = peta
+    return peta
+
+
 def _opsi_frasa(kode, toks, target="id"):
     """Semua padanan frasa utk SEMUA rentang token (posisi, panjang) — bahan
     beam segmentasi tahap-2. Kunci & filter identik jalur longest-match
@@ -2912,6 +2985,7 @@ def _opsi_frasa(kode, toks, target="id"):
              or kode not in ("id", "en"))
     n = len(toks)
     hasil = {}
+    konkat = None
     for i in range(n):
         for L in range(1, n - i + 1):
             alts = []
@@ -2924,6 +2998,17 @@ def _opsi_frasa(kode, toks, target="id"):
                 kk2 = " ".join(_kunci(kode, x) for x in toks[i:i + L])
                 if bel.get(kk2):
                     alts += list(bel[kk2])
+            if not alts:
+                # [2026-12-20] padanan LINTAS-TOKEN: aksara tanpa spasi bisa
+                # digabung tokenizer ['这本书'] padahal kunci frasa disimpan
+                # per segmen ['这','本书'] -> cari juga pada TEKS TANPA SPASI
+                # [konkat] supaya padanan sah tetap ada utk beam.
+                teks_span = "".join(toks[i:i + L])
+                if not teks_span.isascii():
+                    if konkat is None:
+                        konkat = _konkat_frasa(kode, frasa, bel)
+                    alts = list(konkat.get(
+                        "".join(_kunci(kode, x) for x in toks[i:i + L]), ()))
             unik = []
             for a in alts:
                 a = str(a)
@@ -2934,9 +3019,28 @@ def _opsi_frasa(kode, toks, target="id"):
             # menawarkan fragmen tak-terjemahkan ke output Latin
             unik = [a for a in unik
                     if not any(c.isalpha() and not c.isascii() for c in a)]
+            # [2026-12-20] padanan unit wajib MEMUAT arti token terakhir
+            # cakupan — '너는 사과를' -> 'kamu suka' membuang objek 'apel'
+            # [tertelan] -> buang opsi, jalur per kata menang.
+            if unik and not _unit_didukung(kode, toks, i, L, unik):
+                unik = []
             if unik:
                 unik.sort(key=lambda c: -_FREK_IND.get(c.lower(), 0) if _FREK_IND else 0)
-                hasil[(i, L)] = unik[:4]
+                # [2026-12-19] 1 alternatif per rentang: beam LM terlalu menyukai
+                # varian bertele-tele ['aku benar benar berterima kasih'] —
+                # padanan pertama (urutan data = lazim) cukup, beam tetap
+                # memilih LINTAS rentang.
+                hasil[(i, L)] = unik[:1]
+    if hasil:
+        # [2026-12-20] LONGEST-MATCH: per posisi hanya span TERPANJANG yg
+        # punya opsi — rentang bertumpuk ['thank' / 'thank you' / 'thank you
+        # very'] membuat beam menggabung padanan saling menimpa
+        # ['terima kasih' + 'benar berterima'] utk 'thank you very much'.
+        pan_max = {}
+        for (i, L) in hasil:
+            pan_max[i] = max(pan_max.get(i, 0), L)
+        hasil = {(i, L): v for (i, L), v in hasil.items()
+                 if L == pan_max[i]}
     return hasil
 
 
@@ -2978,11 +3082,15 @@ def _beam_frasa(kode, toks, kata, jejak, target="id", lebar=None, atas=5):
         maju = []
         for _, slots in kandidat:
             daftar = []
-            for L, alts in mulai.get(pos, ()):
+            opsi_pos = mulai.get(pos, ())          # urut panjang besar dulu
+            pan_frasa = opsi_pos[0][0] if opsi_pos else 0
+            for L, alts in opsi_pos:
                 for alt in alts:
                     daftar.append((L, [(_gol_frasa(alt), alt, pos, pos + L)]))
             if pos in unit:
                 pan, sl = unit[pos]
+                # baseline SELALU ikut [longest-match di _opsi_frasa sudah
+                # membuang rentang bertumpuk; pemenang tetap max _skor_seq]
                 daftar.append((pan, list(sl)))
             # token di dalam unit dasar multi-kata TANPA padanan frasa = jalan
             # buntu [dead end] — JANGAN pernah bocorkan teks sumber mentah ke
@@ -3230,17 +3338,34 @@ def terjemahkan(teks: str, kode: str, target: str = "id", gaya: str = None) -> s
                     if kk in frasa:
                         cocok = (L, frasa[kk])
                         break
-            if not cocok:
-                cocok = _cari_unit(kode, toks, i)   # frasa-unit 2-3 token [gelombang L]
-            if not cocok:
-                bel = _FRASA_BELAJAR(kode)
-                if bel:
-                    mb = max((len(k.split()) for k in bel), default=1)
-                    for L in range(min(mb, len(toks) - i), 0, -1):
-                        kk2 = " ".join(_kunci(kode, x) for x in toks[i:i + L])
-                        if kk2 in bel:
-                            cocok = (L, bel[kk2])
-                            break
+            # [2026-12-20] LONGEST-MATCH LINTAS SUMBER: jalur frasa tutup-
+            #kelas dulu BUKAN berarti terpanjang — 'thank you' [2, FRASA]
+            # menaungi 'thank you very much' [4, frasa belajar] -> unit
+            # bertumpuk ['terima kasih' + 'benar berterima']. Bandingkan L
+            # ketiga sumber, ambil yang TERPANJANG per posisi.
+            # Guard: unit panjang hanya MENAUNGI padanan frasa MULTI-TOKEN
+            # ['thank you' 2 -> 'thank you very much' 4]; kata tunggal yang
+            # sudah punya padanan tak boleh ditelan unit belajar
+            # ['너는' 1 + '사과를' -> unit '너는 사과를'='kamu suka' = salah].
+            boleh_naung = cocok is None or cocok[0] >= 2
+            dari_unit = False              # True bila cocok dr jalur unit [bkn FRASA]
+            u2 = _cari_unit(kode, toks, i)   # bank 07 > frasa belajar > kamus-luar
+            if u2 and (cocok is None or (boleh_naung and u2[0] > cocok[0])):
+                cocok, dari_unit = u2, True
+                boleh_naung = cocok[0] >= 2
+            bel = _FRASA_BELAJAR(kode)
+            if bel:
+                mb = max((len(k.split()) for k in bel), default=1)
+                for L in range(min(mb, len(toks) - i), 0, -1):
+                    kk2 = " ".join(_kunci(kode, x) for x in toks[i:i + L])
+                    if kk2 in bel:
+                        if cocok is None or (boleh_naung and L > cocok[0]):
+                            cocok, dari_unit = (L, bel[kk2]), True
+                        break
+            if cocok and dari_unit and cocok[0] >= 2:
+                _op_unit = cocok[1] if isinstance(cocok[1], (list, tuple)) else [cocok[1]]
+                if not _unit_didukung(kode, toks, i, cocok[0], _op_unit):
+                    cocok = None           # unit menelan token terakhir -> jalur kata
             if cocok:
                 # TAHAP-2 dekoder: pilih varian padanan lewat KONTEKS LM
                 # trigram [_rank_kand], dgn frekuensi sbg dasar [P1 FREK] —

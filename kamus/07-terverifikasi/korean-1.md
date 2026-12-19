@@ -18467,3 +18467,4 @@
 | 18461 | 힘 | him | kekuatan | 401 |
 | 18462 | 힘들다 | himdeulda | sukar | 999999 |
 | 18463 | 힘줄 | himjul | tendon | 19857 |
+| 18464 | 먹 | meok | makan | 999999 |
