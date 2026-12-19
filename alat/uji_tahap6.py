@@ -32,12 +32,12 @@ for a, b, harap in P1:
         gagal.append(("P1", a + "/" + b, pilih, harap))
 
 # ---- P2 KUNCI GANDA [statistik + bank] ----
-# ambil kata ms dgn pilihan statistik yang kebetulan ada di bank -> keluaran
+# ambil kata ru dgn pilihan statistik yang kebetulan ada di bank -> keluaran
 # harus pilihan itu ATAU arti bank, bukan sinonim acak
 os.environ["TERJEMAH_ONLINE"] = "0"   # uji kunci ganda pada kaskade OFFLINE;
                                       # mutu jawaban daring = sumber eksternal,
                                       # di luar kendali kaskade [fitur terpisah]
-stat = T._STAT("ms") if hasattr(T, "_STAT") else {}
+stat = T._STAT("ru") if hasattr(T, "_STAT") else {}
 import json as _json
 _sin = {}
 _psin = os.path.join(R, "kamus", "04-tata-bahasa", "sinonim-indonesian.json")
@@ -47,12 +47,12 @@ kunci_uji = 0
 for w, picks in list(stat.items())[:40]:
     # hanya kata yang PUNYA data offline [tanpa data = jalur daring, di luar
     # cakupan kunci ganda]
-    _b, _l, _k, _p, _po, _pi = T.muat("ms")
+    _b, _l, _k, _p, _po, _pi = T.muat("ru")
     if not (_k.get(w) or _p.get(w) or _b.get(w)):
         continue
     kunci_uji += 1
     tot[1] += 1
-    out = T.terjemahkan(w, "ms").lower()
+    out = T.terjemahkan(w, "ru").lower()
     # sah: kata itu sendiri · pilihan statistik · arti bank · sinonim resmi
     sah = {w.lower(), (picks[0].lower() if picks else "")}
     for s in _sin.get(w.lower(), [])[:3]:
@@ -60,13 +60,13 @@ for w, picks in list(stat.items())[:40]:
     for kunci, daftar in _sin.items():          # peta balik [sinonim searah]
         if w.lower() in [x.lower() for x in daftar]:
             sah.add(kunci.lower())
-    b = T.muat("ms")[0]
+    b = T.muat("ru")[0]
     ar = b.get(w, ("", ""))[1]
     if ar and ar != "—":
         for a in ar.split(",")[:2]:
             sah.add(a.strip().lower())
     # kandidat stream = tier resmi hierarki [juga sah]
-    _kand = T.muat("ms")[2]
+    _kand = T.muat("ru")[2]
     for c in _kand.get(w, [])[:3]:
         sah.add(c.strip().lower())
     SETARA = {"baki": ["bak"], "ambilkan": ["ambil"], "anaknya": ["anak"],

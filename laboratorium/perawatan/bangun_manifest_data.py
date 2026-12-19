@@ -10,9 +10,7 @@ import io, os, re, json, glob, datetime
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(R, "mesin", "manifest_data.json")
 KODE_FILE = {"id": "indonesian", "en": "english", "ja": "japanese", "ko": "korean",
-             "zh": "chinese", "th": "thai", "ms": "malay", "tl": "tagalog",
-             "vi": "vietnamese", "ru": "russian", "km": "khmer", "lo": "lao",
-             "my": "burmese", "tet": "tetum"}
+             "zh": "chinese", "ru": "russian"}
 # pola per bahasa: {nama} = nama file penuh · {kode} = kode 2 huruf
 POLA_BAHASA = [
  "kamus/07-terverifikasi/{nama}-*.md",

@@ -4,12 +4,12 @@
 
 | Aspek | Nilai |
 |---|---|
-| Kalimat | **3.612** (14 file bahasa) |
-| Kepatuhan | taat **pola hukum** (hukum pola 14 bahasa) |
+| Kalimat | **34.333** (6 file bahasa) |
+| Kepatuhan | taat **pola hukum** (hukum pola 6 bahasa) |
 | Contoh pola turunan mesin | 140 di antaranya |
 
 ## Sumber & bukti
-- Referensi pola: hukum pola 14 bahasa (audit `laboratorium/audit/audit_pola_02.py` — semua taat).
+- Referensi pola: hukum pola 6 bahasa (audit `laboratorium/audit/audit_pola_02.py` — semua taat).
 - Gerbang: `alat/uji_tahap3.py` ✅ · `alat/uji_tahap5.py` ✅ (2026-12-17).
 
 ## Aturan

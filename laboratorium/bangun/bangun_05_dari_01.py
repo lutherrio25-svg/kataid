@@ -14,8 +14,7 @@ melihat SELURUH kosakata, bukan sebagian. Idempoten: tulis ulang penuh."""
 import io, os, re
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ROW = re.compile(r"^\| \d+ \| ([^|]+) \| (\d+) \|$")
-NAMA = ["burmese","chinese","english","indonesian","japanese","khmer","korean",
-        "lao","malay","russian","tagalog","tetum","thai","vietnamese"]
+NAMA = ["chinese","english","indonesian","japanese","korean","russian"]
 
 tot = t1 = t2 = t3 = 0
 for nama in NAMA:

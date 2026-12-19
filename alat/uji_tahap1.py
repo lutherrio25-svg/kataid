@@ -1,8 +1,7 @@
 # -*- coding: utf-8 -*-
 """UJI TAHAP 1 [normalisasi karakter / lapisan 00]: baterai 3 properti.
   P1 SKRIP — kelas Unicode huruf/angka/simbol terdeteksi benar per aksara
-  P2 NORMALISASI — NFC/NFD stabil · Latin+diakritik UTUH [vi/ms/tl tak boleh
-     kehilangan tanda] · tanda Mn bahasa beraksara [th/km/lo/my] tak tercecer
+  P2 NORMALISASI — NFC/NFD stabil · Latin+diakritik UTUH · diakritik tak boleh kehilangan tanda
   P3 ROMANISASI — non-Latin -> Latin; Latin/Кiril dasar -> IDENTIK [bukan
      dialihaksarakan dua kali]
 Cepat: memakai romanisasi.py langsung + unicodedata, tanpa muat bank."""
@@ -21,8 +20,8 @@ gagal = []
 KASUS = [
  ("Huruf Latin", "A", "Lu"), ("Huruf Latin kecil", "z", "Ll"),
  ("Han", "漢", "Lo"), ("Kana", "あ", "Lo"), ("Hangul", "한", "Lo"),
- ("Kiril", "Ж", "Lu"), ("Thai", "ก", "Lo"), ("Khmer", "ក", "Lo"),
- ("Lao", "ກ", "Lo"), ("Burma", "က", "Lo"),
+ ("Kiril", "Ж", "Lu"), 
+ 
  ("Angka Arab", "٣", "Nd"), ("Angka Romawi", "Ⅷ", "Nl"),
  ("Tanda baca", ";", "Po"), ("Simbol", "©", "So"),
  ("Diakritik menempel", "\u0301", "Mn"), ("Spasi", " ", "Zs"),
@@ -37,14 +36,14 @@ for nama, ch, harap in KASUS:
 
 # ---- P2 normalisasi ----
 NFD_KASUS = [
- ("vi diakritik", "nước"),
- ("vi nfd", "nước"),
- ("tl diakritik", "paaralan"),
+ 
+ 
+ 
  ("id diakritik", "café"),
- ("th tanda vokal", "น้ำ"),
- ("km tanda vokal", "ខ្ញុំ"),
- ("my tanda", "မြန်မာ"),
- ("lo tanda", "ນ້ຳ"),
+ 
+ 
+ 
+ 
  ("ru stres", "вы́пить"),
 ]
 for nama, s in NFD_KASUS:
@@ -72,10 +71,10 @@ for nama, s in NFD_KASUS:
 # ---- P3 romanisasi ----
 ROM_KASUS = [
  ("ja", "東京", True), ("zh", "北京", True), ("ko", "서울", True),
- ("th", "กรุงเทพ", True), ("km", "ភ្នំពេញ", True), ("lo", "ວຽງຈັນ", True),
- ("my", "ရန်ကုန်", True), ("ru", "Москва", True),
- ("vi latin", "Hà Nội", False), ("id latin", "café", False),
- ("en latin", "café", False), ("tl latin", "Cebú", False),
+ 
+ ("ru", "Москва", True),
+ ("id latin", "café", False),
+ ("en latin", "café", False), 
 ]
 for nama, s, harus_nonlatin in ROM_KASUS:
     tot3 += 1

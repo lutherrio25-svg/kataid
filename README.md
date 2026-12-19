@@ -1,10 +1,10 @@
-# KATAID — Kamus, terjemahan & romanisasi offline TANPA LLM · 14 bahasa
+# KATAID — Kamus, terjemahan & romanisasi offline TANPA LLM · 6 bahasa
 
-![Lisensi](https://img.shields.io/badge/lisensi-Apache--2.0-blue) ![Rilis](https://img.shields.io/badge/rilis-v1.0.0-brightgreen) ![Bahasa](https://img.shields.io/badge/bahasa-14-orange) ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![Ukuran data](https://img.shields.io/badge/ukuran%20data-lite-lightgrey)
+![Lisensi](https://img.shields.io/badge/lisensi-Apache--2.0-blue) ![Rilis](https://img.shields.io/badge/rilis-v1.0.0-brightgreen) ![Bahasa](https://img.shields.io/badge/bahasa-6-orange) ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![Ukuran data](https://img.shields.io/badge/ukuran%20data-lite-lightgrey)
 
 [English README](README-EN.md) · [Demo interaktif (halaman statis)](docs/demo.html)
 
-Mesin terjemahan deterministik 14 bahasa (**id · en · ja · zh · ko · ru · th · vi · tl · ms · km · lo · my · tet**) yang berjalan **sepenuhnya offline tanpa LLM dan tanpa jaringan** — kaskade lookup kamus berlapis, aturan tata bahasa, dan model ngram kelancaran. Satu-satunya "otak" adalah data yang dikurasi di 8 lapisan kamus, bukan model statistik raksasa.
+Mesin terjemahan deterministik 6 bahasa (**id · en · ja · zh · ko · ru**) yang berjalan **sepenuhnya offline tanpa LLM dan tanpa jaringan** — kaskade lookup kamus berlapis, aturan tata bahasa, dan model ngram kelancaran. Satu-satunya "otak" adalah data yang dikurasi di 8 lapisan kamus, bukan model statistik raksasa.
 
 > Target produk: *"akurasi terjemahan mesin kita harus lebih tinggi dari standar LLM biasa, minimal kita 1 tingkat lebih baik terjemahannya daripada Google Translate"* — patokan paritas Google = **0,641** (bench Tatoeba 8 bahasa).
 
@@ -12,14 +12,14 @@ Mesin terjemahan deterministik 14 bahasa (**id · en · ja · zh · ko · ru · 
 
 | Metrik | Nilai |
 |---|---|
-| Kata (`01-kata`) | **4.660.913** (terurut T1 **140.000** > T2 **322.506** > T3 **4.198.407**) |
-| Arti terverifikasi (`07`) | **217.177** makna tunggal (07⊆01) |
-| Kalimat (`02`) | **96.233** (taat pola hukum) |
-| Baris kandidat mesin (`03`) | **7.518.555** jsonl + **307.794** baris kandidat md (glosa·WSD·frasa) |
+| Kata (`01-kata`) | **4.000.381** (terurut T1 **91.482** > T2 **195.220** > T3 **3.713.679**) |
+| Arti terverifikasi (`07`) | **159.583** makna tunggal (07⊆01) |
+| Kalimat (`02`) | **34.333** (taat pola hukum) |
+| Baris kandidat mesin (`03`) | **6.358.970** jsonl + **299.983** baris kandidat md (glosa·WSD·frasa) |
 | Label + POS (`04`) | **1.008.594** label + **1.636.583** POS (ja label **641.232**) |
-| Inventaris frekuensi (`05`) | **4.530.714** (sinkron 01) |
-| Ngram kelancaran (`06`) | unigram **209.427** + bigram **238.733** + trigram **1.022.398** · kosakata-01 **4.530.714** (sinkron 01) |
-| Bench (834 pasangan Tatoeba) | **0,540 / 0,523 / 0,159** (8 bahasa · **BLEU 7,6** · chrF 39,2 — penghalus kalimat ON) · 12 bahasa `--semua` **0,463 / 0,420 / 0,141** |
+| Inventaris frekuensi (`05`) | **4.000.381** (sinkron 01) |
+| Ngram kelancaran (`06`) | unigram **209.427** + bigram **238.733** + trigram **1.022.398** · kosakata-01 **4.000.381** (sinkron 01) |
+| Bench utama — 5 sumber (ja·zh·ko·ru·en → id, Tatoeba ber-ID) | **0,572 / 0,589 / 0,341 / 0,040** (recall / precision / bigram / cocok-persis · 500 pasangan · TERJEMAH_ONLINE=0 · baseline set 6 bahasa 2026-12-19) |
 | Cold-start mesin | **4,17 dtk** (bundle baca-cepat `KATAID_CEPAT`) — sebelumnya 24,7 dtk |
 | Gerbang uji | **8** (`uji_tahap1`–`7` + e2e) — **SEMUA HIJAU** |
 | Bukti penutur (Tatoeba) | **57.150** · lirik domain **204** |
@@ -28,11 +28,11 @@ Mesin terjemahan deterministik 14 bahasa (**id · en · ja · zh · ko · ru · 
 
 | Lapisan | Peran | Isi kunci |
 |---|---|---|
-| `00-karakter` | Normalisasi & inventaris karakter dunia (UCD 18.0.0 + CLDR) | tabel karakter 14 bahasa |
+| `00-karakter` | Normalisasi & inventaris karakter dunia (UCD 18.0.0 + CLDR) | tabel karakter 6 bahasa |
 | `01-kata` | **Induk leksikon** — sumber kebenaran "kata apa yang ada" + frekuensi | 4,66 juta kata, dedupe nkey global |
-| `02-kalimat` | Pola sintaksis + contoh kalimat nyata (JMdict, ALT, Tatoeba) | 96.233 kalimat |
-| `03-arti-dan-bukti` | Kandidat glosa, bukti padanan, frasa 2–4 gram, WSD kolokasi | 7,5 juta baris kandidat |
-| `04-tata-bahasa` | POS (golongan kata) + label-shield nama diri/toponim | 1,6 jt POS · 1 jt label |
+| `02-kalimat` | Pola sintaksis + contoh kalimat nyata (JMdict, ALT, Tatoeba) | 34.333 kalimat |
+| `03-arti-dan-bukti` | Kandidat glosa, bukti padanan, frasa 2–4 gram, WSD kolokasi | 6,7 juta baris kandidat |
+| `04-tata-bahasa` | POS (golongan kata) + label-shield nama diri/toponim | 1.406.350 POS · 963.600 label |
 | `05-perluasan-frekuensi` | Tier frekuensi T1/T2/T3 (sinkron persis dengan 01) | prioritas lookup mesin |
 | `06-kelancaran` | Model ngram kelancaran (baku & santai) + indeks OOV O(1) | uni 209rb · bi 239rb · tri 1,02 jt |
 | `07-terverifikasi` | **Satu-satunya rumah arti** — makna tunggal terkurasi | 217.177 entri (07⊆01 dijaga gerbang) |
@@ -41,7 +41,7 @@ Aturan integritas dijaga otomatis oleh gerbang: **07⊆01** (tak ada arti tanpa 
 
 ## Cara kerja mesin (tanpa LLM)
 
-Kaskade deterministik per kalimat: **label-shield** (nama diri tak diterjemahkan) → **frasa-unit 2–4 gram** → **lematisasi 15 bahasa** → **pemilihan arti** (WSD kolokasi PMI · `_paling_lazim` · `_rank_kand` trigram) → **reorder 8 pola kalimat baku Indonesia** (S-P · S-P-O · … · S-P-O-Pel-K, K selalu akhir) → **beam ja/ko** + bonus `_skor_seq` → **romanisasi** multi-skrip. Semua keputusan berasal dari data kamus, bukan model generatif.
+Kaskade deterministik per kalimat: **label-shield** (nama diri tak diterjemahkan) → **frasa-unit 2–4 gram** → **lematisasi 6 bahasa** → **pemilihan arti** (WSD kolokasi PMI · `_paling_lazim` · `_rank_kand` trigram) → **reorder 8 pola kalimat baku Indonesia** (S-P · S-P-O · … · S-P-O-Pel-K, K selalu akhir) → **beam ja/ko** + bonus `_skor_seq` → **romanisasi** multi-skrip. Semua keputusan berasal dari data kamus, bukan model generatif.
 
 ## Fitur
 
@@ -57,11 +57,11 @@ Kaskade deterministik per kalimat: **label-shield** (nama diri tak diterjemahkan
 |---|---|
 | `kamus/` | 8 lapisan data (00-karakter … 07-terverifikasi) |
 | `mesin/` | inti mesin: `romanisasi.py` · `terjemahan.py` · `rephrase.py` · `gaya_santai.py` · `common.py` |
-| `runner/` | 11 runner bahasa (ja ko zh ru th vi tl km lo my tet) |
+| `runner/` | 4 runner bahasa (ja ko zh ru) |
 | `alat/` | gerbang uji & bench: `uji_tahap1-7.py` · `uji_e2e.py` · `uji_terjemahan.py` |
 | `laboratorium/` | panen sumber, builder lapisan, audit, korpus |
 | `perawatan/` | perawatan repo: `kompilasi_cepat.py` · `kemas_rilis.py` · `bangun_manifest.py` · `sinkron_audit_lapisan.py` |
-| `run_all.py` | entry utama (12 bahasa sumber; 2 lainnya = pivot id & en) |
+| `run_all.py` | entry utama (4 bahasa sumber; 2 lainnya = pivot id & en) |
 
 ## Cara pakai
 
@@ -82,9 +82,9 @@ translate('ここって、いつも寒いね。', 'ja', 'id', gaya='santai')   #
 
 ```bash
 # bench terjemahan offline (834 pasangan Tatoeba ber-ID)
-TERJEMAH_ONLINE=0 python alat/uji_terjemahan.py            # 8 bahasa
-TERJEMAH_ONLINE=0 python alat/uji_terjemahan.py --semua    # 12 bahasa
-TERJEMAH_ONLINE=0 python alat/uji_terjemahan.py --gaya santai
+TERJEMAH_ONLINE=0 python alat/uji_terjemahan.py       # bench 5 sumber (ja·zh·ko·ru·en → id)
+TERJEMAH_ONLINE=0 python alat/uji_terjemahan.py       # bench 5 sumber (ja·zh·ko·ru·en → id)
+TERJEMAH_ONLINE=0 python alat/uji_terjemahan.py       # bench 5 sumber (ja·zh·ko·ru·en → id)
 
 # 8 gerbang uji (tahap 1-7 + e2e) — wajib hijau sebelum commit
 python run_all.py --uji        # atau python alat/uji_tahapN.py per tahap
@@ -104,11 +104,11 @@ pip install "git+https://github.com/lutherrio25-svg/kataid.git"
 | Gerbang | Kontrak |
 |---|---|
 | `uji_tahap1` | karakter & normalisasi |
-| `uji_tahap2` | kontrak 14/14 |
+| `uji_tahap2` | kontrak 6/6 |
 | `uji_tahap3` | **P1 ≥53 gol** · **P2 ≥183 K-akhir (3σ)** · **P3 = 120/120 partikel** |
 | `uji_tahap4`–`6` | struktur lapisan & sinkron turunan |
 | `uji_tahap7` | P1 07⊆01 · P2 turunan sinkron · P3 kandidat · P4 README = disk |
-| `uji_e2e` | ujung-ke-ujung 8 bahasa |
+| `uji_e2e` | ujung-ke-ujung 6 bahasa |
 
 Bench bukan gerbang (hanya pengukuran) — angka dilaporkan apa adanya, termasuk saat turun.
 
@@ -122,7 +122,7 @@ Bench bukan gerbang (hanya pengukuran) — angka dilaporkan apa adanya, termasuk
 
 ## Status & peta jalan
 
-Aktif · semua gerbang hijau · cakupan T1 per bahasa (10rb kata teratas): en 95,5% · ru 87,3% · **ja 81,5% [tembus 80%]** · th 70,3% · **malay 64,5%** · zh 62,6% · tetum 60,5% · ko 55,4% — target **80%** semua bahasa.
+Aktif · semua gerbang hijau · 6 bahasa (id en ja zh ko ru) · cakupan T1 per bahasa (10rb kata teratas): en 95,5% · ru 87,3% · ja 81,5% · zh 62,6% · ko 55,4% [pasca-pangkas bahasa 14 -> 6, 2026-12-19]
 
 | Berikutnya | Isi |
 |---|---|
@@ -135,6 +135,7 @@ Selesai: Tahap C [distilasi frasa guru] · Tahap E [rilis v1.0.0] — lihat Riwa
 
 | Tanggal | Perubahan |
 |---|---|
+| 2026-12-19 | **Pangkas bahasa 14 -> 6** [id en ja zh ko ru]: data 8 bahasa dihapus [thai vietnamese tagalog malay khmer lao burmese tetum] · 01 4.000.381 kata · 07 159.583 arti · bench BARU 5 sumber 0,572/0,589/0,341/0,040 · semua gerbang 6/6 hijau |
 | 2026-12-19 | **Tier-sort terverifikasi** · daftar 200 kata inti verifikasi-penutur · topics repo · `.gitattributes` · A/B WSD PMI |
 | 2026-12-19 | **RILIS v1.0.0** [github.com/lutherrio25-svg/kataid/releases/tag/v1.0.0]: sterilitas Lite LOLOS [33 berkas, nol pola terlarang] · wheel `kataid` import terbukti · 4 aset [lite 11,4 MB · full 339 MB · SHA256SUMS] |
 | 2026-12-19 | **Tahap C — distilasi OPUS-MT**: 8.421 frasa guru [ja +3.048 · tl +1.774 · ru +1.858 · ko +1.741] · auto-rollback jujur [vi/th/zh dibuang — F1 turun] · bench campuran tipis [recall −0,001 · prec +0,001 · bigram +0,003] |

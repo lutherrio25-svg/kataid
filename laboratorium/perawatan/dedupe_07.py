@@ -12,8 +12,7 @@ def nkey(w):
     return re.sub(r"\s+", " ", unicodedata.normalize("NFC", w))
 ROW = re.compile(r"^\| \d+ \| ([^|]+) \| ([^|]*) \| ([^|]*) \| (\d+) \|$")
 tot0 = tot1 = 0
-for nama in ("burmese","chinese","english","indonesian","japanese","khmer","korean",
-             "lao","malay","russian","tagalog","tetum","thai","vietnamese"):
+for nama in ("chinese","english","indonesian","japanese","korean","russian"):
     rows = {}
     for f in sorted(glob.glob(os.path.join(R, "kamus", "07-terverifikasi", "%s-*.md" % nama))):
         for ln in io.open(f, encoding="utf-8", errors="ignore"):

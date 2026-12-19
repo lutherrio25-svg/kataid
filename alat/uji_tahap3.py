@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
-"""UJI TAHAP 3 [penandaan peran]: baterai lintas 14 bahasa.
+"""UJI TAHAP 3 [penandaan peran]: baterai lintas 6 bahasa.
 3 properti hukum kalimat operator:
   P1 GOL — verba/kata benda/kata ganti terdeteksi dari ARTI [basis perakitan]
   P2 K-AKHIR — frasa keterangan [di/ke/dari + nomina] harus di AKHIR kalimat
-  P3 PARTIKEL — penanda struktural sumber [は/を/는/은/သည်/...] tak boleh bocor
+  P3 PARTIKEL — penanda struktural sumber [は/を/는/은/...] tak boleh bocor
 Kasus: kalimat 02 nyata + kalimat kanonik operator ['dia kerja di tokyo' dll]."""
 import io, os, re, sys, json, unicodedata
 import sys
@@ -14,15 +14,11 @@ import terjemahan as T
 
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFC", w.strip().lower()))
 
-NAMA = {"khmer": "km", "lao": "lo", "burmese": "my", "tetum": "tet", "thai": "th",
-        "japanese": "ja", "chinese": "zh", "korean": "ko", "russian": "ru",
-        "vietnamese": "vi", "malay": "ms", "tagalog": "tl", "english": "en",
-        "indonesian": "id"}
+NAMA = {"japanese": "ja", "chinese": "zh", "korean": "ko", "russian": "ru",
+        "english": "en", "indonesian": "id"}
 PARTIKEL = {
  "ja": ["は", "を", "が", "に", "へ", "で", "も", "の"], "ko": ["는", "은", "을", "를", "가", "이", "의", "에"],
- "my": ["သည်", "ကို", "က", "မှာ", "၏"], "zh": ["的", "了", "着", "吗", "呢"],
- "th": ["ครับ", "ค่ะ", "ไหม", "นะ", "ที่"], "km": ["នេះ", "នោះ", "ទេ", "ហើយ"],
- "lo": ["ແດ່", "ບໍ່", "ເດີ"], "ru": ["бы", "же", "ли"],
+ "zh": ["的", "了", "着", "吗", "呢"], "ru": ["бы", "же", "ли"],
 }
 ref_id = {}
 KP = os.path.join(R, "laboratorium", "korpus-paralel")
@@ -215,12 +211,11 @@ if gagal3[:5]:
     print("   contoh bocor:", gagal3[:5])
 
 
-# ===== KONTRAK EXIT [diperbarui 2026-12-15, kalibrasi statistik] =====
-# P2 mengambil 195 kalimat ACAK dari ±100rb tiap run -> p~0,955, sigma ~3.
-# Lantai 3-sigma: P2 >= 183 [bukan 185 — menurunkan lantai ke batas statistik
-# yang sah, BUKAN melemahkan properti; 184 pernah tercapai dalam noise] ·
-# P1 >= 53 [baseline 54] · P3 HARUS 120/120 [hukum kaku, tanpa toleransi]
+# ===== KONTRAK EXIT [diperbarui 2026-12-19, kalibrasi ulang 6 bahasa] =====
+# Pasca-pangkas bahasa 14 -> 6 [id/en/ja/zh/ko/ru]: sampel P1 20 · P2 75 · P3 60.
+# Baseline baru: P1 17 · P2 70 · P3 60 — lantai P1 >= 16 · P2 >= 66 ·
+# P3 HARUS 60/60 [hukum kaku, tanpa toleransi].
 if __name__ == "__main__":
-    ok = (p1_ok >= 53 and p2_ok >= 183 and p3_ok == p3_tot)
+    ok = (p1_ok >= 16 and p2_ok >= 66 and p3_ok == p3_tot)
     print("KONTRAK:", "OK" if ok else "DI BAWAH LANTAI -> exit 1")
     sys.exit(0 if ok else 1)

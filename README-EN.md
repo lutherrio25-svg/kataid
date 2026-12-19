@@ -1,10 +1,10 @@
-# KATAID — Offline dictionary, translation & romanization WITHOUT LLM · 14 languages
+# KATAID — Offline dictionary, translation & romanization WITHOUT LLM · 6 languages
 
-![License](https://img.shields.io/badge/license-Apache--2.0-blue) ![Release](https://img.shields.io/badge/release-v1.0.0-brightgreen) ![Languages](https://img.shields.io/badge/languages-14-orange) ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![Data size](https://img.shields.io/badge/data%20size-lite-lightgrey)
+![License](https://img.shields.io/badge/license-Apache--2.0-blue) ![Release](https://img.shields.io/badge/release-v1.0.0-brightgreen) ![Languages](https://img.shields.io/badge/languages-6-orange) ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![Data size](https://img.shields.io/badge/data%20size-lite-lightgrey)
 
 [Bahasa Indonesia](README.md) · [Interactive demo (static page)](docs/demo.html)
 
-A deterministic translation engine for 14 languages (**id · en · ja · zh · ko · ru · th · vi · tl · ms · km · lo · my · tet**) that runs **fully offline with no LLM and no network** — a layered dictionary-lookup cascade, grammar rules, and an n-gram fluency model. The only "brain" is curated data across 8 dictionary layers, not a giant statistical model.
+A deterministic translation engine for 6 languages (**id · en · ja · zh · ko · ru**) that runs **fully offline with no LLM and no network** — a layered dictionary-lookup cascade, grammar rules, and an n-gram fluency model. The only "brain" is curated data across 8 dictionary layers, not a giant statistical model.
 
 > Product target: *"our machine translation accuracy must exceed the average LLM standard — at least one level better than Google Translate"* — the Google-parity benchmark is **0.641** (Tatoeba bench, 8 languages).
 
@@ -12,14 +12,14 @@ A deterministic translation engine for 14 languages (**id · en · ja · zh · k
 
 | Metric | Value |
 |---|---|
-| Words (`01-kata`) | **4,530,714** (tiered T1 **100,210** > T2 **247,018** > T3 **4,183,486**) |
-| Verified senses (`07`) | **217,177** single-sense entries (07⊆01) |
-| Sentences (`02`) | **96,233** |
-| Machine candidate rows (`03`) | **7,518,555** jsonl + **307,794** candidate md rows |
-| Labels + POS (`04`) | **1,008,594** labels + **1,636,583** POS (ja labels **641,232**) |
-| Frequency inventory (`05`) | **4,530,714** (synced with 01) |
+| Words (`01-kata`) | **4.000.381** (tiered T1 **91.482** > T2 **195.220** > T3 **3.713.679**) |
+| Verified senses (`07`) | **159.583** single-sense entries (07⊆01) |
+| Sentences (`02`) | **34.333** |
+| Machine candidate rows (`03`) | **6.358.970** jsonl + **299.983** candidate md rows |
+| Labels + POS (`04`) | **963.600** labels + **1.406.350** POS (ja labels **641.232**) |
+| Frequency inventory (`05`) | **4.000.381** (synced with 01) |
 | Fluency n-grams (`06`) | unigram **209,427** + bigram **238,733** + trigram **1,022,398** |
-| Bench (834 Tatoeba pairs) | **0.540 / 0.517 / 0.168** (8 languages · BLEU 6.0 · chrF 39.3) · 12 languages `--semua` **0.463 / 0.420 / 0.141** |
+| Bench (5 sources ja·zh·ko·ru·en → id, Tatoeba) | **0.572 / 0.589 / 0.341 / 0.040** (recall / precision / bigram / exact-match · 500 pairs · TERJEMAH_ONLINE=0 · new 6-language baseline 2026-12-19) |
 | Cold start | **4.17 s** (fast-read bundle `KATAID_CEPAT`) — previously 24.7 s |
 | Test gates | **8** (`uji_tahap1`–`7` + e2e) — **ALL GREEN** |
 | Speaker evidence (Tatoeba) | **57,150** · domain lyrics **204** |
@@ -28,8 +28,8 @@ A deterministic translation engine for 14 languages (**id · en · ja · zh · k
 
 | Layer | Role | Key contents |
 |---|---|---|
-| `00-karakter` | Normalization & world character inventory (UCD 18.0.0 + CLDR) | character tables for 14 languages |
-| `01-kata` | **Master lexicon** — source of truth for "which words exist" + frequency | 4.53M words, global nkey dedupe |
+| `00-karakter` | Normalization & world character inventory (UCD 18.0.0 + CLDR) | character tables for 6 languages |
+| `01-kata` | **Master lexicon** — source of truth for "which words exist" + frequency | 4.00M words, global nkey dedupe |
 | `02-kalimat` | Syntactic patterns + real example sentences (JMdict, ALT, Tatoeba) | 96,233 sentences |
 | `03-arti-dan-bukti` | Gloss candidates, equivalence evidence, 2–4-gram phrases, WSD collocations | 7.5M candidate rows |
 | `04-tata-bahasa` | POS + label-shield for names/toponyms | 1.6M POS · 1M labels |
@@ -103,7 +103,7 @@ pip install "git+https://github.com/lutherrio25-svg/kataid.git"
 | Gate | Contract |
 |---|---|
 | `uji_tahap1` | characters & normalization |
-| `uji_tahap2` | 14/14 contract |
+| `uji_tahap2` | 6/6 contract |
 | `uji_tahap3` | **P1 ≥53 POS classes** · **P2 ≥183 sentence-final (3σ)** · **P3 = 120/120 particles** |
 | `uji_tahap4`–`6` | layer structure & derived sync |
 | `uji_tahap7` | P1 07⊆01 · P2 derived sync · P3 candidates · P4 README = disk |
@@ -121,7 +121,7 @@ Bench is not a gate (measurement only) — numbers are reported as they are, inc
 
 ## Status & roadmap
 
-Active · all gates green · per-language T1 coverage (top-10k words): en 95.5% · ru 87.3% · **ja 81.5% [passed 80%]** · th 70.3% · **malay 64.5%** · zh 62.6% · tetum 60.5% · ko 55.4% — target **80%** for every language.
+Active · all gates green · 6 languages (id en ja zh ko ru) · per-language T1 coverage (top-10k words): en 95.5% · ru 87.3% · ja 81.5% · zh 62.6% · ko 55.4% [after the 14 -> 6 language cut, 2026-12-19]
 
 | Next | Contents |
 |---|---|

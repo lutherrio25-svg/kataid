@@ -20,8 +20,8 @@ gagal = []
 P1 = [
     ("ru", "абсолютно", "mutlak"),        # kasus nyata: kandidat 'meninggal' dulu menang
     ("ko", "건설하다", "membangun"),        # lemma '건설'->pembangunan dulu menang
-    ("tet", "buka", "membuka"),
-    ("th", "เขา", "dia"),                  # homograf gunung vs dia -> arti bank
+    ("zh", "1/10公升", "desiliter"),        # arti bank menang atas kandidat
+    ("en", "/me", "saya"),                  # arti bank menang
     ("ja", "食べました", "makan"),          # lemma utk bentuk berimbuhan
 ]
 for kode, w, harap in P1:
@@ -35,8 +35,7 @@ for kode, w, harap in P1:
 # ---- P2 TANPA FABRIKASI [fallback jujur] ----
 # kumpulkan arti bank semua bahasa sbg daftar kata sah
 ARTI_SAH = set()
-for nama in ("khmer", "lao", "burmese", "tetum", "thai", "japanese", "chinese",
-             "korean", "russian", "vietnamese", "malay", "tagalog", "english",
+for nama in ("japanese", "chinese", "korean", "russian", "english",
              "indonesian"):
     for f in os.listdir(os.path.join(R, "kamus", "07-terverifikasi")):
         if re.fullmatch(nama + r"-\d+\.md", f):
@@ -48,7 +47,7 @@ for nama in ("khmer", "lao", "burmese", "tetum", "thai", "japanese", "chinese",
                         if a and a != "\u2014":
                             ARTI_SAH.add(a)
 P2 = [
-    ("th", "สมชาย"), ("km", "សុវណ្ណារី"), ("my", "ဇိုင်းမော်"),
+    
     ("ja", "とうきょう"), ("zh", "北京"), ("ru", "Сан-Висенте-де-Тагуа"),
 ]
 for kode, w in P2:
@@ -67,9 +66,9 @@ for kode, w in P2:
 
 # ---- P3 HOMOGRAF ----
 P3 = [
-    ("th", "สมชาย เรียน", "som chai"),   # label nama tanpa arti -> romanisasi
-    ("th", "เขา", "dia"),                  # label TAPI punya arti -> diterjemahkan
-    ("ms", "Mereka suka", "mereka"),       # bukan label -> normal
+    ("ko", "51구역", "51 guyeok"),                  # label nama tanpa arti -> romanisasi
+    ("ja", "ANA", "mulut"),                        # label TAPI punya arti -> diterjemahkan
+    ("en", "They like singing together.", "mereka"),  # bukan label -> normal
 ]
 for kode, w, harap in P3:
     tot[2] += 1

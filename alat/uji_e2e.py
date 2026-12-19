@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """uji_e2e.py — uji menyeluruh repo frasa (satu perintah, offline).
 
-Cakupan: kompilasi semua kode · fungsi mesin (romanisasi 12 bahasa + terjemahan 8)
+Cakupan: kompilasi semua kode · fungsi mesin (romanisasi + terjemahan 6 bahasa: id/en/ja/zh/ko/ru)
 · integritas bank (jumlah, batas 49.999, nomor lanjut) · alat kelola (--dry)
 · data wajib ada · kredensial nol.
 Pakai: python uji_e2e.py        -> exit 0 bila semua hijau
@@ -43,14 +43,13 @@ def t_romanisasi():
     from romanisasi import _romanize_local
     # 2026-12-12: ru = iuliia BGN/PCGN ('lyubov'', gaya manusia) — ekspektasi
     # lama 'ljubov'' = skema GOST yang sudah diganti [uji-backend-baru.md]
-    pasangan = [("愛してる", "aishiteru"), ("사랑해", "saranghae"), ("น้ำใจ", "namchai"),
-                ("любовь", "lyubov'"), ("我爱你", None),
-                ("မင်္ဂလာပါ", None), ("សួស្តី", None), ("ສະບາຍດີ", None)]
+    pasangan = [("愛してる", "aishiteru"), ("사랑해", "saranghae"),
+                ("любовь", "lyubov'"), ("我爱你", None)]
     for src, harap in pasangan:
         out = _romanize_local(src).replace("’", "'")   # apostrof keriting = lurus
         if harap and out != harap:
             raise AssertionError("%s -> %s (harap %s)" % (src, out, harap))
-    if _romanize_local("cà phê sữa đá") != "cà phê sữa đá":
+    if _romanize_local("café") != "café":
         raise AssertionError("Latin diakritik tidak utuh")
 
 
@@ -60,7 +59,7 @@ def t_terjemahan():
     # huruf kecil seperti baris ms di bawah. Titik tetap wajib [audit-2A].
     if terjemahkan("너는 사과를 좋아합니다.", "ko").lower() != "kamu suka apel.":   # [audit-2A] titik menempel, artefak " ." hilang
         raise AssertionError("ko regress")
-    if not terjemahkan("Mereka suka bernyanyi bersama.", "ms").lower().startswith("mereka suka"):
+    if not terjemahkan("They like singing together.", "en").lower().startswith("mereka suka"):
         raise AssertionError("ms regress")
 
 
@@ -80,19 +79,21 @@ def t_bank():
                 if m.group(3).strip() not in ("", "—"): arti += 1
         if n > 49999:
             raise AssertionError("%s melewati 49.999 baris" % f)
-    if baris < 19000:
+    # lantai regresi = 90% angka disk pasca-pangkas bahasa 14 -> 6 [2026-12-19]:
+    # 07 = 159.583 baris · rom 159.583 · arti 129.599
+    if baris < 143624:
         raise AssertionError("baris bank kurang")
-    if rom < 12000:
+    if rom < 143624:
         raise AssertionError("rom kurang")
-    if arti < 19000:
+    if arti < 116639:
         raise AssertionError("arti kurang")
 
 
 def t_data_wajib():
     wajib = ["kamus/07-terverifikasi/README.md", "kamus/03-arti-dan-bukti/sumber-arti.md",
-             "kamus/04-tata-bahasa/label-thai.json", "kamus/02-kalimat/pola-kalimat-dunia.md", "kamus/03-arti-dan-bukti/tetum.md",
-             "kamus/03-arti-dan-bukti/khmer.md", "kamus/03-arti-dan-bukti/burmese.md",
-             "kamus/03-arti-dan-bukti/lao.md",
+             "kamus/04-tata-bahasa/label-japanese.json", "kamus/02-kalimat/pola-kalimat-dunia.md", "kamus/03-arti-dan-bukti/japanese.md",
+             "kamus/03-arti-dan-bukti/chinese.md", "kamus/03-arti-dan-bukti/korean.md",
+             "kamus/03-arti-dan-bukti/russian.md",
              "kamus/05-perluasan-frekuensi/kandidat-perluasan.md",
              "laboratorium/sumber/swadesh_wiktionary.json"]
     for w in wajib:
@@ -102,7 +103,7 @@ def t_data_wajib():
 
 def t_alat():
     for cmd in (["laboratorium/bangun/isi_arti.py", "--dry"],
-                ["laboratorium/uji/bench_kamus.py", "extract", "--bahasa", "ms"]):
+                ["laboratorium/uji/bench_kamus.py", "extract", "--bahasa", "ja"]):
         skrip = os.path.join(AKAR, cmd[0])
         r = subprocess.run([sys.executable, skrip] + cmd[1:],
                            capture_output=True, text=True, timeout=300)
@@ -162,8 +163,8 @@ def t_kredensial():
 
 print("uji_e2e frasa:")
 cek("kompilasi semua kode", t_kompilasi)
-cek("romanisasi (8 bahasa + Latin utuh)", t_romanisasi)
-cek("terjemahan (ko/ms smoke)", t_terjemahan)
+cek("romanisasi (4 bahasa + Latin utuh)", t_romanisasi)
+cek("terjemahan (ko/en smoke)", t_terjemahan)
 cek("integritas bank (>=3.085.881 · batas 49.999 · rom/arti)", t_bank)
 cek("data wajib ada", t_data_wajib)
 cek("alat kelola (--dry/extract)", t_alat)

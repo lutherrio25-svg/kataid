@@ -12,7 +12,8 @@ Kaskade keyakinan per token:
   4. Reorder S-O-V / V-S-O -> S-V-O Indonesia (sederhana, berbasis POS)
   5. Tak ada -> romanisasi (mesin TIDAK boleh mengarang)
 
-Bench: python uji_terjemahan.py (49 pasangan Tatoeba ber-ID).
+Bench: python alat/uji_terjemahan.py (5 sumber ja/zh/ko/ru/en -> id, Tatoeba
+ber-ID; set pasca-pangkas bahasa 14 -> 6).
 """
 import io, os, re, json, html, unicodedata, pickle
 import urllib.request, urllib.parse
@@ -29,12 +30,11 @@ def norm(w):
     w = w.replace("\u200b", "").replace("\u200c", "").replace("\u200d", "").replace("\ufeff", "")
     return unicodedata.normalize("NFC", w).strip().lower()
 
-KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",
-             "th": "thai", "ja": "japanese", "zh": "chinese", "en": "english",
-             "ru": "russian", "ko": "korean", "tet": "tetum", "km": "khmer", "lo": "lao", "my": "burmese"}
+KODE_FILE = {"id": "indonesian", "ja": "japanese", "zh": "chinese", "en": "english",
+             "ru": "russian", "ko": "korean"}
 JANGAN_TERJEMAH = {"nama", "toponim", "merek"}
-SOV = {"ja", "ko", "my"}      # sumber subjek-objek-verba -> Indonesia S-V-O
-VSO = {"tl"}                  # sumber verba-subjek-objek
+SOV = {"ja", "ko"}            # sumber subjek-objek-verba -> Indonesia S-V-O
+VSO = set()                 # sumber verba-subjek-objek [tak ada di 6 bahasa]
 PREP_ID = {"ke": "to", "di": "in", "dari": "from", "pada": "on", "dengan": "with",
            "untuk": "for", "tanpa": "without", "antara": "between", "kepada": "to",
            "tentang": "about", "seperti": "like", "sebagai": "as", "oleh": "by"}
@@ -43,20 +43,16 @@ PRONOMINA_ID_EN = {"saya": "I", "aku": "I", "kamu": "you", "anda": "you", "kau":
                    "kita": "we", "kami": "we", "kalian": "you", "mereka": "they"}
 POSTPOSISI = {"ja", "ko"}    # keterangan DI DEPAN partikel kasus
 # POLA KALIMAT MILIK BAHASA TARGET (hukum 2026-12-12): output wajib memakai
-# pola bahasa target-nya sendiri — id/en/... = S-P-O-Pel-K; ja/ko = S-K-O-P;
-# zh = S-K-P-O; tl = P-S-O-K. Pel dipakai bila ada (urutan sama dgn O kedua).
+# pola bahasa target-nya sendiri — id/en/ru = S-P-O-Pel-K; ja/ko = S-K-O-P;
+# zh = S-K-P-O. Pel dipakai bila ada (urutan sama dgn O kedua).
 POLA_TARGET = {
     "id": ("S", "P", "O", "Pel", "K"), "en": ("S", "P", "O", "Pel", "K"),
-    "ms": ("S", "P", "O", "Pel", "K"), "vi": ("S", "P", "O", "Pel", "K"),
-    "ru": ("S", "P", "O", "Pel", "K"), "th": ("S", "P", "O", "Pel", "K"),
-    "km": ("S", "P", "O", "Pel", "K"), "lo": ("S", "P", "O", "Pel", "K"),
-    "my": ("S", "K", "O", "Pel", "P"), "tet": ("S", "P", "O", "Pel", "K"),
-    # my = SOV [hukum operator 2026-12-15: predikat DI AKHIR, partikel purna-nomina]
+    "ru": ("S", "P", "O", "Pel", "K"),
     "ja": ("S", "K", "O", "Pel", "P"), "ko": ("S", "K", "O", "Pel", "P"),
-    "zh": ("S", "K", "P", "O", "Pel"), "tl": ("P", "S", "O", "Pel", "K"),
+    "zh": ("S", "K", "P", "O", "Pel"),
 }
-NEG = {"th": {"ไม่", "ไม่ใช่"}, "ja": {"ない", "ぬ"}, "zh": {"不", "没"}, "ko": {"안", "못"}}
-BUANG_STRUKTURAL = {"ja", "zh", "ko", "th", "my"}   # partikel/klasifikasi tata bahasa
+NEG = {"ja": {"ない", "ぬ"}, "zh": {"不", "没"}, "ko": {"안", "못"}}
+BUANG_STRUKTURAL = {"ja", "zh", "ko"}   # partikel/klasifikasi tata bahasa
 # [BUG4] morfem aspek/negasi ja [助動詞] & ko [EP] -> token kata bantu/negasi
 # SEBELUM kena BUANG_STRUKTURAL [kunci bigram Tatoeba: sudah/tidak + verba]
 _ASP_MORFEM = {
@@ -2187,11 +2183,11 @@ def _reorder(kode, kata, target="id", apakah_tanya=False):
       S-P · S-P-O · S-P-Pel · S-P-K · S-P-O-Pel · S-P-O-K · S-P-Pel-K · S-P-O-Pel-K
     Pel = pelengkap (tak bisa jadi subjek pasif) · K = keterangan (SELALU akhir).
     Frasa nomina utuh tak terpecah ('kalung emas' tetap bersama).
-    Sumber S-O-V (ja/ko) & V-S-O (tl) dirakit ulang; aturan tata bahasa di atas
+    Sumber S-O-V (ja/ko) dirakit ulang; aturan tata bahasa di atas
     statistik korpus."""
-    # BARRIER KLAUSA [chunk reorder ja/ko/my]: 'kata sambung' memisah
+    # BARRIER KLAUSA [chunk reorder ja/ko]: 'kata sambung' memisah
     # klausa — tiap klausa dirakit mandiri, penanda sambung di antaranya.
-    if kode in ("ja", "ko", "my") and any(x[0] == "kata sambung" for x in kata):
+    if kode in ("ja", "ko") and any(x[0] == "kata sambung" for x in kata):
         segmen, tanda, cur = [], [], []
         for x in kata:
             if x[0] == "kata sambung":
@@ -2214,7 +2210,7 @@ def _reorder(kode, kata, target="id", apakah_tanya=False):
     kata = [list(x) for x in kata]
     DEMO = {"ini", "itu", "tersebut", "ni"}   # + 'ni' lisan ['ni buku' -> 'buku ini']
     # [hukum target 2026-12-19] penunjuk MILIK TARGET [02-kalimat
-    # pola-kalimat-dunia.md M-D]: id/ms/vi/tl/th = PASCA-nomina ['buku ini'];
+    # pola-kalimat-dunia.md M-D]: id/en = PASCA-nomina ['buku ini'];
     # ru/ja/ko/zh = PRA-nomina ['Эта книга'/'この本'/'这本书'].
     DEMO_DEPAN = {"ja", "ko", "zh", "ru"}
     for _i in range(len(kata)):

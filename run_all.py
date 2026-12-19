@@ -45,8 +45,7 @@ def _ambil_opsi_gaya(argv: list[str]) -> tuple[list[str], str | None]:
         os.environ["FRASA_GAYA"] = gaya
     return sisa, gaya
 
-BAHASA_SEMUA = ["ja", "zh", "ko", "ru", "th", "vi", "ms", "tl",
-                "km", "lo", "my", "tet"]   # 12 bahasa lingkup 2026-12-12: semua Asia Tenggara masuk (JAWA & SUNDA tidak); fr/de/hi/tr & ar dibuang permanen
+BAHASA_SEMUA = ["ja", "zh", "ko", "ru"]   # 4 bahasa sumber runner [pasca-pangkas 2026-12-19: 14 -> 6 bahasa id/en/ja/zh/ko/ru; pivot id & en di luar daftar ini]
 HASIL_DIR = Path(__file__).resolve().parent / "hasil"
 
 

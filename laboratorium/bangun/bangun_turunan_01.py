@@ -11,24 +11,22 @@
 Idempoten [tulis ulang penuh]; semua kata berasal dari 01 — tidak ada data
 karangan di luar pola kalimat yang dideklarasikan eksplisit di skrip ini."""
 import io, os, re, json, glob, sys, unicodedata
-sys.path.insert(0, os.path.join(R if False else os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'mesin'))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'mesin'))
 from terjemahan import romanisasi_baris
 sys.path.insert(0, 'C:/Users/STAR Corps/Documents/frasa/laboratorium/audit')
 import audit_pola_02 as AU
-QUOTA02 = {"burmese": 194, "chinese": 300, "english": 300, "indonesian": 300,
-           "japanese": 300, "khmer": 300, "korean": 300, "lao": 50, "malay": 300,
-           "russian": 300, "tagalog": 300, "tetum": 48, "thai": 300,
-           "vietnamese": 300}
+QUOTA02 = {"chinese": 300, "english": 300, "indonesian": 300, "japanese": 300,
+           "korean": 300, "russian": 300}
 def taat(nama, kode, kal):
     """status audit pola [audit_pola_02] utk satu kalimat."""
     pos = AU.muat_pos(nama)
     AU.pos = AU.pos_ja = AU.pos_ko = AU.pos_my = AU.pos_zh = AU.pos_ru = pos
     toks = AU.tokenkan(kode, kal)
-    if kode in ("id", "ms", "tet", "th", "lo", "km", "vi", "en"):
+    if kode in ("id", "en"):
         st, _ = AU.cek_spok(kode, kal, toks, pos)
     else:
         st, _ = {"ja": AU.cek_ja, "ko": AU.cek_ko, "my": AU.cek_my, "zh": AU.cek_zh,
-                 "ru": AU.cek_ru}.get(kode, AU.cek_tl)(toks, kal)
+                 "ru": AU.cek_ru}.get(kode, AU.cek_zh)(toks, kal)
     return st
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 def nkey(w):
@@ -36,9 +34,8 @@ def nkey(w):
     w = "".join(c for c in w if unicodedata.category(c) != "Mn")
     return re.sub(r"\s+", " ", unicodedata.normalize("NFC", w))
 ROW01 = re.compile(r"^\| \d+ \| ([^|]+) \| (\d+) \|$")
-NAMA2 = {"burmese":"my","chinese":"zh","english":"en","indonesian":"id","japanese":"ja",
-         "khmer":"km","korean":"ko","lao":"lo","malay":"ms","russian":"ru","tagalog":"tl",
-         "tetum":"tet","thai":"th","vietnamese":"vi"}
+NAMA2 = {"chinese":"zh","english":"en","indonesian":"id","japanese":"ja",
+         "korean":"ko","russian":"ru"}
 
 def muat01(nama):
     k = {}
@@ -113,18 +110,10 @@ def cakupan_pos(nama):
 POLA = {
  "english": ("I", ["eat", "see", "make", "give", "take"], ["water", "rice", "book", "house", "fish"]),
  "indonesian": ("saya", ["makan", "melihat", "membuat", "memberi", "membawa"], ["air", "nasi", "buku", "rumah", "ikan"]),
- "malay": ("saya", ["makan", "melihat", "membuat", "memberi", "membawa"], ["air", "nasi", "buku", "rumah", "ikan"]),
- "tagalog": ("ako", ["kumain", "makita", "gumawa", "magbigay", "magdala"], ["tubig", "kanin", "libro", "bahay", "isda"]),
- "vietnamese": ("tôi", ["ăn", "thấy", "làm", "cho", "mang"], ["nước", "cơm", "sách", "nhà", "cá"]),
  "russian": ("я", ["ем", "вижу", "делаю", "даю", "несу"], ["вода", "рис", "книга", "дом", "рыба"]),
  "japanese": ("私は", ["食べる", "見る", "作る", "あげる", "持つ"], ["水", "ご飯", "本", "家", "魚"]),
  "chinese": ("我", ["吃", "看", "做", "给", "拿"], ["水", "饭", "书", "家", "鱼"]),
  "korean": ("나는", ["먹는다", "본다", "만든다", "준다", "든다"], ["물", "밥", "책", "집", "물고기"]),
- "thai": ("ฉัน", ["กิน", "ดู", "ทำ", "ให้", "ถือ"], ["น้ำ", "ข้าว", "หนังสือ", "บ้าน", "ปลา"]),
- "khmer": ("ខ្ញុំ", ["ស៊ី", "មើល", "ធ្វើ", "ឲ្យ", "លើក"], ["ទឹក", "បាយ", "សៀវភៅ", "ផ្ទះ", "ត្រី"]),
- "lao": ("ຂ້ອຍ", ["ກິນ", "ເບິ່ງ", "ເຮັດ", "ໃຫ້", "ອຸ້ມ"], ["ນ້ຳ", "ເຂົ້າ", "ໜັງສື", "ເຮືອນ", "ປາ"]),
- "burmese": ("ကျွန်တော်", ["စား", "မြင်", "လုပ်", "ပေး", "သယ်"], ["ရေ", "ထမင်း", "စာအုပ်", "အိမ်", "ငါး"]),
- "tetum": ("ha'u", ["han", "haree", "halo", "fo", "lari"], ["be", "bein", "livru", "uma", "ika"]),
 }
 def kalimat_pola(nama):
     if nama not in POLA: return 0
@@ -166,7 +155,7 @@ def kalimat_pola(nama):
             baru.append(r)
     out = kepala + lama + ["| %d | %s | %s | contoh pola turunan mesin [dari 01] |" %
                            (len(lama) + i + 1, r,
-                            r if nama in ("english","indonesian","malay","tagalog","vietnamese","tetum")
+                            r if nama in ("english","indonesian")
                             else romanisasi_baris(r, kode))
                            for i, r in enumerate(baru)]
     io.open(p, "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")

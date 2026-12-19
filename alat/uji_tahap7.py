@@ -20,8 +20,7 @@ def nkey(w):
     return re.sub(r"\s+", " ", unicodedata.normalize("NFC", w))
 ROW01 = re.compile(r"^\| \d+ \| ([^|]+) \| (\d+) \|$")
 ROW07 = re.compile(r"^\| \d+ \| ([^|]+) \| ([^|]*) \| ([^|]*) \| (\d+) \|$")
-NAMA = ["burmese","chinese","english","indonesian","japanese","khmer","korean",
-        "lao","malay","russian","tagalog","tetum","thai","vietnamese"]
+NAMA = ["chinese","english","indonesian","japanese","korean","russian"]
 gagal = []
 
 def cek(nama, ok, detail=""):

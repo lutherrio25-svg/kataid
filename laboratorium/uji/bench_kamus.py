@@ -44,9 +44,8 @@ BANK = AKAR.parent / "kamus" / "07-terverifikasi"     # sumber kata+arti
 KERJA = AKAR / "bench"                        # kerja: kata/referensi/hasil
 JUMLAH_SAMPEL = 400                           # sampel per bahasa (urut Frek)
 # kode bench -> nama file bank 07-terverifikasi (file = nama bahasa internasional)
-KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",
-             "th": "thai", "ja": "japanese", "zh": "chinese", "en": "english",
-             "ru": "russian", "ko": "korean", "ar": "arabic"}
+KODE_FILE = {"id": "indonesian", "ja": "japanese", "zh": "chinese", "en": "english",
+             "ru": "russian", "ko": "korean"}
 
 TANDA_BACA = re.compile(r"[^\w\s]", re.UNICODE)
 SPASI = re.compile(r"\s+")

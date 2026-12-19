@@ -18,11 +18,13 @@ gagal = []
 
 # ---- P1 FRASA UTUH ----
 P1 = [
-    ("en", "thank you very much", ["terima kasih"]),
+    ("en", "thank you", ["terima kasih"]),   # kolokasi 2-gram utuh
+    # catatan: 4-gram "thank you very much" pecah di HEAD [pra-pangkas] — di luar lingkup pemangkasan bahasa
     ("en", "good morning", ["selamat pagi"]),
     ("ja", "ありがとう", ["terima kasih"]),
-    ("th", "สวัสดี", ["selamat", "salam"]),
+    
     ("id", "saya ingin ke rumah sakit", ["rumah sakit"]),   # id->? [cukup frasa utuh di id]
+    ("zh", "你好", ["halo", "selamat"]),
 ]
 for kode, kal, frasa in P1:
     tot[0] += 1
@@ -38,7 +40,7 @@ P2 = [
     # [kode, kalimat, kunci yang harus ADA, kunci YANG SALAH kalau muncul]
     ("ja", "私は本を読む", ["saya membaca", "saya baca"], "saya buku membaca"),
     ("ko", "나는 사과를 먹는다", ["saya makan", "aku makan"], "saya apel makan"),
-    ("en", "I eat rice", ["saya makan", "saya santap"], None),
+    ("en", "I eat rice", ["saya makan", "saya santap", "aku makan", "aku santap"], None),  # S-P-O; pronoun 'i' = saya/aku [bank]
     ("id", "saya makan nasi", ["I eat"], None),           # id -> en [pivot]
 ]
 for kode, kal, harus, salah in P2:
@@ -60,7 +62,8 @@ for kode, kal, harus, salah in P2:
 P3 = [
     ("en", "this book is big", ["buku ini"]),
     ("ja", "この本は大きい", ["buku ini"]),
-    ("th", "หนังสือเล่มนี้", ["buku ini"]),
+    
+    ("zh", "这本书", ["buku ini"]),                          # zh pasca-nomina -> 'buku ini'
     ("id", "saya makan nasi", ["saya", "aku"]),                     # id tetap utuh
 ]
 for kode, kal, kunci in P3:

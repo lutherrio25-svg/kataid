@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""UJI TAHAP 2 [tokenisasi & tameng]: baterai lintas 14 bahasa.
+"""UJI TAHAP 2 [tokenisasi & tameng]: baterai lintas 6 bahasa.
 3 properti yang dijaga mesin:
   P1 UTUH — kata berlabel [nama/toponim/merek] tak boleh terpecah tokenisasi
   P2 BERSIH — tak boleh ada token tanda-kombinasi tercecer [fragmen suku kata]
@@ -15,10 +15,8 @@ import terjemahan as T
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFC", w.strip().lower()))
 K4 = os.path.join(R, "kamus", "04-tata-bahasa")
 K2 = os.path.join(R, "kamus", "02-kalimat")
-NAMA = {"khmer": "km", "lao": "lo", "burmese": "my", "tetum": "tet", "thai": "th",
-        "japanese": "ja", "chinese": "zh", "korean": "ko", "russian": "ru",
-        "vietnamese": "vi", "malay": "ms", "tagalog": "tl", "english": "en",
-        "indonesian": "id"}
+NAMA = {"japanese": "ja", "chinese": "zh", "korean": "ko", "russian": "ru",
+        "english": "en", "indonesian": "id"}
 
 hasil = []
 for nama, kode in NAMA.items():
@@ -44,7 +42,7 @@ for nama, kode in NAMA.items():
     for w in sorted(lab, key=len, reverse=True)[:40]:
         if " " in w:
             continue                     # multi-kata: bukan kasus pemecahan
-        if kode in ("ja", "zh", "ko", "th", "km", "lo", "my", "ru"):
+        if kode in ("ja", "zh", "ko", "ru"):
             toks = T.tokenisasi(kode, w)
             if w in toks:
                 n_p1 += 1
@@ -61,9 +59,9 @@ for nama, kode in NAMA.items():
         else:
             gagal2.append(kal[:20])
     # P3: bahasa Latin -> tameng tak boleh memotong kata umum berawalan sama
-    if kode in ("ms", "tl", "vi", "en", "tet"):
+    if kode in ("en",):
         contoh = ["Merekalah yang datang", "kemeja putih", "Taman kota indah",
-                  "The park is big", "I love you", "Nasaan ang bahay"]
+                  "The park is big", "I love you"]
         ok = True
         for c in contoh:
             toks = T.tokenisasi(kode, c)
@@ -80,11 +78,11 @@ for nama, kode in NAMA.items():
            n_p2, n_p2 + len(gagal2), ("✓" if not gagal2 else str(gagal2[:3])[:40]),
            n_p3, status), flush=True)
 n_ok = sum(1 for h in hasil if h[6] == "OK")
-print("\nRINGKASAN: %d/14 bahasa OK" % n_ok)
+print("\nRINGKASAN: %d/6 bahasa OK" % n_ok)
 
 
 # ===== KONTRAK EXIT [diperbarui 2026-12-15]: gagal HARUS exit non-nol =====
 if __name__ == "__main__":
-    ok = (n_ok == 14)
-    print("KONTRAK:", "OK [14/14]" if ok else "ADA BAHASA BELUM FIX -> exit 1")
+    ok = (n_ok == 6)
+    print("KONTRAK:", "OK [6/6]" if ok else "ADA BAHASA BELUM FIX -> exit 1")
     sys.exit(0 if ok else 1)

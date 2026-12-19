@@ -127,10 +127,7 @@ KODE_BAHASA = {
     "de": "german",
 }
 NAMA_BAHASA = {
-    "indonesian", "english", "japanese", "chinese", "korean", "thai",
-    "vietnamese", "malay", "tagalog", "burmese", "khmer", "lao", "russian",
-    "tetum", "javanese", "sundanese", "arabic", "turkish", "french", "hindi",
-    "german", "english-uk",
+    "indonesian", "english", "japanese", "chinese", "korean", "russian",
 }
 
 

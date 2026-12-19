@@ -50,49 +50,33 @@
  "profil": {
   "lite": {
    "deskripsi": "Paket 100% permissive (PanLex CC0 · ALT CC-BY 4.0 · Tatoeba CC-BY 2.0 · Wordnet MIT) — 07-terverifikasi · frasa-* · ngram-ringkas · 00/04-label · romanisasi",
-   "jumlah_berkas": 34,
-   "ukuran_total": 44885322,
+   "jumlah_berkas": 18,
+   "ukuran_total": 40541469,
    "berkas": [
     "kamus/00-karakter/huruf/romanisasi-baku.md",
     "kamus/04-tata-bahasa/frasa-umum.json",
-    "kamus/04-tata-bahasa/label-burmese.json",
     "kamus/04-tata-bahasa/label-chinese.json",
     "kamus/04-tata-bahasa/label-english.json",
     "kamus/04-tata-bahasa/label-indonesian.json",
     "kamus/04-tata-bahasa/label-japanese.json",
-    "kamus/04-tata-bahasa/label-khmer.json",
     "kamus/04-tata-bahasa/label-korean.json",
-    "kamus/04-tata-bahasa/label-lao.json",
-    "kamus/04-tata-bahasa/label-malay.json",
     "kamus/04-tata-bahasa/label-russian.json",
-    "kamus/04-tata-bahasa/label-tagalog.json",
-    "kamus/04-tata-bahasa/label-tetum.json",
-    "kamus/04-tata-bahasa/label-thai.json",
-    "kamus/04-tata-bahasa/label-vietnamese.json",
     "kamus/06-kelancaran/ngram-indonesian-lite.json",
     "kamus/07-terverifikasi/README.md",
-    "kamus/07-terverifikasi/burmese-1.md",
     "kamus/07-terverifikasi/chinese-1.md",
     "kamus/07-terverifikasi/english-1.md",
     "kamus/07-terverifikasi/indonesian-1.md",
     "kamus/07-terverifikasi/japanese-1.md",
-    "kamus/07-terverifikasi/khmer-1.md",
     "kamus/07-terverifikasi/korean-1.md",
-    "kamus/07-terverifikasi/lao-1.md",
-    "kamus/07-terverifikasi/malay-1.md",
     "kamus/07-terverifikasi/russian-1.md",
     "kamus/07-terverifikasi/sumber-kata.md",
-    "kamus/07-terverifikasi/tagalog-1.md",
-    "kamus/07-terverifikasi/tetum-1.md",
-    "kamus/07-terverifikasi/thai-1.md",
-    "kamus/07-terverifikasi/vietnamese-1.md",
     "ngram-indonesian-lite.json"
    ]
   },
   "full": {
    "deskripsi": "Paket penuh: mencakup CC BY-SA (JMdict · Wiktionary · NIKL) — sah komersial dengan atribusi + ShareAlike untuk data kamus termodifikasi",
-   "jumlah_berkas": 517,
-   "ukuran_total": 2278435704,
+   "jumlah_berkas": 357,
+   "ukuran_total": 1920818308,
    "berkas": [
     "kamus/00-karakter/README.md",
     "kamus/00-karakter/angka/README.md",
@@ -115,7 +99,6 @@
     "kamus/00-karakter/simbol/simbol-dunia.md",
     "kamus/00-karakter/simbol/tanda-baca-dunia.md",
     "kamus/01-kata/README.md",
-    "kamus/01-kata/burmese-1.md",
     "kamus/01-kata/chinese-1.md",
     "kamus/01-kata/chinese-10.md",
     "kamus/01-kata/chinese-11.md",
@@ -172,7 +155,6 @@
     "kamus/01-kata/japanese-7.md",
     "kamus/01-kata/japanese-8.md",
     "kamus/01-kata/japanese-9.md",
-    "kamus/01-kata/khmer-1.md",
     "kamus/01-kata/korean-1.md",
     "kamus/01-kata/korean-2.md",
     "kamus/01-kata/korean-3.md",
@@ -182,10 +164,6 @@
     "kamus/01-kata/korean-7.md",
     "kamus/01-kata/korean-8.md",
     "kamus/01-kata/korean-9.md",
-    "kamus/01-kata/lao-1.md",
-    "kamus/01-kata/malay-1.md",
-    "kamus/01-kata/malay-2.md",
-    "kamus/01-kata/malay-3.md",
     "kamus/01-kata/russian-1.md",
     "kamus/01-kata/russian-10.md",
     "kamus/01-kata/russian-11.md",
@@ -204,36 +182,16 @@
     "kamus/01-kata/russian-7.md",
     "kamus/01-kata/russian-8.md",
     "kamus/01-kata/russian-9.md",
-    "kamus/01-kata/tagalog-1.md",
-    "kamus/01-kata/tagalog-2.md",
-    "kamus/01-kata/tagalog-3.md",
-    "kamus/01-kata/tagalog-4.md",
-    "kamus/01-kata/tetum-1.md",
-    "kamus/01-kata/thai-1.md",
-    "kamus/01-kata/thai-2.md",
-    "kamus/01-kata/thai-3.md",
-    "kamus/01-kata/thai-4.md",
-    "kamus/01-kata/vietnamese-1.md",
-    "kamus/01-kata/vietnamese-2.md",
     "kamus/02-kalimat/README.md",
-    "kamus/02-kalimat/burmese.md",
     "kamus/02-kalimat/chinese.md",
     "kamus/02-kalimat/english.md",
     "kamus/02-kalimat/indonesian.md",
     "kamus/02-kalimat/japanese.md",
-    "kamus/02-kalimat/khmer.md",
     "kamus/02-kalimat/korean.md",
-    "kamus/02-kalimat/lao.md",
-    "kamus/02-kalimat/malay.md",
     "kamus/02-kalimat/pola-kalimat-dunia.md",
     "kamus/02-kalimat/russian.md",
     "kamus/02-kalimat/sumber-kalimat.md",
-    "kamus/02-kalimat/tagalog.md",
-    "kamus/02-kalimat/tetum.md",
-    "kamus/02-kalimat/thai.md",
-    "kamus/02-kalimat/vietnamese.md",
     "kamus/03-arti-dan-bukti/README.md",
-    "kamus/03-arti-dan-bukti/burmese.md",
     "kamus/03-arti-dan-bukti/chinese.md",
     "kamus/03-arti-dan-bukti/english.md",
     "kamus/03-arti-dan-bukti/indonesian.md",
@@ -242,11 +200,8 @@
     "kamus/03-arti-dan-bukti/kandidat-glosa-kamus-luar.md",
     "kamus/03-arti-dan-bukti/kandidat-sastra-ja.md",
     "kamus/03-arti-dan-bukti/kandidat-wsd-ja.md",
-    "kamus/03-arti-dan-bukti/khmer.md",
     "kamus/03-arti-dan-bukti/korean.md",
     "kamus/03-arti-dan-bukti/kurasi-lirik-2026-12-11.md",
-    "kamus/03-arti-dan-bukti/lao.md",
-    "kamus/03-arti-dan-bukti/malay.md",
     "kamus/03-arti-dan-bukti/mesin/README.md",
     "kamus/03-arti-dan-bukti/mesin/cedict-chinese-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/frasa-en-1.jsonl",
@@ -276,31 +231,14 @@
     "kamus/03-arti-dan-bukti/mesin/ibm1-tl.jsonl",
     "kamus/03-arti-dan-bukti/mesin/ibm1-vi.jsonl",
     "kamus/03-arti-dan-bukti/mesin/ibm1-zh.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kamus-luar-burmese.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kamus-luar-khmer.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kamus-luar-lao.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kamus-luar-tagalog.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kamus-luar-thai.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-burmese-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-chinese-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-khmer-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-korean-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-lao-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-malay-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-tagalog-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-tetum-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-thai-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/kandidat-online-chinese-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/kandidat-online-chinese-2.jsonl",
     "kamus/03-arti-dan-bukti/mesin/kandidat-online-japanese-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/kandidat-online-korean-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/kandidat-online-korean-2.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kandidat-online-malay-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/kandidat-online-russian-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kandidat-online-tagalog-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kandidat-online-thai-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kandidat-online-thai-2.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/kandidat-online-vietnamese-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/omw-chinese-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/omw-chinese-2.jsonl",
     "kamus/03-arti-dan-bukti/mesin/omw-english-1.jsonl",
@@ -309,27 +247,14 @@
     "kamus/03-arti-dan-bukti/mesin/omw-japanese-3.jsonl",
     "kamus/03-arti-dan-bukti/mesin/omw-japanese-4.jsonl",
     "kamus/03-arti-dan-bukti/mesin/omw-japanese-5.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/omw-malay-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/omw-malay-2.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/omw-malay-3.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/omw-malay-4.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/omw-thai-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/omw-thai-2.jsonl",
     "kamus/03-arti-dan-bukti/mesin/online-cache.json",
     "kamus/03-arti-dan-bukti/mesin/padanan-en-chinese-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-en-indonesian-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-en-japanese-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-en-japanese-2.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-en-korean-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-en-malay-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-en-russian-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-en-russian-2.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-en-tagalog-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-en-thai-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-en-vietnamese-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-burmese-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-burmese-2.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-burmese-3.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-chinese-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-chinese-2.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-chinese-3.jsonl",
@@ -366,18 +291,9 @@
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-japanese-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-japanese-2.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-japanese-3.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-khmer-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-khmer-2.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-khmer-3.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-korean-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-korean-2.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-korean-3.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-lao-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-lao-2.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-lao-3.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-malay-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-malay-2.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-malay-3.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-russian-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-russian-10.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-russian-2.jsonl",
@@ -388,18 +304,6 @@
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-russian-7.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-russian-8.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-russian-9.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-tagalog-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-tagalog-2.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-tagalog-3.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-tetum-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-tetum-2.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-tetum-3.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-thai-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-thai-2.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-thai-3.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-vietnamese-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-vietnamese-2.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-vietnamese-3.jsonl",
     "kamus/03-arti-dan-bukti/mesin/padanan-sastra-japanese-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-en.jsonl",
     "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-id.jsonl",
@@ -415,28 +319,17 @@
     "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-tl.jsonl",
     "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-vi.jsonl",
     "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-zh.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/status-arti-burmese.jsonl",
     "kamus/03-arti-dan-bukti/mesin/status-arti-chinese.jsonl",
     "kamus/03-arti-dan-bukti/mesin/status-arti-english.jsonl",
     "kamus/03-arti-dan-bukti/mesin/status-arti-indonesian.jsonl",
     "kamus/03-arti-dan-bukti/mesin/status-arti-japanese.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/status-arti-khmer.jsonl",
     "kamus/03-arti-dan-bukti/mesin/status-arti-korean.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/status-arti-lao.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/status-arti-malay.jsonl",
     "kamus/03-arti-dan-bukti/mesin/status-arti-russian.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/status-arti-tagalog.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/status-arti-tetum.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/status-arti-thai.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/status-arti-vietnamese.jsonl",
     "kamus/03-arti-dan-bukti/padanan-frasa.md",
     "kamus/03-arti-dan-bukti/padanan-kalimat-tatoeba.md",
     "kamus/03-arti-dan-bukti/padanan-kalimat-tatoeba.md.bak",
     "kamus/03-arti-dan-bukti/russian.md",
     "kamus/03-arti-dan-bukti/sumber-arti.md",
-    "kamus/03-arti-dan-bukti/tagalog.md",
-    "kamus/03-arti-dan-bukti/tetum.md",
-    "kamus/03-arti-dan-bukti/thai.md",
     "kamus/03-arti-dan-bukti/verifikasi-en-multi-sense.md",
     "kamus/03-arti-dan-bukti/verifikasi-id-multi-sense.md",
     "kamus/03-arti-dan-bukti/verifikasi-ja-multi-sense.md",
@@ -444,62 +337,36 @@
     "kamus/03-arti-dan-bukti/verifikasi-km-multi-sense.md",
     "kamus/03-arti-dan-bukti/verifikasi-ko-multi-sense.md",
     "kamus/03-arti-dan-bukti/verifikasi-lo-multi-sense.md",
-    "kamus/03-arti-dan-bukti/verifikasi-malay.md",
     "kamus/03-arti-dan-bukti/verifikasi-ms-multi-sense.md",
     "kamus/03-arti-dan-bukti/verifikasi-my-multi-sense.md",
     "kamus/03-arti-dan-bukti/verifikasi-ru-multi-sense.md",
-    "kamus/03-arti-dan-bukti/verifikasi-tagalog.md",
     "kamus/03-arti-dan-bukti/verifikasi-tet-multi-sense.md",
     "kamus/03-arti-dan-bukti/verifikasi-th-multi-sense.md",
-    "kamus/03-arti-dan-bukti/verifikasi-thai.md",
     "kamus/03-arti-dan-bukti/verifikasi-tl-multi-sense.md",
     "kamus/03-arti-dan-bukti/verifikasi-vi-multi-sense.md",
-    "kamus/03-arti-dan-bukti/verifikasi-vietnamese.md",
     "kamus/03-arti-dan-bukti/verifikasi-zh-multi-sense.md",
-    "kamus/03-arti-dan-bukti/vietnamese.md",
     "kamus/04-tata-bahasa/README.md",
     "kamus/04-tata-bahasa/aturan-lematisasi.md",
-    "kamus/04-tata-bahasa/burmese.md",
     "kamus/04-tata-bahasa/chinese.md",
     "kamus/04-tata-bahasa/english.md",
     "kamus/04-tata-bahasa/frasa-umum.json",
     "kamus/04-tata-bahasa/gaya-santai.json",
     "kamus/04-tata-bahasa/indonesian.md",
     "kamus/04-tata-bahasa/japanese.md",
-    "kamus/04-tata-bahasa/khmer.md",
     "kamus/04-tata-bahasa/korean.md",
-    "kamus/04-tata-bahasa/label-burmese.json",
     "kamus/04-tata-bahasa/label-chinese.json",
     "kamus/04-tata-bahasa/label-english.json",
     "kamus/04-tata-bahasa/label-indonesian.json",
     "kamus/04-tata-bahasa/label-japanese.json",
-    "kamus/04-tata-bahasa/label-khmer.json",
     "kamus/04-tata-bahasa/label-korean.json",
-    "kamus/04-tata-bahasa/label-lao.json",
-    "kamus/04-tata-bahasa/label-malay.json",
     "kamus/04-tata-bahasa/label-russian.json",
-    "kamus/04-tata-bahasa/label-tagalog.json",
-    "kamus/04-tata-bahasa/label-tetum.json",
-    "kamus/04-tata-bahasa/label-thai.json",
-    "kamus/04-tata-bahasa/label-vietnamese.json",
-    "kamus/04-tata-bahasa/lao.md",
-    "kamus/04-tata-bahasa/malay.md",
     "kamus/04-tata-bahasa/mesin/README.md",
-    "kamus/04-tata-bahasa/mesin/cakupan-pos-burmese.jsonl",
     "kamus/04-tata-bahasa/mesin/cakupan-pos-chinese.jsonl",
     "kamus/04-tata-bahasa/mesin/cakupan-pos-english.jsonl",
     "kamus/04-tata-bahasa/mesin/cakupan-pos-indonesian.jsonl",
     "kamus/04-tata-bahasa/mesin/cakupan-pos-japanese.jsonl",
-    "kamus/04-tata-bahasa/mesin/cakupan-pos-khmer.jsonl",
     "kamus/04-tata-bahasa/mesin/cakupan-pos-korean.jsonl",
-    "kamus/04-tata-bahasa/mesin/cakupan-pos-lao.jsonl",
-    "kamus/04-tata-bahasa/mesin/cakupan-pos-malay.jsonl",
     "kamus/04-tata-bahasa/mesin/cakupan-pos-russian.jsonl",
-    "kamus/04-tata-bahasa/mesin/cakupan-pos-tagalog.jsonl",
-    "kamus/04-tata-bahasa/mesin/cakupan-pos-tetum.jsonl",
-    "kamus/04-tata-bahasa/mesin/cakupan-pos-thai.jsonl",
-    "kamus/04-tata-bahasa/mesin/cakupan-pos-vietnamese.jsonl",
-    "kamus/04-tata-bahasa/mesin/pos-burmese-1.jsonl",
     "kamus/04-tata-bahasa/mesin/pos-chinese-1.jsonl",
     "kamus/04-tata-bahasa/mesin/pos-chinese-2.jsonl",
     "kamus/04-tata-bahasa/mesin/pos-english-1.jsonl",
@@ -508,96 +375,53 @@
     "kamus/04-tata-bahasa/mesin/pos-english-4.jsonl",
     "kamus/04-tata-bahasa/mesin/pos-indonesian-1.jsonl",
     "kamus/04-tata-bahasa/mesin/pos-japanese-1.jsonl",
-    "kamus/04-tata-bahasa/mesin/pos-khmer-1.jsonl",
     "kamus/04-tata-bahasa/mesin/pos-korean-1.jsonl",
-    "kamus/04-tata-bahasa/mesin/pos-lao-1.jsonl",
-    "kamus/04-tata-bahasa/mesin/pos-malay-1.jsonl",
     "kamus/04-tata-bahasa/mesin/pos-russian-1.jsonl",
     "kamus/04-tata-bahasa/mesin/pos-russian-2.jsonl",
     "kamus/04-tata-bahasa/mesin/pos-russian-3.jsonl",
-    "kamus/04-tata-bahasa/mesin/pos-tagalog-1.jsonl",
-    "kamus/04-tata-bahasa/mesin/pos-tetum-1.jsonl",
-    "kamus/04-tata-bahasa/mesin/pos-thai-1.jsonl",
-    "kamus/04-tata-bahasa/mesin/pos-vietnamese-1.jsonl",
     "kamus/04-tata-bahasa/normalisasi-indonesian.json",
     "kamus/04-tata-bahasa/russian.md",
     "kamus/04-tata-bahasa/sinonim-indonesian.json",
     "kamus/04-tata-bahasa/sinonim-lisan.json",
     "kamus/04-tata-bahasa/sumber-tata-bahasa.md",
-    "kamus/04-tata-bahasa/tagalog.md",
-    "kamus/04-tata-bahasa/tetum.md",
-    "kamus/04-tata-bahasa/thai.md",
-    "kamus/04-tata-bahasa/vietnamese.md",
     "kamus/05-perluasan-frekuensi/README.md",
-    "kamus/05-perluasan-frekuensi/inventaris-burmese.txt",
     "kamus/05-perluasan-frekuensi/inventaris-chinese.txt",
     "kamus/05-perluasan-frekuensi/inventaris-english.txt",
     "kamus/05-perluasan-frekuensi/inventaris-indonesian.txt",
     "kamus/05-perluasan-frekuensi/inventaris-japanese.txt",
-    "kamus/05-perluasan-frekuensi/inventaris-khmer.txt",
     "kamus/05-perluasan-frekuensi/inventaris-korean.txt",
-    "kamus/05-perluasan-frekuensi/inventaris-lao.txt",
-    "kamus/05-perluasan-frekuensi/inventaris-malay.txt",
     "kamus/05-perluasan-frekuensi/inventaris-russian.txt",
-    "kamus/05-perluasan-frekuensi/inventaris-tagalog.txt",
-    "kamus/05-perluasan-frekuensi/inventaris-tetum.txt",
-    "kamus/05-perluasan-frekuensi/inventaris-thai.txt",
-    "kamus/05-perluasan-frekuensi/inventaris-vietnamese.txt",
     "kamus/05-perluasan-frekuensi/kandidat-perluasan.md",
     "kamus/06-kelancaran/README.md",
-    "kamus/06-kelancaran/kosakata-01-burmese.txt",
     "kamus/06-kelancaran/kosakata-01-chinese.txt",
     "kamus/06-kelancaran/kosakata-01-english.txt",
     "kamus/06-kelancaran/kosakata-01-indonesian.txt",
     "kamus/06-kelancaran/kosakata-01-japanese.txt",
-    "kamus/06-kelancaran/kosakata-01-khmer.txt",
     "kamus/06-kelancaran/kosakata-01-korean.txt",
-    "kamus/06-kelancaran/kosakata-01-lao.txt",
-    "kamus/06-kelancaran/kosakata-01-malay.txt",
     "kamus/06-kelancaran/kosakata-01-russian.txt",
-    "kamus/06-kelancaran/kosakata-01-tagalog.txt",
-    "kamus/06-kelancaran/kosakata-01-tetum.txt",
-    "kamus/06-kelancaran/kosakata-01-thai.txt",
-    "kamus/06-kelancaran/kosakata-01-vietnamese.txt",
     "kamus/06-kelancaran/ngram-indonesian-lite.json",
     "kamus/06-kelancaran/ngram-indonesian-santai.json",
     "kamus/06-kelancaran/ngram-indonesian.json",
     "kamus/07-terverifikasi/README.md",
-    "kamus/07-terverifikasi/burmese-1.md",
     "kamus/07-terverifikasi/chinese-1.md",
     "kamus/07-terverifikasi/english-1.md",
     "kamus/07-terverifikasi/indonesian-1.md",
     "kamus/07-terverifikasi/japanese-1.md",
-    "kamus/07-terverifikasi/khmer-1.md",
     "kamus/07-terverifikasi/korean-1.md",
-    "kamus/07-terverifikasi/lao-1.md",
-    "kamus/07-terverifikasi/malay-1.md",
     "kamus/07-terverifikasi/russian-1.md",
     "kamus/07-terverifikasi/sumber-kata.md",
-    "kamus/07-terverifikasi/tagalog-1.md",
-    "kamus/07-terverifikasi/tetum-1.md",
-    "kamus/07-terverifikasi/thai-1.md",
-    "kamus/07-terverifikasi/vietnamese-1.md",
     "kamus/MAPPING.md",
     "kamus/README.md",
     "kamus/celah-lapisan.md",
     "kamus/peta-kata-silang.md",
     "mesin/README.md",
     "mesin/__init__.py",
-    "mesin/cepat/bank-burmese.pkl",
     "mesin/cepat/bank-chinese.pkl",
     "mesin/cepat/bank-english.pkl",
     "mesin/cepat/bank-indonesian.pkl",
     "mesin/cepat/bank-japanese.pkl",
-    "mesin/cepat/bank-khmer.pkl",
     "mesin/cepat/bank-korean.pkl",
-    "mesin/cepat/bank-lao.pkl",
-    "mesin/cepat/bank-malay.pkl",
     "mesin/cepat/bank-russian.pkl",
-    "mesin/cepat/bank-tagalog.pkl",
-    "mesin/cepat/bank-tetum.pkl",
-    "mesin/cepat/bank-thai.pkl",
-    "mesin/cepat/bank-vietnamese.pkl",
     "mesin/cepat/kosakata.pkl",
     "mesin/cepat/ngram.pkl",
     "mesin/cepat/pos.pkl",
@@ -797,21 +621,12 @@
   },
   {
    "path": "kamus/01-kata/README.md",
-   "sha256": "ba0cea9ccabd1b3fe977a1f976e8ad1b0f7682398dd2bb0f8459f7bfa2fb000b",
-   "ukuran": 1044,
+   "sha256": "2929089b5cb4b5be63686a40d2dd00da92cccd119193c984359b9738b6dcfa7e",
+   "ukuran": 892,
    "tier": "full",
    "bahasa": "-",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "JMdict (header berkas)"
-  },
-  {
-   "path": "kamus/01-kata/burmese-1.md",
-   "sha256": "30e399889a2359201debc75099b55fc4762eb574bc3de6c02c0c75e870cdd183",
-   "ukuran": 578666,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
   },
   {
    "path": "kamus/01-kata/chinese-1.md",
@@ -1318,15 +1133,6 @@
    "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
   },
   {
-   "path": "kamus/01-kata/khmer-1.md",
-   "sha256": "e9e85f36e387a3cead5c48973851c91a100e1201daabbce110b26e9ee76ae1cd",
-   "ukuran": 1494578,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
    "path": "kamus/01-kata/korean-1.md",
    "sha256": "68c116eead343cf8c60da20f163d1a5a59ba4e7a7ec2322329f80defec54de73",
    "ukuran": 1389768,
@@ -1404,42 +1210,6 @@
    "ukuran": 1613678,
    "tier": "full",
    "bahasa": "korean",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
-   "path": "kamus/01-kata/lao-1.md",
-   "sha256": "57d129adb833c1e42f2387a37fd58dc058374ef709b5c3778958d42dca1f6a54",
-   "ukuran": 1667117,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
-   "path": "kamus/01-kata/malay-1.md",
-   "sha256": "197eddec2def78075c8efb04baf7785db33c2d7264dbd021c9c5c9d4a1fbc9ff",
-   "ukuran": 1433375,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
-   "path": "kamus/01-kata/malay-2.md",
-   "sha256": "c972d1ffd9eeebf715e7a06564cf6ebcfb80e84234421493a799f7b155b6801e",
-   "ukuran": 1592582,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
-   "path": "kamus/01-kata/malay-3.md",
-   "sha256": "fe778d3d7fa86d269d22b4dc6345ca86e394a380e5d0e1b3da78dbbb041ea63b",
-   "ukuran": 789,
-   "tier": "full",
-   "bahasa": "malay",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
   },
@@ -1606,121 +1376,13 @@
    "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
   },
   {
-   "path": "kamus/01-kata/tagalog-1.md",
-   "sha256": "31ad5eca06b176e62702ba1ece433dc24c7f0e4b9f96d6ad34045fa1eefe41ad",
-   "ukuran": 1397372,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
-   "path": "kamus/01-kata/tagalog-2.md",
-   "sha256": "6d3cc351c15186a3e6ae28d649fc8c6d0e9975cc03de88c2b5586ff54725d9d5",
-   "ukuran": 1665882,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
-   "path": "kamus/01-kata/tagalog-3.md",
-   "sha256": "2bcaf80e9860100b3a1d0ba557333f3b3b89201110c8a58f3ad961486f909204",
-   "ukuran": 1744945,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
-   "path": "kamus/01-kata/tagalog-4.md",
-   "sha256": "99b94a57b13f2f3948e5138c07a7f09cc50e39638a56c8958b778acf0bbe2416",
-   "ukuran": 1490795,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
-   "path": "kamus/01-kata/tetum-1.md",
-   "sha256": "4a95f1f2525e0b35ec43a73a8ff7554d028c0ca6622293fc2293b58cd1c51e17",
-   "ukuran": 689884,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
-   "path": "kamus/01-kata/thai-1.md",
-   "sha256": "0237502e57166b3f118d7b85a5937c94fb29ba3f4a3b4343b0ae44e8cef24cc1",
-   "ukuran": 1810806,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
-   "path": "kamus/01-kata/thai-2.md",
-   "sha256": "f87be30e2de1c5f0065b7f565b579bdaeef5436dcefa6947020c3f5c964a039a",
-   "ukuran": 2872998,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
-   "path": "kamus/01-kata/thai-3.md",
-   "sha256": "4f058e794ff0901dc009bd447ed606deae5a3800d7ec3623361e2ed8e501184e",
-   "ukuran": 2947060,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
-   "path": "kamus/01-kata/thai-4.md",
-   "sha256": "a7f857971f47c99c768ad8239a88cd92922a3faab54cd840aceee4d9af63e55f",
-   "ukuran": 604484,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
-   "path": "kamus/01-kata/vietnamese-1.md",
-   "sha256": "90465cdc34865c138dd791ad0f555fd9e82be0da1239113c4d016d7c75d6e273",
-   "ukuran": 1707640,
-   "tier": "full",
-   "bahasa": "vietnamese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
-   "path": "kamus/01-kata/vietnamese-2.md",
-   "sha256": "1731f2ce6e6d52b5420cb6be13c99054ce704e4846bc6ae2e95f3515a38ce590",
-   "ukuran": 1342691,
-   "tier": "full",
-   "bahasa": "vietnamese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan campuran: inventaris korpus + kamus luar + kandidat kaikki (header berkas) — syarat terkuat"
-  },
-  {
    "path": "kamus/02-kalimat/README.md",
-   "sha256": "76cc4dd56f4fa4a51fe9aa7c7d7625de27cd5dc29bb4846d372ba0f6812f51cf",
-   "ukuran": 647,
+   "sha256": "8bec9dfbfc0436d9f338259c03340f072f92d44e9d26dd7e3a38611fef598bdd",
+   "ukuran": 645,
    "tier": "full",
    "bahasa": "-",
    "lisensi": "cc-by",
    "sumber_lisensi": "Tatoeba CC BY 2.0 (sumber-kalimat.md)"
-  },
-  {
-   "path": "kamus/02-kalimat/burmese.md",
-   "sha256": "7d68bb1ad03e99775b50ed41fc22752977403750ae8e19aeb3fd7c360dc73d04",
-   "ukuran": 16544491,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "Tatoeba (header berkas)"
   },
   {
    "path": "kamus/02-kalimat/chinese.md",
@@ -1759,38 +1421,11 @@
    "sumber_lisensi": "JMdict (header berkas)"
   },
   {
-   "path": "kamus/02-kalimat/khmer.md",
-   "sha256": "885671ef79b01bf9cfed752fa8e64702248f41e4b5340cc3e5463344e88e996a",
-   "ukuran": 12662687,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "Tatoeba (header berkas)"
-  },
-  {
    "path": "kamus/02-kalimat/korean.md",
    "sha256": "2157fe29a3d3da65b41bd7ae4e26ebff7523c0c781635b8de9f8f08ee86835ba",
    "ukuran": 245672,
    "tier": "full",
    "bahasa": "korean",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "Tatoeba (header berkas)"
-  },
-  {
-   "path": "kamus/02-kalimat/lao.md",
-   "sha256": "185b01a6a335f8e282d590fd78c7dc8547efeb5edc2193ea29fe463cf79fff87",
-   "ukuran": 11037939,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "Tatoeba (header berkas)"
-  },
-  {
-   "path": "kamus/02-kalimat/malay.md",
-   "sha256": "9b231663431024aced1484a5c96cc29c430b31285cb98c70ebbe0664899cf905",
-   "ukuran": 258356,
-   "tier": "full",
-   "bahasa": "malay",
    "lisensi": "cc-by",
    "sumber_lisensi": "Tatoeba (header berkas)"
   },
@@ -1822,42 +1457,6 @@
    "sumber_lisensi": "Tatoeba (header berkas)"
   },
   {
-   "path": "kamus/02-kalimat/tagalog.md",
-   "sha256": "53aa15a2d96c4cfa7607368502abb61d87913aaa4c3b473006e5ac071c928304",
-   "ukuran": 409332,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "Tatoeba (header berkas)"
-  },
-  {
-   "path": "kamus/02-kalimat/tetum.md",
-   "sha256": "2c15eae4d782f9f882f984d6eb2ce1945837861773a008a37fc77a8031c2c2e1",
-   "ukuran": 330448,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "Tatoeba (header berkas)"
-  },
-  {
-   "path": "kamus/02-kalimat/thai.md",
-   "sha256": "3ff96cfa10ad94ad58f82ab79e7de060fd7ccf87d601094835085de55b3576af",
-   "ukuran": 633117,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "Tatoeba (header berkas)"
-  },
-  {
-   "path": "kamus/02-kalimat/vietnamese.md",
-   "sha256": "e90ce176d8703fda0e7c339eb0a8a88bfb29a57c017d14c905f6f0f5a17e1eab",
-   "ukuran": 89950,
-   "tier": "full",
-   "bahasa": "vietnamese",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "Tatoeba (header berkas)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/README.md",
    "sha256": "d4d4ec7f62de365508832a98ba141dbc072a25f0146417ec87c51dc318a22ed8",
    "ukuran": 751,
@@ -1865,15 +1464,6 @@
    "bahasa": "-",
    "lisensi": "cc-by",
    "sumber_lisensi": "Tatoeba (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/burmese.md",
-   "sha256": "20acdf5288dab45402c99ee30289f18d03bb88207a8352fb5e94c728dfe99a80",
-   "ukuran": 85778,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
   },
   {
    "path": "kamus/03-arti-dan-bukti/chinese.md",
@@ -1948,15 +1538,6 @@
    "sumber_lisensi": "JMdict (header berkas)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/khmer.md",
-   "sha256": "4f6a7f7924f8f8cadfdc4078f3cdd7faaba6603793d3bc5cc463463c20c22c0f",
-   "ukuran": 83171,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/korean.md",
    "sha256": "f9f64779cf3c44da9cc5e58468339e348ac758b9669669389aa6a6124310d6ff",
    "ukuran": 42335,
@@ -1973,24 +1554,6 @@
    "bahasa": "-",
    "lisensi": "cc-by",
    "sumber_lisensi": "Tatoeba (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/lao.md",
-   "sha256": "6e40bde997fd1964b646cdab81b10e54efa9d0e915924271e8b4ab6935675b83",
-   "ukuran": 37747,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/malay.md",
-   "sha256": "cb758aa5cc4ba1ce80fba1573dcbf9832dccb7a6df1535d19d0de964c5262077",
-   "ukuran": 41181,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
   },
   {
    "path": "kamus/03-arti-dan-bukti/mesin/README.md",
@@ -2254,60 +1817,6 @@
    "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/kamus-luar-burmese.jsonl",
-   "sha256": "0ebc99789a90b152b003912e1fc24a69d06a4f3a8bf53c04101623ffc0cf6b43",
-   "ukuran": 1218001,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary StarDict/Chuon Nath (kamus-luar-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/kamus-luar-khmer.jsonl",
-   "sha256": "3b0c387da6375b43cfb055a4e11733943833980098f1d3a2c9757fd09020a27d",
-   "ukuran": 11237031,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary StarDict/Chuon Nath (kamus-luar-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/kamus-luar-lao.jsonl",
-   "sha256": "abdea0be6dc87892084f41058af94900c680a73d09c9d67c307640edded3e640",
-   "ukuran": 618707,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary StarDict/Chuon Nath (kamus-luar-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/kamus-luar-tagalog.jsonl",
-   "sha256": "8890f95b4656f35c470e0f1519677608bc6d3821eb3522481c63c28154c78a60",
-   "ukuran": 45870585,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary StarDict/Chuon Nath (kamus-luar-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/kamus-luar-thai.jsonl",
-   "sha256": "a8f525933a725c5f23c891f15f9fc04973e725049239dd7c11b328f3ac390e9d",
-   "ukuran": 3773182,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary StarDict/Chuon Nath (kamus-luar-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-burmese-1.jsonl",
-   "sha256": "8ba502fba4c2d91e9ce37d7319737720054fa789d3346e61cbb94293da9f83c2",
-   "ukuran": 313889,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (kandidat)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-chinese-1.jsonl",
    "sha256": "afff5627a1b65ab51ac75e97955fb3ce4289004941ba67f8886729b04fae823b",
    "ukuran": 287325,
@@ -2317,65 +1826,11 @@
    "sumber_lisensi": "kaikki/Wiktionary (kandidat)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-khmer-1.jsonl",
-   "sha256": "9624bf66cdbde1ab57c146e96bae17fce04eb8d77f0c06579df4a171dc54592a",
-   "ukuran": 262845,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (kandidat)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-korean-1.jsonl",
    "sha256": "139784850578b9f4e13457f2e1177c64a2d1313d836007865b17627aaa52bc7f",
    "ukuran": 301315,
    "tier": "full",
    "bahasa": "korean",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (kandidat)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-lao-1.jsonl",
-   "sha256": "486e1eeae5ebf5c590db9fd8bf6e9ec6249d2d28fe81f838179570d2af395e4b",
-   "ukuran": 273713,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (kandidat)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-malay-1.jsonl",
-   "sha256": "9178f9f0f3abb40f90758234689f356a480a7429af6c38234d1d7005e1e2d749",
-   "ukuran": 258838,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (kandidat)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-tagalog-1.jsonl",
-   "sha256": "375a961c6cfba035e8541226735dd5c6a831124546cfffb3c9e49e8f456976a2",
-   "ukuran": 291739,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (kandidat)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-tetum-1.jsonl",
-   "sha256": "9eeddcc36e640061cd5122550a1f639c5f2bbbca283f807c81f398fa1466ff52",
-   "ukuran": 308134,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (kandidat)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-thai-1.jsonl",
-   "sha256": "59c37affc942d341e039a8910c4e96f5ea6f9fd1607e934e61f4cab775f4ba3d",
-   "ukuran": 287087,
-   "tier": "full",
-   "bahasa": "thai",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "kaikki/Wiktionary (kandidat)"
   },
@@ -2425,56 +1880,11 @@
    "sumber_lisensi": "kaikki/Wiktionary (kandidat)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/kandidat-online-malay-1.jsonl",
-   "sha256": "e3a62c4500f084276ba1d297ff670e6c823e948b5fea9328f4ea6e809c2c025a",
-   "ukuran": 30496,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/kandidat-online-russian-1.jsonl",
    "sha256": "00d8da5f4f9022acfa87659e9d3cf1350daf4d5e325ece6122b0d5e0112d1d15",
    "ukuran": 20911,
    "tier": "full",
    "bahasa": "russian",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/kandidat-online-tagalog-1.jsonl",
-   "sha256": "7a11c95c2fec4b9b05e460daa21551799b8924ecfaea051956e88b15addbee18",
-   "ukuran": 11387,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/kandidat-online-thai-1.jsonl",
-   "sha256": "bf969a52c37408706a92eba1ef9c1b85a08f1aae2bbf138966c999ab489d64f5",
-   "ukuran": 10370,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/kandidat-online-thai-2.jsonl",
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "ukuran": 0,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (kandidat)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/kandidat-online-vietnamese-1.jsonl",
-   "sha256": "f846043675eb9e521fa7916ce63ae6abc0a0af4fd0dd27a7de7e679081ef7c9f",
-   "ukuran": 8154,
-   "tier": "full",
-   "bahasa": "vietnamese",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "Wiktionary (header berkas)"
   },
@@ -2551,60 +1961,6 @@
    "sumber_lisensi": "Wordnet (header berkas)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/omw-malay-1.jsonl",
-   "sha256": "c57ccb146eae1491931f9e9955c85805417caed3041851b57416526b6f8495bc",
-   "ukuran": 5919649,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "mit",
-   "sumber_lisensi": "Wordnet (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/omw-malay-2.jsonl",
-   "sha256": "6087aad8102bdf39b1d0e6be61480699caafeb351bff086cfdf4afd153e7dceb",
-   "ukuran": 5940560,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "mit",
-   "sumber_lisensi": "Wordnet (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/omw-malay-3.jsonl",
-   "sha256": "4b7279ef8ba13f838e284a7c2dd4ea121264a910151b8596dea70221d1625020",
-   "ukuran": 5905833,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "mit",
-   "sumber_lisensi": "Wordnet (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/omw-malay-4.jsonl",
-   "sha256": "aa58baa731fb860720a5e111d99e23965b8d24cb3c3c53aab4c6045cf50f5114",
-   "ukuran": 4833248,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "mit",
-   "sumber_lisensi": "Wordnet (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/omw-thai-1.jsonl",
-   "sha256": "2e9417fc9156036858b6e3e3b527ea11ab881d6ac4d0159fbd5b4d19faffc2b5",
-   "ukuran": 6935795,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "mit",
-   "sumber_lisensi": "Wordnet (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/omw-thai-2.jsonl",
-   "sha256": "6838fce8a2ceb7d4e261962806441bc75d47672152fa9677b966b60271535752",
-   "ukuran": 2802118,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "mit",
-   "sumber_lisensi": "Wordnet (header berkas)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/online-cache.json",
    "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
    "ukuran": 2,
@@ -2659,15 +2015,6 @@
    "sumber_lisensi": "Wiktionary (header berkas)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-en-malay-1.jsonl",
-   "sha256": "4a14d7ae93843442d35ff735c881e5da10102157bc0f2538266af8ae16099870",
-   "ukuran": 2170669,
-   "tier": "full",
-   "bahasa": "english",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/padanan-en-russian-1.jsonl",
    "sha256": "afa061cf7cf45ce5f69f2af8b8cfb7e1a9d1ff610b867a8ce800b6791a5a3c70",
    "ukuran": 7685627,
@@ -2684,60 +2031,6 @@
    "bahasa": "english",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-en-tagalog-1.jsonl",
-   "sha256": "70d301ba4820432a97af5fda21202c0d7170742821ad2f6991a27970cf53814c",
-   "ukuran": 2042049,
-   "tier": "full",
-   "bahasa": "english",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-en-thai-1.jsonl",
-   "sha256": "b0315185d1f69969b5e212d5778a721fa3f2f9d56066766317c86a9d09a6e04b",
-   "ukuran": 2511190,
-   "tier": "full",
-   "bahasa": "english",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-en-vietnamese-1.jsonl",
-   "sha256": "9f06140441e73adfd43bd2c350f0973ef2e04714df066bafa51ea739ae7fb6fd",
-   "ukuran": 3224340,
-   "tier": "full",
-   "bahasa": "english",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-burmese-1.jsonl",
-   "sha256": "a3462c2c628f03d3c979601e94546bffb2aa2e74a4e85aaeee99e8a54f809e88",
-   "ukuran": 1239686,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-burmese-2.jsonl",
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "ukuran": 0,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-burmese-3.jsonl",
-   "sha256": "74e1ab2aed664a1595785363fc5224162df5d66d2340db217382691279f28391",
-   "ukuran": 3113,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
   },
   {
    "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-chinese-1.jsonl",
@@ -3064,33 +2357,6 @@
    "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-khmer-1.jsonl",
-   "sha256": "148efe4d218552146df9a41ce4829a69c570cb935adcf124604c74f70a04dd20",
-   "ukuran": 1382373,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-khmer-2.jsonl",
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "ukuran": 0,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-khmer-3.jsonl",
-   "sha256": "bf11eba663c47402e5bf0a21d4d9dac8970500b3146b45ffccbe25758cca625f",
-   "ukuran": 2292,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-korean-1.jsonl",
    "sha256": "5de36cdd46e0db18b4906ba6137d0c470bcf3440f74f6947d8d9138df97b4d2e",
    "ukuran": 2907951,
@@ -3114,60 +2380,6 @@
    "ukuran": 0,
    "tier": "full",
    "bahasa": "korean",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-lao-1.jsonl",
-   "sha256": "6cdc9276e2042d4efeca8be231ae28d2cd0f887ab1aa20fc5ea51ca7da0a1d1f",
-   "ukuran": 324033,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-lao-2.jsonl",
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "ukuran": 0,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-lao-3.jsonl",
-   "sha256": "085c51641c0a90639890644cb41072fcc467e52a998a865f837da70443265b8a",
-   "ukuran": 2289,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-malay-1.jsonl",
-   "sha256": "e4c60f7490406af1c0bc0a451b96d81c70353b2be041213d2bd76758fe9fe0b5",
-   "ukuran": 2346668,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-malay-2.jsonl",
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "ukuran": 0,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-malay-3.jsonl",
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "ukuran": 0,
-   "tier": "full",
-   "bahasa": "malay",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
   },
@@ -3258,114 +2470,6 @@
    "ukuran": 0,
    "tier": "full",
    "bahasa": "russian",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-tagalog-1.jsonl",
-   "sha256": "50f83c5fffcb57c4ff335b64a00645a54afdedaaa6be16bbae012bfa4f42c8d7",
-   "ukuran": 5066326,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-tagalog-2.jsonl",
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "ukuran": 0,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-tagalog-3.jsonl",
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "ukuran": 0,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-tetum-1.jsonl",
-   "sha256": "71bc8b5132b4c18800070eda6aa77329117c8a71e6d88a3d90d75abac8804491",
-   "ukuran": 79487,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-tetum-2.jsonl",
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "ukuran": 0,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-tetum-3.jsonl",
-   "sha256": "06e18e892d9c00e547ee95507b273ef6fbb691e4376ab81e8f30d3b9f69f7d5b",
-   "ukuran": 143,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-thai-1.jsonl",
-   "sha256": "02978c1e043f7d64f99396d05472c1dc47ca241e28248f8563d07e077c2cf4f9",
-   "ukuran": 3659497,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-thai-2.jsonl",
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "ukuran": 0,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-thai-3.jsonl",
-   "sha256": "2b819abd6e77c9e89d013fd38b6b67fbc5c2706b9c72bc57a61ec57789f6bcd2",
-   "ukuran": 3035,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-vietnamese-1.jsonl",
-   "sha256": "1aad268f4f67e149cac45eb7aee1fd885c97029167d1b7b21100c4bd5a3fefc0",
-   "ukuran": 3350413,
-   "tier": "full",
-   "bahasa": "vietnamese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-vietnamese-2.jsonl",
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "ukuran": 0,
-   "tier": "full",
-   "bahasa": "vietnamese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-vietnamese-3.jsonl",
-   "sha256": "f6083ac0cf0e573d7f01682b14683b7b11e6bd38edf41cc69578a4ea9da82a9b",
-   "ukuran": 14980,
-   "tier": "full",
-   "bahasa": "vietnamese",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "kaikki/Wiktionary (padanan-kandidat-*)"
   },
@@ -3505,15 +2609,6 @@
    "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/status-arti-burmese.jsonl",
-   "sha256": "06f917fc26e0dc0db757d55a69be95debcb006a295493b89d288548f74509727",
-   "ukuran": 1041486,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/status-arti-chinese.jsonl",
    "sha256": "b562ea990aa46c4b865906e7fea68c22951ebf88983d7bcb733308461fc5f4a3",
    "ukuran": 30144195,
@@ -3550,15 +2645,6 @@
    "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/status-arti-khmer.jsonl",
-   "sha256": "a4dda71a92b9f3ae58bd7c6be0b9a81c9c89358cb7b5ace6142731cc3fe1d042",
-   "ukuran": 2603265,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/status-arti-korean.jsonl",
    "sha256": "ff1a6f7a9e597338d09fd3b1d9dc58b83fca00baa9f17d6aa9f7212f1515f950",
    "ukuran": 27194460,
@@ -3568,65 +2654,11 @@
    "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/status-arti-lao.jsonl",
-   "sha256": "0da30ceeb3746fcd1ed2f7855ef082308464c72ff23fe4648ac0ea17d512a5b6",
-   "ukuran": 2933366,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/status-arti-malay.jsonl",
-   "sha256": "e29aa7c9a21a9eb3883363fc7f213ad4abb0f06df650a68e1164e3d961408509",
-   "ukuran": 5999733,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/status-arti-russian.jsonl",
    "sha256": "4970ab17b814ed36069d449a6fcf383d264c89db27fa47403daef6aa9f597946",
    "ukuran": 61730457,
    "tier": "full",
    "bahasa": "russian",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/status-arti-tagalog.jsonl",
-   "sha256": "c5a25ff45fbc01a2754450d984c5a6794e2683c4772991f5c7c8c925bd1b3f41",
-   "ukuran": 11304360,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/status-arti-tetum.jsonl",
-   "sha256": "66cb4dfe1c8f9ce9a872c2d5851da53e59eb85f1a98099ddc0d736c95c070ce9",
-   "ukuran": 1489649,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/status-arti-thai.jsonl",
-   "sha256": "c5ee2ad08fa81273a4844db7378ff2f7ee6ba289be77f879e0ec84d8e3a03bd0",
-   "ukuran": 12810291,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/status-arti-vietnamese.jsonl",
-   "sha256": "3379b1eae1529ee659c88c9a56dbf7f328899ce4f8aedfebee915824fe9144ea",
-   "ukuran": 5707745,
-   "tier": "full",
-   "bahasa": "vietnamese",
    "lisensi": "apache-2.0",
    "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
   },
@@ -3672,33 +2704,6 @@
    "ukuran": 1578,
    "tier": "full",
    "bahasa": "-",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/tagalog.md",
-   "sha256": "69fef1cd2332b8dfdbff9b53046c3471ffb7ba2000876f5d25c9ef4324cccdde",
-   "ukuran": 62462,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/tetum.md",
-   "sha256": "2145beeb61c4af58934b48d2087904c79e968027f4e47c098db38f692b853041",
-   "ukuran": 17424,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/thai.md",
-   "sha256": "0b2846edcd325e0eb2ece2d80fb0fa91de246896c9c97e2562fca83a2ed34fbe",
-   "ukuran": 82122,
-   "tier": "full",
-   "bahasa": "thai",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "Wiktionary (header berkas)"
   },
@@ -3766,15 +2771,6 @@
    "sumber_lisensi": "Wiktionary Swadesh (sumber-arti.md)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/verifikasi-malay.md",
-   "sha256": "428993b14106e34f439f8d55e4152dcf0ad0e39eb33cbeda204d48774a494759",
-   "ukuran": 18484,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/verifikasi-ms-multi-sense.md",
    "sha256": "4eb9c085b57ca2769635572f89258f99bdd755ca4858c67f3aa965e5e102252f",
    "ukuran": 2806,
@@ -3802,15 +2798,6 @@
    "sumber_lisensi": "Wiktionary Swadesh (sumber-arti.md)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/verifikasi-tagalog.md",
-   "sha256": "9ade9ceb299fbb875baca8617d2086acb7e981616417094d0b9cc07f5bd1d86a",
-   "ukuran": 3513,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary Swadesh (sumber-arti.md)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/verifikasi-tet-multi-sense.md",
    "sha256": "72ffd4bbcdaacbf89c69dc021244b404fd6828623f4e07ca0f1faef193e7a75c",
    "ukuran": 303,
@@ -3827,15 +2814,6 @@
    "bahasa": "thai",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "Wiktionary Swadesh (sumber-arti.md)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/verifikasi-thai.md",
-   "sha256": "0c122fcd1f24af0ec72833a4e431322c9f5f628547d92883c71f6058ba317133",
-   "ukuran": 35107,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
   },
   {
    "path": "kamus/03-arti-dan-bukti/verifikasi-tl-multi-sense.md",
@@ -3856,15 +2834,6 @@
    "sumber_lisensi": "Wiktionary Swadesh (sumber-arti.md)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/verifikasi-vietnamese.md",
-   "sha256": "e5a796d64d1aeab19353a469135a68404ff499ec2bd4d389b00614590b68d47d",
-   "ukuran": 3713,
-   "tier": "full",
-   "bahasa": "vietnamese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary Swadesh (sumber-arti.md)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/verifikasi-zh-multi-sense.md",
    "sha256": "7215ba4c1c36c9141efd54fbcd38dfeec30d13ab6a7387b65906d279c3a3d2ef",
    "ukuran": 2849,
@@ -3872,15 +2841,6 @@
    "bahasa": "chinese",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "Wiktionary Swadesh (sumber-arti.md)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/vietnamese.md",
-   "sha256": "b4ab7d783456ee0cea96ccfac267e92746d80cd5e428dc853481183c2cc7c68e",
-   "ukuran": 43013,
-   "tier": "full",
-   "bahasa": "vietnamese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
   },
   {
    "path": "kamus/04-tata-bahasa/README.md",
@@ -3897,15 +2857,6 @@
    "ukuran": 3523,
    "tier": "full",
    "bahasa": "-",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "POS Swadesh 207 = Wiktionary Swadesh CC BY-SA 4.0 (sumber-arti.md)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/burmese.md",
-   "sha256": "3ec1cc266305329f27146ca3064b5292a8c11e0018cb1f590949928506580cf4",
-   "ukuran": 3490,
-   "tier": "full",
-   "bahasa": "burmese",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "POS Swadesh 207 = Wiktionary Swadesh CC BY-SA 4.0 (sumber-arti.md)"
   },
@@ -3964,15 +2915,6 @@
    "sumber_lisensi": "POS Swadesh 207 = Wiktionary Swadesh CC BY-SA 4.0 (sumber-arti.md)"
   },
   {
-   "path": "kamus/04-tata-bahasa/khmer.md",
-   "sha256": "ec7d621593807897751b52ca0ea73a6e9adfa103ac0bdafa9039afbeda94c198",
-   "ukuran": 2918,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "POS Swadesh 207 = Wiktionary Swadesh CC BY-SA 4.0 (sumber-arti.md)"
-  },
-  {
    "path": "kamus/04-tata-bahasa/korean.md",
    "sha256": "226a7b67b5559b1d0892c7643638cfc0eb350d7c739ecdf1be361750b49fc9b7",
    "ukuran": 21383,
@@ -3980,15 +2922,6 @@
    "bahasa": "korean",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "POS Swadesh 207 = Wiktionary Swadesh CC BY-SA 4.0 (sumber-arti.md)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/label-burmese.json",
-   "sha256": "e0cffd85b06060173b563d0c6838367a66cd787d3246d50807d14fe91af35ca3",
-   "ukuran": 120880,
-   "tier": "lite",
-   "bahasa": "burmese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
   },
   {
    "path": "kamus/04-tata-bahasa/label-chinese.json",
@@ -4027,38 +2960,11 @@
    "sumber_lisensi": "Wiktionary (header berkas)"
   },
   {
-   "path": "kamus/04-tata-bahasa/label-khmer.json",
-   "sha256": "46fa3339d406ea1f2db65cceb8457537d418de055e64388a785469a4995954cf",
-   "ukuran": 191158,
-   "tier": "lite",
-   "bahasa": "khmer",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
    "path": "kamus/04-tata-bahasa/label-korean.json",
    "sha256": "6e6aee8b3f58bc3781adbf4360d581b7bd3494fec3e2e3108e2a521acf1108aa",
    "ukuran": 93075,
    "tier": "lite",
    "bahasa": "korean",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/label-lao.json",
-   "sha256": "8a341ce43151749d5c014685cfb599898f1732c8c9df8fe94e5ab6476169cd0a",
-   "ukuran": 123258,
-   "tier": "lite",
-   "bahasa": "lao",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/label-malay.json",
-   "sha256": "15dfd7b2428a9ee2ca4eaf6c9372d2591c10dc80a6504832a9e1b35e8b9d17aa",
-   "ukuran": 109271,
-   "tier": "lite",
-   "bahasa": "malay",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "Wiktionary (header berkas)"
   },
@@ -4072,60 +2978,6 @@
    "sumber_lisensi": "Wiktionary (header berkas)"
   },
   {
-   "path": "kamus/04-tata-bahasa/label-tagalog.json",
-   "sha256": "6043a7c9ae0f30a73df6afd19a991099e4de50cc5ed2349e7c665d716b1dc9f3",
-   "ukuran": 157780,
-   "tier": "lite",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/label-tetum.json",
-   "sha256": "958c7d76f2d28a35733bdd1523669d46690f285d4a6856b9cc90f8038c6f1cea",
-   "ukuran": 6540,
-   "tier": "lite",
-   "bahasa": "tetum",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/label-thai.json",
-   "sha256": "cbad35333bfe63a8da461dabc3c27768294f6bc63d2379aefaf223b167a85554",
-   "ukuran": 89914,
-   "tier": "lite",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/label-vietnamese.json",
-   "sha256": "5b3bac79169bb71ff0d4c43eef187cff0744db0b6a80a2ed90202e6db08d6fab",
-   "ukuran": 133757,
-   "tier": "lite",
-   "bahasa": "vietnamese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/lao.md",
-   "sha256": "3be03811e2eee82f96d00068e4b9e11e2a66ce460ad3e63fa83a1adbe4919548",
-   "ukuran": 2736,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "POS Swadesh 207 = Wiktionary Swadesh CC BY-SA 4.0 (sumber-arti.md)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/malay.md",
-   "sha256": "f4350136e16ee90f3602c1ecde463fae8582b6c6b1f147d8fa09bfb52b21ec34",
-   "ukuran": 24748,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "POS Swadesh 207 = Wiktionary Swadesh CC BY-SA 4.0 (sumber-arti.md)"
-  },
-  {
    "path": "kamus/04-tata-bahasa/mesin/README.md",
    "sha256": "083b4e1fae3bb906e85bdeb4d72195025685d64beac5622c9b999b7137136fb4",
    "ukuran": 354,
@@ -4133,15 +2985,6 @@
    "bahasa": "-",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "Wiktionary + tagger (MAPPING.md)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/mesin/cakupan-pos-burmese.jsonl",
-   "sha256": "5bdcbab2b4924f834b8dd51769a62bd39f1a282db7fc78db70eaa69fcf233b7e",
-   "ukuran": 1130635,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
   },
   {
    "path": "kamus/04-tata-bahasa/mesin/cakupan-pos-chinese.jsonl",
@@ -4180,38 +3023,11 @@
    "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
   },
   {
-   "path": "kamus/04-tata-bahasa/mesin/cakupan-pos-khmer.jsonl",
-   "sha256": "9c3ff14f96256fdab5b8b24d5a98fb5ced3d335c2668825002fa11a79a5035da",
-   "ukuran": 2913710,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
    "path": "kamus/04-tata-bahasa/mesin/cakupan-pos-korean.jsonl",
    "sha256": "9e54ba4761c814975a8b0ecd52d4856ffeab3cd07ce516a49ba5dc55913ac9fe",
    "ukuran": 31362289,
    "tier": "full",
    "bahasa": "korean",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/mesin/cakupan-pos-lao.jsonl",
-   "sha256": "6f13fad310bfd78c67ee8b724840d10d8d29c19c531d57dee8011254b494fb64",
-   "ukuran": 3351624,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/mesin/cakupan-pos-malay.jsonl",
-   "sha256": "a35bfa6d6c1bf4ba29c21c066721ca64d21a435d6e78360140a1cb7efc662aa9",
-   "ukuran": 6685172,
-   "tier": "full",
-   "bahasa": "malay",
    "lisensi": "apache-2.0",
    "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
   },
@@ -4223,51 +3039,6 @@
    "bahasa": "russian",
    "lisensi": "apache-2.0",
    "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/mesin/cakupan-pos-tagalog.jsonl",
-   "sha256": "8f1f1938f6d54337e0b9476bc0ca71a9dee9594f8499b94c4bd2ea23b1015f04",
-   "ukuran": 12913176,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/mesin/cakupan-pos-tetum.jsonl",
-   "sha256": "a7f28b17a506efade5dd03502b3ec9b9b67bb5dd94b1dc08ce12fd40ee54873d",
-   "ukuran": 1723187,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/mesin/cakupan-pos-thai.jsonl",
-   "sha256": "76779a87d3ee1025ba1de0f86195e7273db7db23d68e48dbb6193ef14b6c21a8",
-   "ukuran": 14033984,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/mesin/cakupan-pos-vietnamese.jsonl",
-   "sha256": "386e9b54ac08cc8d95c17ed1181d314b2fdea8f86e96c5153daea561d3908141",
-   "ukuran": 6415098,
-   "tier": "full",
-   "bahasa": "vietnamese",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "turunan buatan sendiri (status-arti/cakupan-pos)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/mesin/pos-burmese-1.jsonl",
-   "sha256": "5c6003adf464c5a71e5cf58b05a5779965a2548e8e60971b5f55d186991143e2",
-   "ukuran": 1058200,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
   },
   {
    "path": "kamus/04-tata-bahasa/mesin/pos-chinese-1.jsonl",
@@ -4342,38 +3113,11 @@
    "sumber_lisensi": "Wiktionary (header berkas)"
   },
   {
-   "path": "kamus/04-tata-bahasa/mesin/pos-khmer-1.jsonl",
-   "sha256": "ca9e2e545cf610a2cfe68acf5bd82d372bba21cfecb531d7ca18959932dc96d3",
-   "ukuran": 1156406,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
    "path": "kamus/04-tata-bahasa/mesin/pos-korean-1.jsonl",
    "sha256": "9ebb292169554cecab53e7cc8341675889df3cc11a9bb581cf417931368ff509",
    "ukuran": 5153823,
    "tier": "full",
    "bahasa": "korean",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/mesin/pos-lao-1.jsonl",
-   "sha256": "06ff6d34f0eaca87385f25516bd5e09ccb5ed592671c4197cf2196362038ecad",
-   "ukuran": 281154,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/mesin/pos-malay-1.jsonl",
-   "sha256": "680f70e921ec2b184956853a70f60a15b8f79530c89843eb13611d3b7300e475",
-   "ukuran": 5128961,
-   "tier": "full",
-   "bahasa": "malay",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "Wiktionary (header berkas)"
   },
@@ -4401,42 +3145,6 @@
    "ukuran": 2965271,
    "tier": "full",
    "bahasa": "russian",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/mesin/pos-tagalog-1.jsonl",
-   "sha256": "9d0f5817c86c87a3d1f3a59917a0ef26c3293ea2e577d9292c8400927a37aa3d",
-   "ukuran": 3465689,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/mesin/pos-tetum-1.jsonl",
-   "sha256": "d845b29660271da839f876413ae7c3ffd5c9704df78202720c8acf6e8f53ac85",
-   "ukuran": 35748,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary + tagger (MAPPING.md)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/mesin/pos-thai-1.jsonl",
-   "sha256": "6bda60e44865688ee66d8321e1fefbce60ba83e1f25bfbe1d9baa6f24a6c0c5f",
-   "ukuran": 14541415,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/mesin/pos-vietnamese-1.jsonl",
-   "sha256": "5464697f97475cd6c5546f986c3d466e3b3be352337c929dcb0588e08b72ca5e",
-   "ukuran": 4102196,
-   "tier": "full",
-   "bahasa": "vietnamese",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "Wiktionary (header berkas)"
   },
@@ -4486,42 +3194,6 @@
    "sumber_lisensi": "Wiktionary (header berkas)"
   },
   {
-   "path": "kamus/04-tata-bahasa/tagalog.md",
-   "sha256": "3964bfee30dac741859b7da8f63e6505e924dd4e57bf199cfe999d5b2266acbd",
-   "ukuran": 25425,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "POS Swadesh 207 = Wiktionary Swadesh CC BY-SA 4.0 (sumber-arti.md)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/tetum.md",
-   "sha256": "afed1a3d94d1291be53d5920c30348613e322f3a0fe5cb3a52837747ca0e8e38",
-   "ukuran": 2519,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "POS Swadesh 207 = Wiktionary Swadesh CC BY-SA 4.0 (sumber-arti.md)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/thai.md",
-   "sha256": "583a056b236b6f4578d06266aea816474b38bfc26c65daab567d316120d9a9dc",
-   "ukuran": 29320,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "POS Swadesh 207 = Wiktionary Swadesh CC BY-SA 4.0 (sumber-arti.md)"
-  },
-  {
-   "path": "kamus/04-tata-bahasa/vietnamese.md",
-   "sha256": "c2d388866976a50de31321fbacac0b1a4f5e4d953f563e22ed764d24a6332051",
-   "ukuran": 26203,
-   "tier": "full",
-   "bahasa": "vietnamese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "POS Swadesh 207 = Wiktionary Swadesh CC BY-SA 4.0 (sumber-arti.md)"
-  },
-  {
    "path": "kamus/05-perluasan-frekuensi/README.md",
    "sha256": "d440e5fbaffae5c38949811f3fc032706b34c23e090cd7e8cc5c8e461ae18c1a",
    "ukuran": 642,
@@ -4529,15 +3201,6 @@
    "bahasa": "-",
    "lisensi": "apache-2.0",
    "sumber_lisensi": "dokumentasi orisinal repo (penyusunan orisinal = Apache-2.0, sumber-kalimat.md)"
-  },
-  {
-   "path": "kamus/05-perluasan-frekuensi/inventaris-burmese.txt",
-   "sha256": "30e4437718351d9a6eee4653dd308eebf8b8f945d9e7311407eb094a19d0300e",
-   "ukuran": 381511,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan inventaris 01-kata (identik; gerbang P2 uji_tahap7)"
   },
   {
    "path": "kamus/05-perluasan-frekuensi/inventaris-chinese.txt",
@@ -4576,15 +3239,6 @@
    "sumber_lisensi": "turunan inventaris 01-kata (identik; gerbang P2 uji_tahap7)"
   },
   {
-   "path": "kamus/05-perluasan-frekuensi/inventaris-khmer.txt",
-   "sha256": "d99da932915efb211af2e289ac0cf9cad7ad040f9d6a322baa4950024aaec726",
-   "ukuran": 968047,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan inventaris 01-kata (identik; gerbang P2 uji_tahap7)"
-  },
-  {
    "path": "kamus/05-perluasan-frekuensi/inventaris-korean.txt",
    "sha256": "fa697a3e70195b2c1c81aad0b23a79d76c81669bcc616618b000aa4bfe2a383b",
    "ukuran": 8665850,
@@ -4594,65 +3248,11 @@
    "sumber_lisensi": "turunan inventaris 01-kata (identik; gerbang P2 uji_tahap7)"
   },
   {
-   "path": "kamus/05-perluasan-frekuensi/inventaris-lao.txt",
-   "sha256": "39746dfbd1eb65469b46367380b9993d24cd966885152eefbc36b53bc9d643de",
-   "ukuran": 1043316,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan inventaris 01-kata (identik; gerbang P2 uji_tahap7)"
-  },
-  {
-   "path": "kamus/05-perluasan-frekuensi/inventaris-malay.txt",
-   "sha256": "58b538ac895ae2e11a81ad98ac9b2d6ac79fd2884c3da94b352c10ce645064ae",
-   "ukuran": 1636789,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan inventaris 01-kata (identik; gerbang P2 uji_tahap7)"
-  },
-  {
    "path": "kamus/05-perluasan-frekuensi/inventaris-russian.txt",
    "sha256": "e6c5ca552018c9df14f10408f496c0385dec983a00d22d7481fd50c8a7b6b1de",
    "ukuran": 23305312,
    "tier": "full",
    "bahasa": "russian",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan inventaris 01-kata (identik; gerbang P2 uji_tahap7)"
-  },
-  {
-   "path": "kamus/05-perluasan-frekuensi/inventaris-tagalog.txt",
-   "sha256": "8a9962efd5f2d67772abfe5679f6905e87524d017177de465e60abc4051a3eb9",
-   "ukuran": 3681680,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan inventaris 01-kata (identik; gerbang P2 uji_tahap7)"
-  },
-  {
-   "path": "kamus/05-perluasan-frekuensi/inventaris-tetum.txt",
-   "sha256": "2debd3e2fd70580b4a7a7a94d316deb20b86d74f1e6ee915fcc7c4809133124e",
-   "ukuran": 313587,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan inventaris 01-kata (identik; gerbang P2 uji_tahap7)"
-  },
-  {
-   "path": "kamus/05-perluasan-frekuensi/inventaris-thai.txt",
-   "sha256": "21e24c3c929e09d783f62d2aba63e31eb0fe72168ae20c03f496bbb87ae71303",
-   "ukuran": 5932296,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "turunan inventaris 01-kata (identik; gerbang P2 uji_tahap7)"
-  },
-  {
-   "path": "kamus/05-perluasan-frekuensi/inventaris-vietnamese.txt",
-   "sha256": "3035fdc42ace776e43526e8f8b9eb99470e5a591df41e9d727f4b8176f0c0475",
-   "ukuran": 1778211,
-   "tier": "full",
-   "bahasa": "vietnamese",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "turunan inventaris 01-kata (identik; gerbang P2 uji_tahap7)"
   },
@@ -4673,15 +3273,6 @@
    "bahasa": "-",
    "lisensi": "apache-2.0",
    "sumber_lisensi": "dokumentasi orisinal repo (penyusunan orisinal = Apache-2.0, sumber-kalimat.md)"
-  },
-  {
-   "path": "kamus/06-kelancaran/kosakata-01-burmese.txt",
-   "sha256": "e868833026cab9cc093acc2ed605f007f9ce4eaf39d7b2f3eaf1ed7a356f0c57",
-   "ukuran": 381511,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "artefak turunan 01-kata (README lapis 06)"
   },
   {
    "path": "kamus/06-kelancaran/kosakata-01-chinese.txt",
@@ -4720,15 +3311,6 @@
    "sumber_lisensi": "artefak turunan 01-kata (README lapis 06)"
   },
   {
-   "path": "kamus/06-kelancaran/kosakata-01-khmer.txt",
-   "sha256": "7714ec14f4e100f0e43a69d8444a170c7437d707d215f5c09fcbb3132511fd71",
-   "ukuran": 968047,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "artefak turunan 01-kata (README lapis 06)"
-  },
-  {
    "path": "kamus/06-kelancaran/kosakata-01-korean.txt",
    "sha256": "2e5e6d5b35def167531f50a604bdabaf3b0429f31d6f57e16373215698fed1af",
    "ukuran": 8665850,
@@ -4738,65 +3320,11 @@
    "sumber_lisensi": "artefak turunan 01-kata (README lapis 06)"
   },
   {
-   "path": "kamus/06-kelancaran/kosakata-01-lao.txt",
-   "sha256": "516f838269f31a96ff271932b8586b06347bfbe0ced3416306381e4ac1fef09f",
-   "ukuran": 1043316,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "artefak turunan 01-kata (README lapis 06)"
-  },
-  {
-   "path": "kamus/06-kelancaran/kosakata-01-malay.txt",
-   "sha256": "6ef77d227765d7ab729fb935cf50f591f5e0b797843c47ae52e03586960d03a0",
-   "ukuran": 1636789,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "artefak turunan 01-kata (README lapis 06)"
-  },
-  {
    "path": "kamus/06-kelancaran/kosakata-01-russian.txt",
    "sha256": "02966eb93374af75e1944e797e33e937cb82176f2e3a8833cd1f0eeecb2c0f57",
    "ukuran": 23305312,
    "tier": "full",
    "bahasa": "russian",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "artefak turunan 01-kata (README lapis 06)"
-  },
-  {
-   "path": "kamus/06-kelancaran/kosakata-01-tagalog.txt",
-   "sha256": "19819cea547c4846d1f9a1c2935a04bf01985b347f88b2f7c9e77228698034ef",
-   "ukuran": 3681680,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "artefak turunan 01-kata (README lapis 06)"
-  },
-  {
-   "path": "kamus/06-kelancaran/kosakata-01-tetum.txt",
-   "sha256": "87e92a17a5af4d85cf518c46e1d0f27d2ac3433cb2f97242fa09d4b492496440",
-   "ukuran": 313587,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "artefak turunan 01-kata (README lapis 06)"
-  },
-  {
-   "path": "kamus/06-kelancaran/kosakata-01-thai.txt",
-   "sha256": "4d602e3877b0825d3980a18a4002d6669223879a44f8e927777d3a59a492a425",
-   "ukuran": 5932296,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "artefak turunan 01-kata (README lapis 06)"
-  },
-  {
-   "path": "kamus/06-kelancaran/kosakata-01-vietnamese.txt",
-   "sha256": "1249bd4352b031f95f5a40954bd49a5dafaf69f0f2e0eab7863fd4bdfeb3f4fd",
-   "ukuran": 1778211,
-   "tier": "full",
-   "bahasa": "vietnamese",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "artefak turunan 01-kata (README lapis 06)"
   },
@@ -4829,21 +3357,12 @@
   },
   {
    "path": "kamus/07-terverifikasi/README.md",
-   "sha256": "9444eec799159cd29ecafadb3609e0191a48d2e9f4dd0d61ec58784c564d7617",
-   "ukuran": 1559,
+   "sha256": "ec0faa1f762d57deb3b574af41af51f78c94dd64bd404bec870dc40e95992def",
+   "ukuran": 1585,
    "tier": "lite",
    "bahasa": "-",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/07-terverifikasi/burmese-1.md",
-   "sha256": "7fbb5d608069da00821f0f7f5387d6f3d7b72d18e4d73ce68136f85a6db70c21",
-   "ukuran": 309759,
-   "tier": "lite",
-   "bahasa": "burmese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
   },
   {
    "path": "kamus/07-terverifikasi/chinese-1.md",
@@ -4882,38 +3401,11 @@
    "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
   },
   {
-   "path": "kamus/07-terverifikasi/khmer-1.md",
-   "sha256": "35b9e39a8490f74e6e765aa73ab6f6dbb5d108d92c49e358e361af59c4d8d275",
-   "ukuran": 465394,
-   "tier": "lite",
-   "bahasa": "khmer",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
-  },
-  {
    "path": "kamus/07-terverifikasi/korean-1.md",
    "sha256": "140a5e851de525942df14742a7dfd8295201ae4a5f7e0ac66c818bf8682d9c2e",
    "ukuran": 993036,
    "tier": "lite",
    "bahasa": "korean",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
-  },
-  {
-   "path": "kamus/07-terverifikasi/lao-1.md",
-   "sha256": "a5217d840363f36fa6b25bc135361931dd3e79d71e2479f540dbfdb20baf31c4",
-   "ukuran": 281381,
-   "tier": "lite",
-   "bahasa": "lao",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
-  },
-  {
-   "path": "kamus/07-terverifikasi/malay-1.md",
-   "sha256": "2b5f356bc767b05c7ce89af614af084da004c7f07c4a725dbf754f416583ee83",
-   "ukuran": 586818,
-   "tier": "lite",
-   "bahasa": "malay",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
   },
@@ -4934,42 +3426,6 @@
    "bahasa": "-",
    "lisensi": "cc-by-sa",
    "sumber_lisensi": "Wiktionary (header berkas)"
-  },
-  {
-   "path": "kamus/07-terverifikasi/tagalog-1.md",
-   "sha256": "f1fd6f148303ca85275eb415a1782a4d57e73eec274d79488a24252a0444631b",
-   "ukuran": 217430,
-   "tier": "lite",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
-  },
-  {
-   "path": "kamus/07-terverifikasi/tetum-1.md",
-   "sha256": "2acb2fe63369a6d405170237595907b6abbcbefc8b153d1cadeb630896bd2316",
-   "ukuran": 305279,
-   "tier": "lite",
-   "bahasa": "tetum",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
-  },
-  {
-   "path": "kamus/07-terverifikasi/thai-1.md",
-   "sha256": "03374fce4e601f8f20320aae26a63ab898c990b00d6caba008a338607ce311de",
-   "ukuran": 467196,
-   "tier": "lite",
-   "bahasa": "thai",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
-  },
-  {
-   "path": "kamus/07-terverifikasi/vietnamese-1.md",
-   "sha256": "8b0c80b295aad4d3e0e784f5a5d11383e07c3390a1754c8841aedc88ac23575d",
-   "ukuran": 778064,
-   "tier": "lite",
-   "bahasa": "vietnamese",
-   "lisensi": "cc-by-sa",
-   "sumber_lisensi": "padanan Wiktionary Swadesh CC BY-SA 4.0 + bukti Tatoeba/PanLex/ALT (sumber-arti.md, README 07)"
   },
   {
    "path": "kamus/MAPPING.md",
@@ -5026,15 +3482,6 @@
    "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
   },
   {
-   "path": "mesin/cepat/bank-burmese.pkl",
-   "sha256": "804cc04601880727255064047d9d7270845ce4299b492b22754f0c9473960148",
-   "ukuran": 605030,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
-  },
-  {
    "path": "mesin/cepat/bank-chinese.pkl",
    "sha256": "c27e71699b27f479611b6b9bd7b2836acc892f9ec97581f116c9bf8c107772fc",
    "ukuran": 6324629,
@@ -5071,15 +3518,6 @@
    "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
   },
   {
-   "path": "mesin/cepat/bank-khmer.pkl",
-   "sha256": "85a8abe2df20d163c533d7605f64ff5dc47e6c0eac170c9e94c4432d34f32604",
-   "ukuran": 785717,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
-  },
-  {
    "path": "mesin/cepat/bank-korean.pkl",
    "sha256": "d99968a5edfd7f41e41fb0ea78fa6c7908a16faf41e2b8f23460ae4e28d38640",
    "ukuran": 1598332,
@@ -5089,65 +3527,11 @@
    "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
   },
   {
-   "path": "mesin/cepat/bank-lao.pkl",
-   "sha256": "a303fffae5a8c151b98ddf7077ce370c1cc499668e2f9cc807564313d9c8aca6",
-   "ukuran": 369082,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
-  },
-  {
-   "path": "mesin/cepat/bank-malay.pkl",
-   "sha256": "fa89c2591540fcf39c50384c90ed1555c9b3193771b18ee039737743d51bad4d",
-   "ukuran": 861873,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
-  },
-  {
    "path": "mesin/cepat/bank-russian.pkl",
    "sha256": "d7a91857a9923c18d6c43372033586741be34f043f2433141d5691c5a7abc56c",
    "ukuran": 22604713,
    "tier": "full",
    "bahasa": "russian",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
-  },
-  {
-   "path": "mesin/cepat/bank-tagalog.pkl",
-   "sha256": "8b7f5bff9da76df2e04016e1837c0ae0e6d82b226776d7f7e7df39cb93025337",
-   "ukuran": 1135460,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
-  },
-  {
-   "path": "mesin/cepat/bank-tetum.pkl",
-   "sha256": "5153d8430ef68bab30e229d5ead18751a32170d0fd9a8c4b23063386d4f0486d",
-   "ukuran": 248576,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
-  },
-  {
-   "path": "mesin/cepat/bank-thai.pkl",
-   "sha256": "12d05febea7237208f499208f59abf850c57600782e5b6ca802917a61b9f6b0e",
-   "ukuran": 1590655,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "apache-2.0",
-   "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
-  },
-  {
-   "path": "mesin/cepat/bank-vietnamese.pkl",
-   "sha256": "f6f1d88879b21dceef1ef4a7915d3fc9a3455c79039f1f1e8d9bf9550259e6bf",
-   "ukuran": 1208357,
-   "tier": "full",
-   "bahasa": "vietnamese",
    "lisensi": "apache-2.0",
    "sumber_lisensi": "kode & metadata repo (kebijakan operator)"
   },
@@ -5180,8 +3564,8 @@
   },
   {
    "path": "mesin/common.py",
-   "sha256": "3f4157a4b2194f8cad97d087e43331c35ca62779bcc22f00a4488410b2a4272f",
-   "ukuran": 28769,
+   "sha256": "eb6b9ffa9d9cb2dd9f306838554ef640473278410b492ce8245d287fd3524ea3",
+   "ukuran": 28885,
    "tier": "full",
    "bahasa": "-",
    "lisensi": "apache-2.0",
@@ -5252,8 +3636,8 @@
   },
   {
    "path": "mesin/terjemahan.py",
-   "sha256": "a8d03c7515a1ce1c5369f97a653c059d328c192a85dd37dca33971ff76aa8c9d",
-   "ukuran": 180154,
+   "sha256": "8641e4f79729b360a372d5a4513bf45b510cfc5d92ef672e8964d0c7cdcbdde6",
+   "ukuran": 181525,
    "tier": "full",
    "bahasa": "-",
    "lisensi": "cc-by",
