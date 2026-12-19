@@ -67,24 +67,6 @@ def tool_ko(teks: str) -> str:
     return _per_baris(teks, f)
 
 
-def tool_th(teks: str) -> str:
-    """Thailand -> RTGS per KATA (pythainlp tokenize + royin) + buang
-    sisa tanda nada. Spasi antar kata = gaya manusia."""
-    import unicodedata
-    from pythainlp.tokenize import word_tokenize
-    from pythainlp.transliterate import romanize
-
-    def bersih(s: str) -> str:
-        s = unicodedata.normalize("NFD", s)
-        return "".join(c for c in s if not unicodedata.combining(c))
-
-    def f(l):
-        if any("฀" <= c <= "๿" for c in l):
-            kata = word_tokenize(l)
-            return bersih(" ".join(romanize(k) for k in kata if k.strip()))
-        return l
-    return _per_baris(teks, f)
-
 
 def tool_ru(teks: str) -> str:
     """Rusia -> gaya ISO9/GOST (transliterate, reversed) — sama dgn gaya manusia."""
@@ -100,63 +82,6 @@ def tool_ru(teks: str) -> str:
     return _per_baris(teks, f)
 
 
-def tool_my(teks: str) -> str:
-    """Birma -> Latin per suku (kamus+tata suku tulis-sendiri, romanisasi.py)."""
-    from romanisasi import _my_to_roman
-
-    def f(l):
-        return _my_to_roman(l) if any("\u1000" <= c <= "\u109F" for c in l) else l
-    return _per_baris(teks, f)
-
-
-def tool_lo(teks: str) -> str:
-    """Lao -> Thai (peta huruf) + pythainlp RTGS per kata (romanisasi.py)."""
-    from romanisasi import _lo_to_roman
-
-    def f(l):
-        return _lo_to_roman(l) if any("\u0e80" <= c <= "\u0eff" for c in l) else l
-    return _per_baris(teks, f)
-
-
-def tool_km(teks: str) -> str:
-    """Khmer -> Latin: anyascii (satu-satunya backend terpasang; ISC)."""
-    from anyascii import anyascii as _a
-
-    def f(l):
-        return _a(l) if any("\u1780" <= c <= "\u17ff" for c in l) else l
-    return _per_baris(teks, f)
-
-
-def tool_my(teks: str) -> str:
-    """Birma -> Latin per suku (kamus+tata suku tulis-sendiri, romanisasi.py)."""
-    from romanisasi import _my_to_roman
-
-    def f(l):
-        return _my_to_roman(l) if any("က" <= c <= "႟" for c in l) else l
-    return _per_baris(teks, f)
-
-
-def tool_lo(teks: str) -> str:
-    """Lao -> Thai (peta huruf) + pythainlp RTGS per kata (romanisasi.py)."""
-    from romanisasi import _lo_to_roman
-
-    def f(l):
-        return _lo_to_roman(l) if any("຀" <= c <= "໿" for c in l) else l
-    return _per_baris(teks, f)
-
-
-def tool_km(teks: str) -> str:
-    """Khmer -> Latin: anyascii (satu-satunya backend terpasang; ISC)."""
-    from anyascii import anyascii as _a
-
-    def f(l):
-        return _a(l) if any("ក" <= c <= "៿" for c in l) else l
-    return _per_baris(teks, f)
-
-
-BACKEND = {"ko": tool_ko, "my": tool_my, "lo": tool_lo, "km": tool_km,
-           "th": tool_th, "ru": tool_ru,
-           "my": tool_my, "lo": tool_lo, "km": tool_km}
 
 
 def main() -> int:

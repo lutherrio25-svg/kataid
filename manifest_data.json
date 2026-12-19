@@ -75,8 +75,8 @@
   },
   "full": {
    "deskripsi": "Paket penuh: mencakup CC BY-SA (JMdict · Wiktionary · NIKL) — sah komersial dengan atribusi + ShareAlike untuk data kamus termodifikasi",
-   "jumlah_berkas": 357,
-   "ukuran_total": 1920818308,
+   "jumlah_berkas": 334,
+   "ukuran_total": 1917859583,
    "berkas": [
     "kamus/00-karakter/README.md",
     "kamus/00-karakter/angka/README.md",
@@ -207,29 +207,14 @@
     "kamus/03-arti-dan-bukti/mesin/frasa-en-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/frasa-id.jsonl",
     "kamus/03-arti-dan-bukti/mesin/frasa-ja-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/frasa-km-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/frasa-ko-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/frasa-lo-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/frasa-ms-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/frasa-my-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/frasa-ru-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/frasa-th-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/frasa-tl-1.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/frasa-vi-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/frasa-zh-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/ibm1-en.jsonl",
     "kamus/03-arti-dan-bukti/mesin/ibm1-id.jsonl",
     "kamus/03-arti-dan-bukti/mesin/ibm1-ja.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/ibm1-km.jsonl",
     "kamus/03-arti-dan-bukti/mesin/ibm1-ko.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/ibm1-lo.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/ibm1-ms.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/ibm1-my.jsonl",
     "kamus/03-arti-dan-bukti/mesin/ibm1-ru.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/ibm1-tet.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/ibm1-th.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/ibm1-tl.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/ibm1-vi.jsonl",
     "kamus/03-arti-dan-bukti/mesin/ibm1-zh.jsonl",
     "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-chinese-1.jsonl",
     "kamus/03-arti-dan-bukti/mesin/kandidat-frasa-korpus-korean-1.jsonl",
@@ -308,16 +293,8 @@
     "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-en.jsonl",
     "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-id.jsonl",
     "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-ja.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-km.jsonl",
     "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-ko.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-lo.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-ms.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-my.jsonl",
     "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-ru.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-tet.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-th.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-tl.jsonl",
-    "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-vi.jsonl",
     "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-zh.jsonl",
     "kamus/03-arti-dan-bukti/mesin/status-arti-chinese.jsonl",
     "kamus/03-arti-dan-bukti/mesin/status-arti-english.jsonl",
@@ -1601,15 +1578,6 @@
    "sumber_lisensi": "turunan korpus (frasa-*)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/frasa-km-1.jsonl",
-   "sha256": "03ee4c2961e3bc4e4fe40bee9d9b04da66160d06f65df9ed2ca962df41d09e62",
-   "ukuran": 97651,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus (frasa-*)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/frasa-ko-1.jsonl",
    "sha256": "f3e621590dbbf9073ea791865dc57d28f51fa46e20d814921765276f5a59b473",
    "ukuran": 216415,
@@ -1619,65 +1587,11 @@
    "sumber_lisensi": "turunan korpus (frasa-*)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/frasa-lo-1.jsonl",
-   "sha256": "ff5d1d6394a07fa698226f570663b924fe7ac788e67b769993ace6106b08472f",
-   "ukuran": 79585,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus (frasa-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/frasa-ms-1.jsonl",
-   "sha256": "3099431bff67e17705cd8a720fd9fb57af6ab43ae3f744d4284d2ae93a7c22e3",
-   "ukuran": 660876,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus (frasa-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/frasa-my-1.jsonl",
-   "sha256": "42431ac36f7b590de8a8c588022e48df25ca6d77c6b1e3f2f7df0a4e5d855985",
-   "ukuran": 87048,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus (frasa-*)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/frasa-ru-1.jsonl",
    "sha256": "38ff6ea179b8f426d5dc4101615f01f19e5cf882dd8a19abfd49f912ca669cb9",
    "ukuran": 7403595,
    "tier": "full",
    "bahasa": "russian",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus (frasa-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/frasa-th-1.jsonl",
-   "sha256": "f65bf7d45bbcfa6ff83feff1ae54d4c372902dcabf7ac0cc4fcb700b14b740fb",
-   "ukuran": 351800,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus (frasa-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/frasa-tl-1.jsonl",
-   "sha256": "87df7314b12e8a1d6b18442ebf4fb350299aa5c91320f900c4864f1f372eac9c",
-   "ukuran": 426482,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus (frasa-*)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/frasa-vi-1.jsonl",
-   "sha256": "1a1fb818953ca7a59ef2a9047dc3304db564bf2b34030b4889803e4725485fa3",
-   "ukuran": 577900,
-   "tier": "full",
-   "bahasa": "vietnamese",
    "lisensi": "cc-by",
    "sumber_lisensi": "turunan korpus (frasa-*)"
   },
@@ -1718,15 +1632,6 @@
    "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/ibm1-km.jsonl",
-   "sha256": "0964e5fcb452da18dedef095983e13f20f8d813f9293902a3d95d73e1c4654c5",
-   "ukuran": 29668,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/ibm1-ko.jsonl",
    "sha256": "ae6dcc96ed9024cf2a84dc6037852c0e2837bf1b18bd76dbcd80e3a911476b3a",
    "ukuran": 105117,
@@ -1736,74 +1641,11 @@
    "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/ibm1-lo.jsonl",
-   "sha256": "07b8c59dc581d8e64aae6c412ed6c47c202f2973296d8a0452a8732564a1dd48",
-   "ukuran": 5805,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/ibm1-ms.jsonl",
-   "sha256": "e7196d3671fd8e6875c946552c9d91d47ec7ee9e49dec5f319821ca98c0b2c99",
-   "ukuran": 146977,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/ibm1-my.jsonl",
-   "sha256": "d45864683afdabb5b7447c6040c2b3521d185c4137e9d27306522df6897e882e",
-   "ukuran": 18311,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/ibm1-ru.jsonl",
    "sha256": "5b07b07267c9144c3f45ac97ebbe98609969e30e120221f99d8df10b6f9e34c1",
    "ukuran": 631783,
    "tier": "full",
    "bahasa": "russian",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/ibm1-tet.jsonl",
-   "sha256": "dfdc09fc16ebb9a42df12e93e1ca234c66fc37edbfe0b0430cfd1ca712e63bf7",
-   "ukuran": 4005,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/ibm1-th.jsonl",
-   "sha256": "e2cbb3ff44db981ecb994a480bc334165b18e19c6d973c3c32594fccafe8e5ac",
-   "ukuran": 87722,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/ibm1-tl.jsonl",
-   "sha256": "8560eb8ac13ea3d0d281d5683db99dc84b4b6f9b3c902638804b067aa8e917d1",
-   "ukuran": 115221,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/ibm1-vi.jsonl",
-   "sha256": "8476816cbf6643f450ff9bff3cb3971bbd10b42e9ee1f198de18f6fb8c051863",
-   "ukuran": 105272,
-   "tier": "full",
-   "bahasa": "vietnamese",
    "lisensi": "cc-by",
    "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
   },
@@ -2510,15 +2352,6 @@
    "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-km.jsonl",
-   "sha256": "d5461789d0bbfb736e071d105e661c707e92d2d629f295302a9136154e2e5696",
-   "ukuran": 9260,
-   "tier": "full",
-   "bahasa": "khmer",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-ko.jsonl",
    "sha256": "047df3ae5892a542b5bce0015fd106e22d41e22f60a7f5bbd6a66e5e17bb3c8c",
    "ukuran": 37336,
@@ -2528,74 +2361,11 @@
    "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
   },
   {
-   "path": "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-lo.jsonl",
-   "sha256": "99824123f4b0c9073face86a8f75055cbca37e691c6d65397cc4cf8a558873a0",
-   "ukuran": 451,
-   "tier": "full",
-   "bahasa": "lao",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-ms.jsonl",
-   "sha256": "ad87286d9579c0325df97e13d33b7e316951669c81e262bffd8afe4564cf7ff6",
-   "ukuran": 52772,
-   "tier": "full",
-   "bahasa": "malay",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-my.jsonl",
-   "sha256": "b54b8ad076e1d91c7459dc6f88fcf163a5c0fce7329a36b9f77985cdeb039c87",
-   "ukuran": 2496,
-   "tier": "full",
-   "bahasa": "burmese",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
    "path": "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-ru.jsonl",
    "sha256": "ac9c663d0cf6567a65e66286697da536dd3f9e887fa87d82358c7fbb95a15c70",
    "ukuran": 421281,
    "tier": "full",
    "bahasa": "russian",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-tet.jsonl",
-   "sha256": "4f75a5ae19b3d33a89f73d2886f8108d27c89c87a73b7a78b62adc9564938bb0",
-   "ukuran": 986,
-   "tier": "full",
-   "bahasa": "tetum",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-th.jsonl",
-   "sha256": "5671a0270bdd3ab1f4b910a34c48f5848081650725592ce8b911a3d48427751a",
-   "ukuran": 25547,
-   "tier": "full",
-   "bahasa": "thai",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-tl.jsonl",
-   "sha256": "71ab415663a84424ee1ab7df12fd2a8eb55b299ff88df18686311d875c4152de",
-   "ukuran": 45708,
-   "tier": "full",
-   "bahasa": "tagalog",
-   "lisensi": "cc-by",
-   "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
-  },
-  {
-   "path": "kamus/03-arti-dan-bukti/mesin/pilihan-statistik-vi.jsonl",
-   "sha256": "6e6698b3ecfa58771c4a7bf1d5b34c598c01ff111a1ac8926a68e9156eee95c7",
-   "ukuran": 20642,
-   "tier": "full",
-   "bahasa": "vietnamese",
    "lisensi": "cc-by",
    "sumber_lisensi": "turunan korpus Tatoeba (ibm1/pilihan)"
   },
@@ -3600,8 +3370,8 @@
   },
   {
    "path": "mesin/lemmatizer.py",
-   "sha256": "1ea0384066ea3ea83e9fa4677fb2c438ab986da256c3db33d372f0854d772529",
-   "ukuran": 27692,
+   "sha256": "ffcf33b71d5fe9ba6a88d6b7b504f7f1eaa67ad41e0eef50558cebc18c6d8ae5",
+   "ukuran": 27032,
    "tier": "full",
    "bahasa": "-",
    "lisensi": "apache-2.0",
@@ -3609,8 +3379,8 @@
   },
   {
    "path": "mesin/manifest_data.json",
-   "sha256": "943f9382b8cf422bc1667d57977870663acfad93276a4b06ce002ce9746f74c1",
-   "ukuran": 8442,
+   "sha256": "596837d005e2b8eaf8b778438cf25241dafd0cbf4cc06fa82fc75ac8dfa9fda9",
+   "ukuran": 7773,
    "tier": "full",
    "bahasa": "-",
    "lisensi": "cc-by-sa",
@@ -3627,8 +3397,8 @@
   },
   {
    "path": "mesin/romanisasi.py",
-   "sha256": "cfdb480a24193d8c6e83d91ab86afcbf00f9f65ce0ed27b50a094be5b194568c",
-   "ukuran": 36641,
+   "sha256": "78db8d628f1847d0bf66edcac9ec49eb71d8381278bf6fd277cb2e0adecefc1e",
+   "ukuran": 31430,
    "tier": "full",
    "bahasa": "-",
    "lisensi": "apache-2.0",

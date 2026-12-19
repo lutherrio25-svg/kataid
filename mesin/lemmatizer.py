@@ -449,14 +449,6 @@ PARTIKEL = {
     "zh": {"了": "sudah", "過": "pernah", "过": "pernah", "会": "akan",
            "會": "akan", "将": "akan", "將": "akan", "不": "tidak",
            "没": "tidak", "沒": "tidak"},
-    "vi": {"đã": "sudah", "da": "sudah", "đang": "sedang", "dang": "sedang",
-           "sẽ": "akan", "se": "akan", "không": "tidak", "khong": "tidak"},
-    "th": {"ได้": "sudah", "แล้ว": "sudah", "กำลัง": "sedang",
-           "จะ": "akan", "ไม่": "tidak", "ไม่ใช่": "tidak"},
-    "km": {"រួច": "sudah", "ហើយ": "sudah", "កំពុង": "sedang",
-           "នឹង": "akan", "មិន": "tidak"},
-    "lo": {"ແລ້ວ": "sudah", "ກຳລັງ": "sedang", "ຈະ": "akan",
-           "ບໍ່": "tidak"},
 }
 
 
@@ -596,9 +588,7 @@ def lemmatize_token(token, lang, ada=None):
 # ------------------------------------------------------------ uji asap
 def _smoke():
     mini = {
-        "ms": {"pukul", "buku", "tulis", "makan"},
         "id": {"pukul", "buku", "tulis", "baca", "sapu", "ajar", "kerja"},
-        "tl": {"kain"},
         "ja": {"食べる"},
         "ko": {"먹다"},
         "ru": {"книга", "читать", "прочитать"},
