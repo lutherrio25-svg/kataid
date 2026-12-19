@@ -25624,7 +25624,7 @@
 {"kata": "하는지", "frek": 131, "status": "kosong"}
 {"kata": "환자의", "frek": 131, "status": "kosong"}
 {"kata": "남성이", "frek": 132, "status": "kosong"}
-{"kata": "먹", "frek": 132, "status": "ada-kandidat"}
+{"kata": "먹", "frek": 132, "status": "TERVERIFIKASI"}
 {"kata": "문제에", "frek": 132, "status": "kosong"}
 {"kata": "생각해요", "frek": 132, "status": "kosong"}
 {"kata": "수준으로", "frek": 132, "status": "kosong"}
