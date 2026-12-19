@@ -22,7 +22,7 @@ polaritas berlawanan, padanan non-Latin] + padanan wajib kata Indonesia asli
 
 Pakai: python laboratorium/bangun/bangun_frasa_03.py [--min-hit N] [--dominasi X]
 """
-import io, os, re, json, sys, unicodedata
+import io, os, re, json, sys, unicodedata, glob
 from collections import Counter, defaultdict
 
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -253,7 +253,7 @@ for kode in KODES:
     pasangan = []
     n_bocor = 0
     baris_sumber = []
-    for nama_sumber in ("%s.jsonl" % kode, "dump-%s.jsonl" % kode):
+    for nama_sumber in sorted(os.path.basename(x) for x in glob.glob(os.path.join(KP, "%s*.jsonl" % kode))) + ["dump-%s.jsonl" % kode]:
         ps = os.path.join(KP, nama_sumber)
         if not os.path.isfile(ps):
             continue

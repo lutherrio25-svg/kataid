@@ -12,13 +12,13 @@ Mesin terjemahan deterministik 6 bahasa (**id · en · ja · zh · ko · ru**) y
 
 | Metrik | Nilai |
 |---|---|
-| Kata (`01-kata`) | **4.000.381** (terurut T1 **91.482** > T2 **195.220** > T3 **3.713.679**) |
+| Kata (`01-kata`) | **4.219.732** (terurut T1 **91.482** > T2 **195.220** > T3 **3.713.679**) |
 | Arti terverifikasi (`07`) | **159.583** makna tunggal (07⊆01) |
 | Kalimat (`02`) | **34.333** (taat pola hukum) |
 | Baris kandidat mesin (`03`) | **6.358.970** jsonl + **299.983** baris kandidat md (glosa·WSD·frasa) |
 | Label + POS (`04`) | **1.008.594** label + **1.636.583** POS (ja label **641.232**) |
-| Inventaris frekuensi (`05`) | **4.000.381** (sinkron 01) |
-| Ngram kelancaran (`06`) | unigram **209.427** + bigram **238.733** + trigram **1.022.398** · kosakata-01 **4.000.381** (sinkron 01) |
+| Inventaris frekuensi (`05`) | **4.219.732** (sinkron 01) |
+| Ngram kelancaran (`06`) | unigram **209.427** + bigram **238.733** + trigram **1.022.398** · kosakata-01 **4.219.732** (sinkron 01) |
 | Bench utama — 5 sumber (ja·zh·ko·ru·en → id, Tatoeba ber-ID) | **0,572 / 0,589 / 0,341 / 0,040** (recall / precision / bigram / cocok-persis · 500 pasangan · TERJEMAH_ONLINE=0 · baseline set 6 bahasa 2026-12-19) |
 | Cold-start mesin | **4,17 dtk** (bundle baca-cepat `KATAID_CEPAT`) — sebelumnya 24,7 dtk |
 | Gerbang uji | **8** (`uji_tahap1`–`7` + e2e) — **SEMUA HIJAU** |

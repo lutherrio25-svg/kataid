@@ -112,3 +112,47 @@ Unduhan mentah di `laboratorium/korpus/unduhan-korpus/` [~890 MB] TIDAK di-commi
   **02-kalimat** contoh pola taat [huruf+tanda baca, tanpa digit/URL/markup, 8-240 karakter],
   **03 kandidat** frasa 2-4 gram baru [`mesin/kandidat-frasa-korpus-<bahasa>-1.jsonl`,
   status PERLU VERIFIKASI]. N-gram TIDAK disalurkan ke 06 [fokus].
+
+## Bitext paralel 6×6 — OPUS [2026-12-20]
+
+15 pasangan (id/en/ja/zh/ko/ru) × 7 korpus via `object.pouta.csc.fi` [API opus.nlpl.eu].
+Bersih: dedupe nkey global · buang `src==tgt` · rasio panjang >2× · huruf <50% ·
+**anti-bocor: 834 pasangan Tatoeba bench + tahanan deepl-sim DIBUANG**.
+Mentah di scratch `bersih-opus/{utama,full}/<pasangan>/<korpus>-N.jsonl` (tier `utama` =
+bebas lisensi restriktif, `full` = TED/CC*); hasil panen ke `laboratorium/korpus-paralel/`.
+Total pasangan bersih tercatat: **9,648,583**.
+
+### Lisensi per korpus
+
+| Korpus | Lisensi | Tier |
+|---|---|---|
+| TED2020 | CC BY-NC-ND 4.0 (TED talks) | full |
+| WikiMatrix | CC-BY-SA 4.0 (halaman OPUS) | utama |
+| ParaCrawl | CC0 (paracrawl.eu: 'no rights reserved') | utama |
+| NLLB | ODC-By (rilis OPUS; NLLB-Seed/NLLB-MD asli CC-BY-SA 4.0) | utama |
+| opus100 | OPUS-100: tidak termirroring di opus.nlpl.eu (Helsinki-NLP/opus-100) | utama |
+| CCMatrix | tanpa lisensi eksplisit di OPUS; rilis Meta LASER 'freely available' | full |
+| CCAligned | tanpa lisensi eksplisit di OPUS; 'no claims of IP on preparation' (statmt.org) | full |
+
+OPUS-100 tidak termirroring di opus.nlpl.eu (404) — daftar resmi:
+`github.com/Helsinki-NLP/opus-100`. ParaCrawl hanya tersedia untuk pasangan en-* [v9].
+
+### Status per pasangan [jumlah pasangan bersih]
+
+| Pasangan | Dapat | Tidak ada / 404 |
+|---|---|---|
+| id-en | TED2020 158,545, WikiMatrix 250,000, NLLB 250,000, CCMatrix 4, CCAligned 141,451 | ParaCrawl (404-moses), opus100 (404-moses) |
+| id-ja | TED2020 142,591, WikiMatrix 67,545, NLLB 250,000, CCMatrix 250,000 | ParaCrawl (404-moses), opus100 (404-moses), CCAligned (404-moses) |
+| id-zh | TED2020 5,716, WikiMatrix 50,827, NLLB 250,000, CCMatrix 5,310 | ParaCrawl (404-moses), opus100 (404-moses), CCAligned (404-moses) |
+| id-ko | TED2020 151,045, WikiMatrix 41,356, NLLB 250,000, CCMatrix 250,000 | ParaCrawl (404-moses), opus100 (404-moses), CCAligned (404-moses) |
+| id-ru | TED2020 154,697, WikiMatrix 124,031, NLLB 250,000, CCMatrix 11 | ParaCrawl (404-moses), opus100 (404-moses), CCAligned (404-moses) |
+| en-ja | TED2020 49,976, WikiMatrix 250,000, NLLB 250,000, CCMatrix 24, CCAligned 250,000 | ParaCrawl (404-moses), opus100 (404-moses) |
+| en-zh | TED2020 11,305, WikiMatrix 250,000, ParaCrawl 250,000, NLLB 250,000, CCMatrix 11,891 | opus100 (404-moses), CCAligned (404-moses) |
+| en-ko | TED2020 250,000, ParaCrawl 250,000, NLLB 250,000, CCMatrix 14, CCAligned 49,986 | WikiMatrix (dilewati-batas), opus100 (404-moses) |
+| en-ru | TED2020 250,000, WikiMatrix 50,000, ParaCrawl 250,000, CCAligned 250,000 | NLLB (dilewati-batas), opus100 (404-moses), CCMatrix (dilewati-batas) |
+| ja-zh | TED2020 13,758, WikiMatrix 249,702, NLLB 250,000, CCMatrix 6,061 | ParaCrawl (404-moses), opus100 (404-moses), CCAligned (404-moses) |
+| ja-ko | TED2020 250,000, WikiMatrix 214,541, NLLB 250,000, CCMatrix 35 | ParaCrawl (404-moses), opus100 (404-moses), CCAligned (404-moses) |
+| ja-ru | TED2020 250,000, WikiMatrix 179,783, NLLB 250,000, CCMatrix 39 | ParaCrawl (404-moses), opus100 (404-moses), CCAligned (404-moses) |
+| zh-ko | TED2020 14,176, WikiMatrix 50,335, NLLB 250,000, CCMatrix 32,471 | ParaCrawl (404-moses), opus100 (404-moses), CCAligned (404-moses) |
+| zh-ru | TED2020 11,735, WikiMatrix 103,896, NLLB 250,000, CCMatrix 5,726 | ParaCrawl (404-moses), opus100 (404-moses), CCAligned (404-moses) |
+| ko-ru | TED2020 250,000, WikiMatrix 83,385, NLLB 216,615, CCMatrix 250,000 | ParaCrawl (404-moses), opus100 (404-moses), CCAligned (404-moses) |

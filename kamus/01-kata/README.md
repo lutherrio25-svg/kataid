@@ -11,7 +11,7 @@
 | korean | 445.995 |
 | russian | 873.166 |
 
-| Total | **4.000.381 kata** |
+| Total | **4.219.732 kata** |
 |---|---|
 
 - Urutan sumber: **T1 > T2 > T3** (prioritas tingkat kepercayaan).

@@ -97,7 +97,7 @@ for nama, kode in KODE.items():
                 except Exception: pass
     # 4) korpus-paralel sisi sumber [bahasa spasi]
     if nama in SPASI:
-        for g in glob.glob(os.path.join(R, "laboratorium", "korpus-paralel", "%s.jsonl" % kode)):
+        for g in glob.glob(os.path.join(R, "laboratorium", "korpus-paralel", "%s*.jsonl" % kode)):
             for ln in io.open(g, encoding="utf-8", errors="ignore"):
                 try: s = json.loads(ln).get("s", "")
                 except Exception: continue
