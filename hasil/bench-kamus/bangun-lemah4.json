@@ -1,0 +1,34 @@
+{
+ "my": {
+  "hilang_diagnosa": 17,
+  "punya_glosa_sumber": 0,
+  "bentrok": 0,
+  "07_baru": 0,
+  "kandidat_baru": 0,
+  "contoh": {}
+ },
+ "km": {
+  "hilang_diagnosa": 31,
+  "punya_glosa_sumber": 0,
+  "bentrok": 0,
+  "07_baru": 0,
+  "kandidat_baru": 0,
+  "contoh": {}
+ },
+ "lo": {
+  "hilang_diagnosa": 28,
+  "punya_glosa_sumber": 0,
+  "bentrok": 0,
+  "07_baru": 0,
+  "kandidat_baru": 0,
+  "contoh": {}
+ },
+ "tet": {
+  "hilang_diagnosa": 8,
+  "punya_glosa_sumber": 0,
+  "bentrok": 0,
+  "07_baru": 0,
+  "kandidat_baru": 0,
+  "contoh": {}
+ }
+}

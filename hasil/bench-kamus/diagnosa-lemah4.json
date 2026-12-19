@@ -1,0 +1,1496 @@
+{
+ "my": {
+  "n_total_log": 153,
+  "kelas_30_terburuk": {
+   "OOV": 15,
+   "pemilihan kata": 15
+  },
+  "worst": [
+   {
+    "sumber": "ငါ နားမလည် ဘူး။",
+    "mesin": "saya telinga mala ny kontainer",
+    "manusia": "Aku tidak paham.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 3,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "နားမလည်ပါဘူး။",
+    "mesin": "telinga mala ny kontainer",
+    "manusia": "Aku tidak paham.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "မသိဘူး။",
+    "mesin": "saya",
+    "manusia": "Aku tidak tahu.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "နင် နောက်တစ်ခေါက် လောက် ပြန်ပြောပေးလို့ ရမလား။",
+    "mesin": "saya na jam dengan cepat berkata pe karena ra la satu berlumpur ng k tidak · bukan · tak",
+    "manusia": "Maukah kau mengatakannya sekali lagi?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 4,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ထပ် လုပ် ကြည့်ပါ။",
+    "mesin": "saya mengulang melakukan · bekerja · buat kra ny",
+    "manusia": "Coba lagi.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ထပ် စမ်းပါ ဦး။",
+    "mesin": "saya mengulang tuan",
+    "manusia": "Coba lagi.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ထပ် ကြိုးစား ကြည့်ပါ။",
+    "mesin": "saya mengulang mencicipi kra ny",
+    "manusia": "Coba lagi.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ပတ်စပို့ ပြပါ။",
+    "mesin": "saya minggu · drum · gendang mulai mendukung acara",
+    "manusia": "Tunjukkan paspor Anda.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ဘယ်အချိန်ပဲဖြစ်ဖြစ် ကြိုက်တဲ့အချိန် ဖုန်းခေါ်လို့ရပါတယ်။",
+    "mesin": "saya menjadi suka menelpon waktu kiri waktu ercis karena terima kasih kembali",
+    "manusia": "Kau bisa menelponku kapan saja.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "မင်္ဂလာပါ၊ နေကောင်းလား။",
+    "mesin": "hai apa kabar",
+    "manusia": "Halo, bagaimana kabarmu?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ဆေးလိပ်သောက်ခြင်းဟာ ကျန်းမာရေးကို ထိခိုက်စေတယ်။",
+    "mesin": "saya rokok ha pukul seseorang bakul kesehatan",
+    "manusia": "Merokok berbahaya bagi tubuh.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "အဲဒါဘာလဲ။",
+    "mesin": "e da ba le။",
+    "manusia": "Apa ini?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "မဟုတ်ပါဘူး။",
+    "mesin": "tidak",
+    "manusia": "Enggak.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "မဟုတ်ဘူး။",
+    "mesin": "saya benar tidak · bukan · tak",
+    "manusia": "Enggak.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "မင်္ဂလာပါ။",
+    "mesin": "halo",
+    "manusia": "Selamat datang.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ဝါး...",
+    "mesin": "saya bambu...",
+    "manusia": "Wah!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ဝိုး..",
+    "mesin": "wo..",
+    "manusia": "Wah!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ကယ်ကြပါ!",
+    "mesin": "y kra!",
+    "manusia": "Tolong!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "လုပ်ကြပါဦ!",
+    "mesin": "melakukan · bekerja · buat ဦ kra!",
+    "manusia": "Tolong!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ကူညီကြပါ!",
+    "mesin": "bantu kra!",
+    "manusia": "Tolong!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "နှုတ်ဆက် တယ်နော်!",
+    "mesin": "pamit!",
+    "manusia": "Sampai jumpa!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ပြန်ပြီ!",
+    "mesin": "sudah kembali!",
+    "manusia": "Sampai jumpa!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ခုန်ချ",
+    "mesin": "saya meloncat turun",
+    "manusia": "Loncat.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ဟုတ်ကဲ့။",
+    "mesin": "ya",
+    "manusia": "Iya.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "အင်း။",
+    "mesin": "alami",
+    "manusia": "Iya.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "လာပါ။",
+    "mesin": "saya datang",
+    "manusia": "Sini!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "လာ!",
+    "mesin": "datang!",
+    "manusia": "Sini!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ပြေး!",
+    "mesin": "jalan!",
+    "manusia": "Lari!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "မြန်မြန်!",
+    "mesin": "dengan cepat!",
+    "manusia": "Cepatlah!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "အမြန်လုပ်!",
+    "mesin": "melakukan · bekerja · buat dengan cepat!",
+    "manusia": "Cepatlah!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   }
+  ]
+ },
+ "km": {
+  "n_total_log": 378,
+  "kelas_30_terburuk": {
+   "pemilihan kata": 8,
+   "OOV": 22
+  },
+  "worst": [
+   {
+    "sumber": "បំភ្លេចចោលទៅ!",
+    "mesin": "lupa buang pergi!",
+    "manusia": "Lupakan sana!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "សូមស្វាគមន៏!",
+    "mesin": "minta tolong · tolong pendek hijau monyet!",
+    "manusia": "Selamat datang!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ឆ្លើយមក។",
+    "mesin": "keadaan datang",
+    "manusia": "Jawab!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ខ្ញុំគឺជាមនុស្សស្រី ។",
+    "mesin": "saya keu mangkok no s s srei",
+    "manusia": "Aku perempuan.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 5,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ចាស ។",
+    "mesin": "ya",
+    "manusia": "Iya.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "តើអ្នកឈ្មោះអ្វី?",
+    "mesin": "taeu kamu nama apa?",
+    "manusia": "Siapa namamu?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "អូនស្រលាញ់បង។",
+    "mesin": "realisasi n kasih bng",
+    "manusia": "aku mencintaimu",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "បងស្រលាញ់អូន។",
+    "mesin": "bng kasih realisasi n",
+    "manusia": "aku mencintaimu",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "កុំបារម្ភអី ។",
+    "mesin": "apa bukan kecemasan",
+    "manusia": "Jangan khawatir",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "កុំព្រួយណា៎ ។",
+    "mesin": "bukan na! hitam",
+    "manusia": "Jangan khawatir",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "កុំភ័យអី ។",
+    "mesin": "apa bukan pha y",
+    "manusia": "Jangan khawatir",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "អបអរសាទរ!",
+    "mesin": "'b mujur sa pukul!",
+    "manusia": "Selamat!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 3,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ចប់ហើយ !",
+    "mesin": "akhir sudah!",
+    "manusia": "Tidak sama sekali ！",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "គ្តៀនគំនិត !",
+    "mesin": "k tien pikir!",
+    "manusia": "Tidak sama sekali ！",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "កប់យោបល់ !",
+    "mesin": "leher ba pendapat!",
+    "manusia": "Tidak sama sekali ！",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ស្ងាត់ !",
+    "mesin": "s nga ta!",
+    "manusia": "Bacot!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 3,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ស្ងាត់ភ្លាម !",
+    "mesin": "s nga ta seketika!",
+    "manusia": "Bacot!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 3,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "អូនស្រលាញ់បង !",
+    "mesin": "realisasi n kasih bng!",
+    "manusia": "Aku cinta kamu!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "កំពុងមើលអីហ្នឹង?",
+    "mesin": "apa sedang ng melihat ini?",
+    "manusia": "Loe lagi ngeliatin apaan sih?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "តើអ្នកប្រាកដហេ៎ ?",
+    "mesin": "taeu kamu brakd he!",
+    "manusia": "Apa kau yakin?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 3,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "តើប្រាកដ ?",
+    "mesin": "taeu brakd?",
+    "manusia": "Apa kau yakin?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "តើអ្នកច្បាស់ហេ៎ ?",
+    "mesin": "taeu kamu he! bening?",
+    "manusia": "Apa kau yakin?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ខ្ញុំស្រេកទឺក ។",
+    "mesin": "saya s belok leher teu leher",
+    "manusia": "Aku haus.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ពាក្យសម្ងាត់ គឺ « មុយរាល » ។",
+    "mesin": "pa k ys m nga ta keu mo y berhenti l",
+    "manusia": "passwordnya adalah \"Muiriel\".",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 6,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ពាក្យសំងាត់ គឺ « មុយរាល » ។",
+    "mesin": "kata sandi berhenti l keu mo y",
+    "manusia": "passwordnya adalah \"Muiriel\".",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 3,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "លេខសម្ងាត់ គឺ « មុយរាល » ។",
+    "mesin": "angka membayar berhenti l keu mo y",
+    "manusia": "passwordnya adalah \"Muiriel\".",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "លេខសំងាត់ គឺ « មុយរាល » ។",
+    "mesin": "angka sam nga ta keu mo y berhenti l",
+    "manusia": "passwordnya adalah \"Muiriel\".",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 5,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "តើឯងគិតយ៉ាងណា ?",
+    "mesin": "bagaimana taeu kamu ke t?",
+    "manusia": "Apa yang kau pikirkan?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 3,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "តាមចិត្តអ្នក។",
+    "mesin": "setelah hati kamu",
+    "manusia": "Terserah padamu.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ហត់អត់ ?",
+    "mesin": "h ta tidak?",
+    "manusia": "Kamu capek?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 3,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   }
+  ]
+ },
+ "lo": {
+  "n_total_log": 26,
+  "kelas_30_terburuk": {
+   "pemilihan kata": 18,
+   "OOV": 7,
+   "struktur": 1
+  },
+  "worst": [
+   {
+    "sumber": "ຂ້ອຍຮັກເຈົ້າ.",
+    "mesin": "saya.",
+    "manusia": "aku mencintaimu",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ດີໃຈທີ່ຮູ້ກັບເຈົ້າ.",
+    "mesin": "baik hati thi tahu kembali kamu.",
+    "manusia": "Senang bertemu denganmu.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ລາກ່ອນ!",
+    "mesin": "keledai sebelumnya!",
+    "manusia": "Sampai jumpa!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ສະບາຍດີ",
+    "mesin": "sumur",
+    "manusia": "Halo.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ສະບາຍດີ!",
+    "mesin": "sumur!",
+    "manusia": "Halo!",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ຂ້ອຍອາຍຸຊາວຫ້າປີ.",
+    "mesin": "aku umur saoha pi.",
+    "manusia": "Saya berumur dua puluh lima tahun.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ເຈົ້າຫຼີ້ນເປຍໂນເປັນບໍ?",
+    "mesin": "kamu hli n basah b piano?",
+    "manusia": "Bisakah kau bermain piano?",
+    "recall": 0.25,
+    "prec": 0.17,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.25,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ຂ້ອຍບໍ່ຢາກໄປໂຮງຮຽນ",
+    "mesin": "saya byak berangkat sekolah",
+    "manusia": "Aku tidak mau pergi ke sekolah.",
+    "recall": 0.17,
+    "prec": 0.25,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.17,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ຍິນດີທີ່ໄດ້ຮູ້ຈັກ.",
+    "mesin": "senang hati thi bisa dikenal sebagai.",
+    "manusia": "Senang bertemu denganmu.",
+    "recall": 0.33,
+    "prec": 0.17,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.33,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ບໍ່ເຂົ້າໃຈ.",
+    "mesin": "saya tidak mengerti.",
+    "manusia": "Aku tidak paham.",
+    "recall": 0.33,
+    "prec": 0.33,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.33,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ເຈົ້າຊື່ຫຍັງ?",
+    "mesin": "apa kau nama?",
+    "manusia": "Siapa nama Anda?",
+    "recall": 0.33,
+    "prec": 0.33,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.33,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ຂ້ອຍຢາກກິນ",
+    "mesin": "aku mau kin",
+    "manusia": "Aku ingin makan.",
+    "recall": 0.33,
+    "prec": 0.33,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.33,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ພວກເຮົາຕ້ອງການປະໂຫຍກທີ່ສົມບູນ",
+    "mesin": "kita ingin bertemu kalimat thi bu n",
+    "manusia": "Kami ingin kalimat lengkap.",
+    "recall": 0.5,
+    "prec": 0.29,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.5,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ລາວອາຍຸເທົ່າໃດ?",
+    "mesin": "dia umur berapa?",
+    "manusia": "Berapa umurnya?",
+    "recall": 0.5,
+    "prec": 0.33,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.5,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ເຈົ້າເມື່ອຍບໍ່?",
+    "mesin": "kamu lelah tidak?",
+    "manusia": "Kamu capek?",
+    "recall": 0.5,
+    "prec": 0.33,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.5,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ຂ້ອຍຊື່ທອມ",
+    "mesin": "nama thom",
+    "manusia": "Nama saya Tom.",
+    "recall": 0.33,
+    "prec": 0.5,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.33,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ນາງຈະຂຽນຫນັງສືກ່ຽວກັບຊີວະສາດ",
+    "mesin": "perempuan berhenti menulis buku · huruf · kitab kyvkab biologi",
+    "manusia": "Dia akan menulis buku tentang biologi.",
+    "recall": 0.5,
+    "prec": 0.38,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.5,
+     "bigram_f": 0.17
+    }
+   },
+   {
+    "sumber": "ຂ້ອຍມີແມວສອງໂຕ",
+    "mesin": "saya ada · punya maeosongto",
+    "manusia": "Saya punya dua ekor kucing.",
+    "recall": 0.4,
+    "prec": 0.5,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.4,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ລາວກຳລັງເຮັດອາຫານໃຫ້ໝາ.",
+    "mesin": "dia sedang membuat makanan memberi anjing · xu.",
+    "manusia": "Dia menyiapkan makanan untuk anjing-anjingnya.",
+    "recall": 0.5,
+    "prec": 0.43,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.5,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ສະບາຍດີຕອນເຊົ້າ!",
+    "mesin": "sumur pagi!",
+    "manusia": "Selamat pagi!",
+    "recall": 0.5,
+    "prec": 0.5,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.5,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ເຈົ້າຮຽນພາສາອັງກິດທຸກໆມື້ບໍ?",
+    "mesin": "kamu belajar bahasa inggris setiap mue b?",
+    "manusia": "Apakah kalian belajar bahasa Inggris setiap hari?",
+    "recall": 0.57,
+    "prec": 0.57,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.57,
+     "bigram_f": 0.5
+    }
+   },
+   {
+    "sumber": "ຂ້ອຍໄປໂຮງຮຽນ",
+    "mesin": "saya berangkat sekolah",
+    "manusia": "Saya pergi ke sekolah.",
+    "recall": 0.5,
+    "prec": 0.67,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.5,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ເຈົ້າອາຍຸຈັກປີ?",
+    "mesin": "bagaimana kamu umur pi?",
+    "manusia": "Kamu umur berapa?",
+    "recall": 0.67,
+    "prec": 0.5,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.67,
+     "bigram_f": 0.4
+    }
+   },
+   {
+    "sumber": "ຂ້ອຍຊື້ໝາກໄມ້ກັບຜັກຢູ່ຕະຫຼາດມື້ວານນີ້.",
+    "mesin": "saya sue buah kembali sayuran tinggal pasar kemarin.",
+    "manusia": "Saya membeli buah dan sayuran di pasar kemarin.",
+    "recall": 0.62,
+    "prec": 0.62,
+    "kelas": "struktur",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.62,
+     "bigram_f": 0.14
+    }
+   },
+   {
+    "sumber": "ຊ່ວຍແດ່່ !",
+    "mesin": "tolong แ d!",
+    "manusia": "Tolong!",
+    "recall": 1.0,
+    "prec": 0.33,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 1.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "ອັນນີ້ແມ່ນຫຍັງ?",
+    "mesin": "apa ini benar?",
+    "manusia": "Apa ini?",
+    "recall": 1.0,
+    "prec": 0.67,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 1.0,
+     "bigram_f": 0.67
+    }
+   }
+  ]
+ },
+ "tet": {
+  "n_total_log": 18,
+  "kelas_30_terburuk": {
+   "pemilihan kata": 14,
+   "OOV": 3,
+   "struktur": 1
+  },
+  "worst": [
+   {
+    "sumber": "O nia sepatu iha ne'e.",
+    "mesin": "kamu dia sepatu dalam enam.",
+    "manusia": "Sepatumu ada di sini.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "Fo o nia osan mai.",
+    "mesin": "beri kamu dia uang mari.",
+    "manusia": "Berikan uangmu.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "Di'ak ka lae?",
+    "mesin": "atau tidak baik?",
+    "manusia": "Bagaimana kabar Anda?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "Lae",
+    "mesin": "tidak",
+    "manusia": "Enggak.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "Ha'u karee.",
+    "mesin": "saya karee.",
+    "manusia": "Aku paham.",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "Ó iha nebee?",
+    "mesin": "Ó dalam nebee?",
+    "manusia": "Kamu di mana?",
+    "recall": 0.0,
+    "prec": 0.0,
+    "kelas": "OOV",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 2,
+     "tumpang": 0.0,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "Labele fuma iha ne'e.",
+    "mesin": "jangan asap dalam enam.",
+    "manusia": "Jangan merokok di sini.",
+    "recall": 0.25,
+    "prec": 0.25,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.25,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "Iha ema nain sanulu iha fatin ida nee.",
+    "mesin": "dalam orang nain sepuluh dalam tempat satu enam.",
+    "manusia": "Ada sepuluh orang di ruangan ini.",
+    "recall": 0.33,
+    "prec": 0.25,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.33,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "O bulak ka?",
+    "mesin": "kamu sudah atau?",
+    "manusia": "Apakah kamu gila ?",
+    "recall": 0.33,
+    "prec": 0.33,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.33,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "O gosta ha'u ka lae?",
+    "mesin": "kamu suka saya atau tidak?",
+    "manusia": "Apakah kamu suka aku?",
+    "recall": 0.5,
+    "prec": 0.4,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.5,
+     "bigram_f": 0.29
+    }
+   },
+   {
+    "sumber": "O nia oan maka ne'e Betty?",
+    "mesin": "kamu dia anak laki-laki Betty enam?",
+    "manusia": "Apakah ini anak laki-lakimu, Betty?",
+    "recall": 0.5,
+    "prec": 0.43,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.5,
+     "bigram_f": 0.18
+    }
+   },
+   {
+    "sumber": "Hau presija ema ida hodi koalia.",
+    "mesin": "aku perlu orang satu untuk bicara.",
+    "manusia": "Saya perlu seseorang untuk diajak bicara.",
+    "recall": 0.5,
+    "prec": 0.5,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.5,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "Ha'u' la komprende.",
+    "mesin": "saya tidak paham.",
+    "manusia": "Saya tidak mengerti.",
+    "recall": 0.67,
+    "prec": 0.67,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.67,
+     "bigram_f": 0.5
+    }
+   },
+   {
+    "sumber": "Ha'u iha busa rua.",
+    "mesin": "saya dalam kucing dua.",
+    "manusia": "Saya punya dua ekor kucing.",
+    "recall": 0.6,
+    "prec": 0.75,
+    "kelas": "struktur",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.6,
+     "bigram_f": 0.0
+    }
+   },
+   {
+    "sumber": "Ha'u di'ak.",
+    "mesin": "saya baik.",
+    "manusia": "Saya baik-baik saja.",
+    "recall": 0.5,
+    "prec": 1.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 0.5,
+     "bigram_f": 0.5
+    }
+   },
+   {
+    "sumber": "Ha'u ladauk han etu.",
+    "mesin": "saya ladauk makan nasi.",
+    "manusia": "Saya belum makan nasi.",
+    "recall": 0.75,
+    "prec": 0.75,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.75,
+     "bigram_f": 0.33
+    }
+   },
+   {
+    "sumber": "Ida, rua, tolu, hat, lima, nen, hitu, ualu, sia, sanulu.",
+    "mesin": "satu dua tiga empat lima nen tujuh delapan sembilan sepuluh.",
+    "manusia": "Satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh.",
+    "recall": 0.9,
+    "prec": 0.9,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 1,
+     "tumpang": 0.9,
+     "bigram_f": 0.78
+    }
+   },
+   {
+    "sumber": "Ha'u' komprende!",
+    "mesin": "saya paham!",
+    "manusia": "Saya paham.",
+    "recall": 1.0,
+    "prec": 1.0,
+    "kelas": "pemilihan kata",
+    "bukti": {
+     "fragmen": 0,
+     "oov": 0,
+     "tumpang": 1.0,
+     "bigram_f": 1.0
+    }
+   }
+  ]
+ }
+}

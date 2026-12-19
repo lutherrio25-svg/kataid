@@ -23,7 +23,11 @@ _DATA = os.environ.get("KATAID_DATA") or os.environ.get("FRASA_DATA") or os.path
     os.path.dirname(os.path.abspath(__file__)))
 
 KAMUS = os.path.join(_DATA, "kamus")
-norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
+def norm(w):
+    # [lemah4] nkey: buang zero-width [U+200B/200C/200D/FEFF] yang bikin kunci
+    # bank tak cocok dgn teks korpus Burma/Khmer/Lao/Tetum
+    w = w.replace("\u200b", "").replace("\u200c", "").replace("\u200d", "").replace("\ufeff", "")
+    return unicodedata.normalize("NFC", w).strip().lower()
 
 KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",
              "th": "thai", "ja": "japanese", "zh": "chinese", "en": "english",
@@ -1426,6 +1430,31 @@ def _segmen_kamus(kode, potongan):
             for ln in io.open(p, encoding="utf-8", errors="ignore"):
                 if ln.strip():
                     s.add(norm(ln.split("\t")[0]))
+        # [lemah4] leksikon kata majemuk + headword kamus: padanan-kandidat,
+        # kandidat-frasa-korpus, kamus-luar — supaya unit utuh ['မလည်' bukan
+        # 'မလ'+'ည်', 'ស្រី' utuh dgn coeng, frasa majemuk km/lo tak terpecah]
+        d3 = os.path.join(dasar, "03-arti-dan-bukti", "mesin")
+        for pola in ("padanan-kandidat-%s-" % nama, "kandidat-frasa-korpus-%s-" % nama,
+                     "kamus-luar-%s" % nama):
+            try:
+                for f in sorted(os.listdir(d3)):
+                    if f.startswith(pola) and f.endswith(".jsonl"):
+                        for ln in io.open(os.path.join(d3, f), encoding="utf-8", errors="ignore"):
+                            try:
+                                r = json.loads(ln)
+                            except Exception:
+                                continue
+                            k = str(r.get("kata") or "").strip()
+                            if not k:
+                                # [lemah4] kata majemuk korpus: kolom 'frasa'
+                                # [>=3 aksara: buang fragmen sampah spt 'lt']
+                                fr = str(r.get("frasa") or "").strip()
+                                if len(fr) >= 3:
+                                    k = fr
+                            if k:
+                                s.add(norm(k))
+            except Exception:
+                pass
         _KAMUS_SEG[kode] = s
     kata = _KAMUS_SEG[kode]
     hasil = []
@@ -1482,6 +1511,10 @@ def _tokenisasi_mentah(kode, teks):
             return [t for t in jieba.cut(teks) if t.strip()]
         except Exception:
             pass
+    if kode == "tet":
+        # [lemah4] apostrophe bagian kata: 'di\'ak'/'ne\'e'/'labele' jangan
+        # terpecah jadi 'Di'+'ak' -> glosa salah satu sisi hangus
+        return [m.group(0) for m in re.finditer(r"[^\W\d_]+(?:['\u2019][^\W\d_]+)*", teks)]
     return [m.group(0) for m in re.finditer(r"(?:[\w]|[\u0300-\u036f\u064B-\u065F\u0900-\u0903\u093A-\u097F])+", teks)]
 
 

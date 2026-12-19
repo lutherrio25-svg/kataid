@@ -1,0 +1,1078 @@
+{
+ "my": {
+  "n": 30,
+  "recall_sebelum": 0.0,
+  "recall_sesudah": 0.0,
+  "prec_sebelum": 0.0,
+  "prec_sesudah": 0.0,
+  "contoh": [
+   {
+    "sumber": "ငါ နားမလည် ဘူး။",
+    "sebelum": "saya telinga mala ny kontainer",
+    "sesudah": "Saya telinga mala ny kontainer.",
+    "manusia": "Aku tidak paham.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "နားမလည်ပါဘူး။",
+    "sebelum": "telinga mala ny kontainer",
+    "sesudah": "Telinga mala ny kontainer.",
+    "manusia": "Aku tidak paham.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "မသိဘူး။",
+    "sebelum": "saya",
+    "sesudah": "Saya.",
+    "manusia": "Aku tidak tahu.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "နင် နောက်တစ်ခေါက် လောက် ပြန်ပြောပေးလို့ ရမလား။",
+    "sebelum": "saya na jam dengan cepat berkata pe karena ra la satu berlumpur ng k tidak · bukan · tak",
+    "sesudah": "Karena nang berkata pe berlumpur cukup tac jam ra la tidak · bukan · tak.",
+    "manusia": "Maukah kau mengatakannya sekali lagi?",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ထပ် လုပ် ကြည့်ပါ။",
+    "sebelum": "saya mengulang melakukan · bekerja · buat kra ny",
+    "sesudah": "Saya mengulang melakukan · bekerja · buat kra ny.",
+    "manusia": "Coba lagi.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ထပ် စမ်းပါ ဦး။",
+    "sebelum": "saya mengulang tuan",
+    "sesudah": "Saya mengulang tuan.",
+    "manusia": "Coba lagi.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ထပ် ကြိုးစား ကြည့်ပါ။",
+    "sebelum": "saya mengulang mencicipi kra ny",
+    "sesudah": "Saya mengulang mencicipi kra ny.",
+    "manusia": "Coba lagi.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ပတ်စပို့ ပြပါ။",
+    "sebelum": "saya minggu · drum · gendang mulai mendukung acara",
+    "sesudah": "Saya mendukung acara minggu · drum · gendang mulai.",
+    "manusia": "Tunjukkan paspor Anda.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ဘယ်အချိန်ပဲဖြစ်ဖြစ် ကြိုက်တဲ့အချိန် ဖုန်းခေါ်လို့ရပါတယ်။",
+    "sebelum": "saya menjadi suka menelpon waktu kiri waktu ercis karena terima kasih kembali",
+    "sesudah": "Karena saya menjadi suka menelpon kiri terima ercis kasih kembali waktu waktu.",
+    "manusia": "Kau bisa menelponku kapan saja.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "မင်္ဂလာပါ၊ နေကောင်းလား။",
+    "sebelum": "hai apa kabar",
+    "sesudah": "Hai apa kabar.",
+    "manusia": "Halo, bagaimana kabarmu?",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ဆေးလိပ်သောက်ခြင်းဟာ ကျန်းမာရေးကို ထိခိုက်စေတယ်။",
+    "sebelum": "saya rokok ha pukul seseorang bakul kesehatan",
+    "sesudah": "Saya berkata seseorang rokok ha bakul kesehatan.",
+    "manusia": "Merokok berbahaya bagi tubuh.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "အဲဒါဘာလဲ။",
+    "sebelum": "e da ba le။",
+    "sesudah": "E da ba le။.",
+    "manusia": "Apa ini?",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "မဟုတ်ပါဘူး။",
+    "sebelum": "tidak",
+    "sesudah": "Tidak.",
+    "manusia": "Enggak.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "မဟုတ်ဘူး။",
+    "sebelum": "saya benar tidak · bukan · tak",
+    "sesudah": "Saya benar tidak · bukan · tak.",
+    "manusia": "Enggak.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "မင်္ဂလာပါ။",
+    "sebelum": "halo",
+    "sesudah": "Halo.",
+    "manusia": "Selamat datang.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ဝါး...",
+    "sebelum": "saya bambu...",
+    "sesudah": "Saya bambu.",
+    "manusia": "Wah!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ဝိုး..",
+    "sebelum": "wo..",
+    "sesudah": "Wo.",
+    "manusia": "Wah!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ကယ်ကြပါ!",
+    "sebelum": "y kra!",
+    "sesudah": "Menghemat kra.",
+    "manusia": "Tolong!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "လုပ်ကြပါဦ!",
+    "sebelum": "melakukan · bekerja · buat ဦ kra!",
+    "sesudah": "Melakukan · bekerja · buat ဦ kra.",
+    "manusia": "Tolong!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ကူညီကြပါ!",
+    "sebelum": "bantu kra!",
+    "sesudah": "Bantu kra.",
+    "manusia": "Tolong!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "နှုတ်ဆက် တယ်နော်!",
+    "sebelum": "pamit!",
+    "sesudah": "Pamit.",
+    "manusia": "Sampai jumpa!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ပြန်ပြီ!",
+    "sebelum": "sudah kembali!",
+    "sesudah": "Sudah kembali.",
+    "manusia": "Sampai jumpa!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ခုန်ချ",
+    "sebelum": "saya meloncat turun",
+    "sesudah": "Saya meloncat turun.",
+    "manusia": "Loncat.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ဟုတ်ကဲ့။",
+    "sebelum": "ya",
+    "sesudah": "Ya.",
+    "manusia": "Iya.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "အင်း။",
+    "sebelum": "alami",
+    "sesudah": "Alami.",
+    "manusia": "Iya.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "လာပါ။",
+    "sebelum": "saya datang",
+    "sesudah": "Saya datang.",
+    "manusia": "Sini!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "လာ!",
+    "sebelum": "datang!",
+    "sesudah": "Datang.",
+    "manusia": "Sini!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ပြေး!",
+    "sebelum": "jalan!",
+    "sesudah": "Jalan.",
+    "manusia": "Lari!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "မြန်မြန်!",
+    "sebelum": "dengan cepat!",
+    "sesudah": "Dengan cepat.",
+    "manusia": "Cepatlah!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "အမြန်လုပ်!",
+    "sebelum": "melakukan · bekerja · buat dengan cepat!",
+    "sesudah": "Melakukan · bekerja · buat dengan cepat.",
+    "manusia": "Cepatlah!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   }
+  ]
+ },
+ "km": {
+  "n": 30,
+  "recall_sebelum": 0.0,
+  "recall_sesudah": 0.017,
+  "prec_sebelum": 0.0,
+  "prec_sesudah": 0.008,
+  "contoh": [
+   {
+    "sumber": "បំភ្លេចចោលទៅ!",
+    "sebelum": "lupa buang pergi!",
+    "sesudah": "Lupa buang pergi.",
+    "manusia": "Lupakan sana!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "សូមស្វាគមន៏!",
+    "sebelum": "minta tolong · tolong pendek hijau monyet!",
+    "sesudah": "Minta tolong · tolong pendek hijau monyet.",
+    "manusia": "Selamat datang!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ឆ្លើយមក។",
+    "sebelum": "keadaan datang",
+    "sesudah": "Keadaan datang.",
+    "manusia": "Jawab!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ខ្ញុំគឺជាមនុស្សស្រី ។",
+    "sebelum": "saya keu mangkok no s s srei",
+    "sesudah": "Saya keu mangkok no s s srei.",
+    "manusia": "Aku perempuan.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ចាស ។",
+    "sebelum": "ya",
+    "sesudah": "Ya.",
+    "manusia": "Iya.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "តើអ្នកឈ្មោះអ្វី?",
+    "sebelum": "taeu kamu nama apa?",
+    "sesudah": "Taeu kamu nama apa?",
+    "manusia": "Siapa namamu?",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "អូនស្រលាញ់បង។",
+    "sebelum": "realisasi n kasih bng",
+    "sesudah": "'oun kasih bng.",
+    "manusia": "aku mencintaimu",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "បងស្រលាញ់អូន។",
+    "sebelum": "bng kasih realisasi n",
+    "sesudah": "Bng kasih 'oun.",
+    "manusia": "aku mencintaimu",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "កុំបារម្ភអី ។",
+    "sebelum": "apa bukan kecemasan",
+    "sesudah": "Apa bukan kecemasan.",
+    "manusia": "Jangan khawatir",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "កុំព្រួយណា៎ ។",
+    "sebelum": "bukan na! hitam",
+    "sesudah": "Bukan na! hitam.",
+    "manusia": "Jangan khawatir",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "កុំភ័យអី ។",
+    "sebelum": "apa bukan pha y",
+    "sesudah": "Apa bukan takut.",
+    "manusia": "Jangan khawatir",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "អបអរសាទរ!",
+    "sebelum": "'b mujur sa pukul!",
+    "sesudah": "'b makan mujur sa.",
+    "manusia": "Selamat!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ចប់ហើយ !",
+    "sebelum": "akhir sudah!",
+    "sesudah": "Akhir sudah.",
+    "manusia": "Tidak sama sekali ！",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "គ្តៀនគំនិត !",
+    "sebelum": "k tien pikir!",
+    "sesudah": "K tien pikir.",
+    "manusia": "Tidak sama sekali ！",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "កប់យោបល់ !",
+    "sebelum": "leher ba pendapat!",
+    "sesudah": "Kba pendapat.",
+    "manusia": "Tidak sama sekali ！",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ស្ងាត់ !",
+    "sebelum": "s nga ta!",
+    "sesudah": "Sendiri.",
+    "manusia": "Bacot!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ស្ងាត់ភ្លាម !",
+    "sebelum": "s nga ta seketika!",
+    "sesudah": "Sendiri seketika.",
+    "manusia": "Bacot!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "អូនស្រលាញ់បង !",
+    "sebelum": "realisasi n kasih bng!",
+    "sesudah": "'oun kasih bng.",
+    "manusia": "Aku cinta kamu!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "កំពុងមើលអីហ្នឹង?",
+    "sebelum": "apa sedang ng melihat ini?",
+    "sesudah": "Apa melihat ini kampong?",
+    "manusia": "Loe lagi ngeliatin apaan sih?",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "តើអ្នកប្រាកដហេ៎ ?",
+    "sebelum": "taeu kamu brakd he!",
+    "sesudah": "Taeu kamu brakd he?",
+    "manusia": "Apa kau yakin?",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "តើប្រាកដ ?",
+    "sebelum": "taeu brakd?",
+    "sesudah": "Taeu brakd?",
+    "manusia": "Apa kau yakin?",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "តើអ្នកច្បាស់ហេ៎ ?",
+    "sebelum": "taeu kamu he! bening?",
+    "sesudah": "Taeu kamu he! bening?",
+    "manusia": "Apa kau yakin?",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ខ្ញុំស្រេកទឺក ។",
+    "sebelum": "saya s belok leher teu leher",
+    "sesudah": "Aku punya teu leher.",
+    "manusia": "Aku haus.",
+    "recall": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "sumber": "ពាក្យសម្ងាត់ គឺ « មុយរាល » ។",
+    "sebelum": "pa k ys m nga ta keu mo y berhenti l",
+    "sesudah": "Pa k ys m nga ta keu mo y ral.",
+    "manusia": "passwordnya adalah \"Muiriel\".",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ពាក្យសំងាត់ គឺ « មុយរាល » ។",
+    "sebelum": "kata sandi berhenti l keu mo y",
+    "sesudah": "Kata sandi keu mo y ral.",
+    "manusia": "passwordnya adalah \"Muiriel\".",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "លេខសម្ងាត់ គឺ « មុយរាល » ។",
+    "sebelum": "angka membayar berhenti l keu mo y",
+    "sesudah": "Angka membayar keu mo y ral.",
+    "manusia": "passwordnya adalah \"Muiriel\".",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "លេខសំងាត់ គឺ « មុយរាល » ។",
+    "sebelum": "angka sam nga ta keu mo y berhenti l",
+    "sesudah": "Angka sam nga ta keu mo y ral.",
+    "manusia": "passwordnya adalah \"Muiriel\".",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "តើឯងគិតយ៉ាងណា ?",
+    "sebelum": "bagaimana taeu kamu ke t?",
+    "sesudah": "Taeu kamu anggap bagaimana?",
+    "manusia": "Apa yang kau pikirkan?",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "តាមចិត្តអ្នក។",
+    "sebelum": "setelah hati kamu",
+    "sesudah": "Setelah hati kamu.",
+    "manusia": "Terserah padamu.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ហត់អត់ ?",
+    "sebelum": "h ta tidak?",
+    "sesudah": "Lelah tidak?",
+    "manusia": "Kamu capek?",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   }
+  ]
+ },
+ "lo": {
+  "n": 26,
+  "recall_sebelum": 0.379,
+  "recall_sesudah": 0.363,
+  "prec_sebelum": 0.315,
+  "prec_sesudah": 0.304,
+  "contoh": [
+   {
+    "sumber": "ຂ້ອຍຮັກເຈົ້າ.",
+    "sebelum": "saya.",
+    "sesudah": "Saya.",
+    "manusia": "aku mencintaimu",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ດີໃຈທີ່ຮູ້ກັບເຈົ້າ.",
+    "sebelum": "baik hati thi tahu kembali kamu.",
+    "sesudah": "Hati tahu kembali baik thi kamu.",
+    "manusia": "Senang bertemu denganmu.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ລາກ່ອນ!",
+    "sebelum": "keledai sebelumnya!",
+    "sesudah": "Keledai sebelumnya.",
+    "manusia": "Sampai jumpa!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ສະບາຍດີ",
+    "sebelum": "sumur",
+    "sesudah": "Sumur.",
+    "manusia": "Halo.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ສະບາຍດີ!",
+    "sebelum": "sumur!",
+    "sesudah": "Sumur.",
+    "manusia": "Halo!",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ຂ້ອຍອາຍຸຊາວຫ້າປີ.",
+    "sebelum": "aku umur saoha pi.",
+    "sesudah": "Aku umur saoha pi.",
+    "manusia": "Saya berumur dua puluh lima tahun.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ເຈົ້າຫຼີ້ນເປຍໂນເປັນບໍ?",
+    "sebelum": "kamu hli n basah b piano?",
+    "sesudah": "Kamu hli nep y no basah b?",
+    "manusia": "Bisakah kau bermain piano?",
+    "recall": [
+     0.25,
+     0.0
+    ]
+   },
+   {
+    "sumber": "ຂ້ອຍບໍ່ຢາກໄປໂຮງຮຽນ",
+    "sebelum": "saya byak berangkat sekolah",
+    "sesudah": "Saya berangkat sekolah byak.",
+    "manusia": "Aku tidak mau pergi ke sekolah.",
+    "recall": [
+     0.17,
+     0.17
+    ]
+   },
+   {
+    "sumber": "ຍິນດີທີ່ໄດ້ຮູ້ຈັກ.",
+    "sebelum": "senang hati thi bisa dikenal sebagai.",
+    "sesudah": "Senang bisa dikenal thi hati.",
+    "manusia": "Senang bertemu denganmu.",
+    "recall": [
+     0.33,
+     0.33
+    ]
+   },
+   {
+    "sumber": "ບໍ່ເຂົ້າໃຈ.",
+    "sebelum": "saya tidak mengerti.",
+    "sesudah": "Saya tidak mengerti.",
+    "manusia": "Aku tidak paham.",
+    "recall": [
+     0.33,
+     0.33
+    ]
+   },
+   {
+    "sumber": "ເຈົ້າຊື່ຫຍັງ?",
+    "sebelum": "apa kau nama?",
+    "sesudah": "Apa kau nama?",
+    "manusia": "Siapa nama Anda?",
+    "recall": [
+     0.33,
+     0.33
+    ]
+   },
+   {
+    "sumber": "ຂ້ອຍຢາກກິນ",
+    "sebelum": "aku mau kin",
+    "sesudah": "Aku mau kin.",
+    "manusia": "Aku ingin makan.",
+    "recall": [
+     0.33,
+     0.33
+    ]
+   },
+   {
+    "sumber": "ພວກເຮົາຕ້ອງການປະໂຫຍກທີ່ສົມບູນ",
+    "sebelum": "kita ingin bertemu kalimat thi bu n",
+    "sesudah": "Kita ingin bertemu kalimat thi bu n.",
+    "manusia": "Kami ingin kalimat lengkap.",
+    "recall": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "sumber": "ລາວອາຍຸເທົ່າໃດ?",
+    "sebelum": "dia umur berapa?",
+    "sesudah": "Dia berapa umur?",
+    "manusia": "Berapa umurnya?",
+    "recall": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "sumber": "ເຈົ້າເມື່ອຍບໍ່?",
+    "sebelum": "kamu lelah tidak?",
+    "sesudah": "Kamu lelah tidak?",
+    "manusia": "Kamu capek?",
+    "recall": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "sumber": "ຂ້ອຍຊື່ທອມ",
+    "sebelum": "nama thom",
+    "sesudah": "Nama thom.",
+    "manusia": "Nama saya Tom.",
+    "recall": [
+     0.33,
+     0.33
+    ]
+   },
+   {
+    "sumber": "ນາງຈະຂຽນຫນັງສືກ່ຽວກັບຊີວະສາດ",
+    "sebelum": "perempuan berhenti menulis buku · huruf · kitab kyvkab biologi",
+    "sesudah": "Perempuan chakh y n buku · huruf · kitab kyvkab biologi.",
+    "manusia": "Dia akan menulis buku tentang biologi.",
+    "recall": [
+     0.5,
+     0.33
+    ]
+   },
+   {
+    "sumber": "ຂ້ອຍມີແມວສອງໂຕ",
+    "sebelum": "saya ada · punya maeosongto",
+    "sesudah": "Saya ada · punya maeosongto.",
+    "manusia": "Saya punya dua ekor kucing.",
+    "recall": [
+     0.4,
+     0.4
+    ]
+   },
+   {
+    "sumber": "ລາວກຳລັງເຮັດອາຫານໃຫ້ໝາ.",
+    "sebelum": "dia sedang membuat makanan memberi anjing · xu.",
+    "sesudah": "Dia sedang membuat makanan memberi anjing · xu.",
+    "manusia": "Dia menyiapkan makanan untuk anjing-anjingnya.",
+    "recall": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "sumber": "ສະບາຍດີຕອນເຊົ້າ!",
+    "sebelum": "sumur pagi!",
+    "sesudah": "Sumur pagi.",
+    "manusia": "Selamat pagi!",
+    "recall": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "sumber": "ເຈົ້າຮຽນພາສາອັງກິດທຸກໆມື້ບໍ?",
+    "sebelum": "kamu belajar bahasa inggris setiap mue b?",
+    "sesudah": "Kamu belajar bahasa inggris setiap mue b?",
+    "manusia": "Apakah kalian belajar bahasa Inggris setiap hari?",
+    "recall": [
+     0.57,
+     0.57
+    ]
+   },
+   {
+    "sumber": "ຂ້ອຍໄປໂຮງຮຽນ",
+    "sebelum": "saya berangkat sekolah",
+    "sesudah": "Saya berangkat sekolah.",
+    "manusia": "Saya pergi ke sekolah.",
+    "recall": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "sumber": "ເຈົ້າອາຍຸຈັກປີ?",
+    "sebelum": "bagaimana kamu umur pi?",
+    "sesudah": "Bagaimana kamu umur pi?",
+    "manusia": "Kamu umur berapa?",
+    "recall": [
+     0.67,
+     0.67
+    ]
+   },
+   {
+    "sumber": "ຂ້ອຍຊື້ໝາກໄມ້ກັບຜັກຢູ່ຕະຫຼາດມື້ວານນີ້.",
+    "sebelum": "saya sue buah kembali sayuran tinggal pasar kemarin.",
+    "sesudah": "Saya tinggal pasar sue buah kembali sayuran kemarin.",
+    "manusia": "Saya membeli buah dan sayuran di pasar kemarin.",
+    "recall": [
+     0.62,
+     0.62
+    ]
+   },
+   {
+    "sumber": "ຊ່ວຍແດ່່ !",
+    "sebelum": "tolong แ d!",
+    "sesudah": "Tolong แ d.",
+    "manusia": "Tolong!",
+    "recall": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "sumber": "ອັນນີ້ແມ່ນຫຍັງ?",
+    "sebelum": "apa ini benar?",
+    "sesudah": "Apa ini benar?",
+    "manusia": "Apa ini?",
+    "recall": [
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ "tet": {
+  "n": 18,
+  "recall_sebelum": 0.38,
+  "recall_sesudah": 0.412,
+  "prec_sebelum": 0.402,
+  "prec_sesudah": 0.424,
+  "contoh": [
+   {
+    "sumber": "O nia sepatu iha ne'e.",
+    "sebelum": "kamu dia sepatu dalam enam.",
+    "sesudah": "Kamu dia sepatu di sini.",
+    "manusia": "Sepatumu ada di sini.",
+    "recall": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "sumber": "Fo o nia osan mai.",
+    "sebelum": "beri kamu dia uang mari.",
+    "sesudah": "Beri kamu dia uang mari.",
+    "manusia": "Berikan uangmu.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "Di'ak ka lae?",
+    "sebelum": "atau tidak baik?",
+    "sesudah": "Baik atau tidak?",
+    "manusia": "Bagaimana kabar Anda?",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "Lae",
+    "sebelum": "tidak",
+    "sesudah": "Tidak.",
+    "manusia": "Enggak.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "Ha'u karee.",
+    "sebelum": "saya karee.",
+    "sesudah": "Saya karee.",
+    "manusia": "Aku paham.",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "Ó iha nebee?",
+    "sebelum": "Ó dalam nebee?",
+    "sesudah": "Ó dalam nebee?",
+    "manusia": "Kamu di mana?",
+    "recall": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "sumber": "Labele fuma iha ne'e.",
+    "sebelum": "jangan asap dalam enam.",
+    "sesudah": "Jangan asap di sini.",
+    "manusia": "Jangan merokok di sini.",
+    "recall": [
+     0.25,
+     0.75
+    ]
+   },
+   {
+    "sumber": "Iha ema nain sanulu iha fatin ida nee.",
+    "sebelum": "dalam orang nain sepuluh dalam tempat satu enam.",
+    "sesudah": "Dalam orang nain sepuluh dalam tempat satu enam.",
+    "manusia": "Ada sepuluh orang di ruangan ini.",
+    "recall": [
+     0.33,
+     0.33
+    ]
+   },
+   {
+    "sumber": "O bulak ka?",
+    "sebelum": "kamu sudah atau?",
+    "sesudah": "Kamu sudah atau?",
+    "manusia": "Apakah kamu gila ?",
+    "recall": [
+     0.33,
+     0.33
+    ]
+   },
+   {
+    "sumber": "O gosta ha'u ka lae?",
+    "sebelum": "kamu suka saya atau tidak?",
+    "sesudah": "Atau kamu suka aku tidak?",
+    "manusia": "Apakah kamu suka aku?",
+    "recall": [
+     0.5,
+     0.75
+    ]
+   },
+   {
+    "sumber": "O nia oan maka ne'e Betty?",
+    "sebelum": "kamu dia anak laki-laki Betty enam?",
+    "sesudah": "Kamu dia anak laki-laki ini Betty?",
+    "manusia": "Apakah ini anak laki-lakimu, Betty?",
+    "recall": [
+     0.5,
+     0.67
+    ]
+   },
+   {
+    "sumber": "Hau presija ema ida hodi koalia.",
+    "sebelum": "aku perlu orang satu untuk bicara.",
+    "sesudah": "Aku perlu bicara orang satu untuk.",
+    "manusia": "Saya perlu seseorang untuk diajak bicara.",
+    "recall": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "sumber": "Ha'u' la komprende.",
+    "sebelum": "saya tidak paham.",
+    "sesudah": "Aku tidak paham.",
+    "manusia": "Saya tidak mengerti.",
+    "recall": [
+     0.67,
+     0.33
+    ]
+   },
+   {
+    "sumber": "Ha'u iha busa rua.",
+    "sebelum": "saya dalam kucing dua.",
+    "sesudah": "Saya dalam kucing dua.",
+    "manusia": "Saya punya dua ekor kucing.",
+    "recall": [
+     0.6,
+     0.6
+    ]
+   },
+   {
+    "sumber": "Ha'u di'ak.",
+    "sebelum": "saya baik.",
+    "sesudah": "Saya baik.",
+    "manusia": "Saya baik-baik saja.",
+    "recall": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "sumber": "Ha'u ladauk han etu.",
+    "sebelum": "saya ladauk makan nasi.",
+    "sesudah": "Saya makan nasi ladauk.",
+    "manusia": "Saya belum makan nasi.",
+    "recall": [
+     0.75,
+     0.75
+    ]
+   },
+   {
+    "sumber": "Ida, rua, tolu, hat, lima, nen, hitu, ualu, sia, sanulu.",
+    "sebelum": "satu dua tiga empat lima nen tujuh delapan sembilan sepuluh.",
+    "sesudah": "Satu dua tiga empat lima nen tujuh delapan sembilan sepuluh.",
+    "manusia": "Satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh.",
+    "recall": [
+     0.9,
+     0.9
+    ]
+   },
+   {
+    "sumber": "Ha'u' komprende!",
+    "sebelum": "saya paham!",
+    "sesudah": "Aku paham.",
+    "manusia": "Saya paham.",
+    "recall": [
+     1.0,
+     0.5
+    ]
+   }
+  ]
+ }
+}
