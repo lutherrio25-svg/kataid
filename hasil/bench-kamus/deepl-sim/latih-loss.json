@@ -1,0 +1,32 @@
+{
+  "sejarah": [
+    {
+      "epoch": 1,
+      "langkah": 1508,
+      "loss": 11.207495198641912,
+      "detik": 500.6
+    },
+    {
+      "epoch": 2,
+      "langkah": 1508,
+      "loss": 6.2909009624223176,
+      "detik": 529.3
+    },
+    {
+      "epoch": 3,
+      "langkah": 469,
+      "loss": 5.596548108912226,
+      "detik": 170.4
+    },
+    {
+      "epoch": 4,
+      "langkah": 0,
+      "loss": 0.0,
+      "detik": 0.0
+    }
+  ],
+  "langkah": 3485,
+  "parameter": 5784576,
+  "pasangan": 48234,
+  "sintetis": 11232
+}

@@ -1,0 +1,1386 @@
+{
+  "ringkasan": {
+    "mesin neural": {
+      "n": 150,
+      "recall": 0.31179958004958,
+      "prec": 0.40475795927120584,
+      "bigram": 0.1311911051911052,
+      "cocok": 3,
+      "bleu": 5.185121048787766,
+      "bleu_multi": 5.185121048787766,
+      "chrf": 21.487961531779902
+    },
+    "mesin deterministik": {
+      "n": 150,
+      "recall": 0.4570955433455431,
+      "prec": 0.44829083552612947,
+      "bigram": 0.16369221638576478,
+      "cocok": 4,
+      "bleu": 9.325188642586177,
+      "bleu_multi": 9.325188642586177,
+      "chrf": 39.74938855204153
+    },
+    "deterministik + rephrase": {
+      "n": 150,
+      "recall": 0.45576221001220973,
+      "prec": 0.44797337520866914,
+      "bigram": 0.16265517934872772,
+      "cocok": 4,
+      "bleu": 9.176424128914812,
+      "bleu_multi": 9.176424128914812,
+      "chrf": 39.60479378262013
+    }
+  },
+  "detail": [
+    {
+      "en": "Welcome to the 90s.",
+      "ref": [
+        "Selamat datang di tahun 90-an!"
+      ],
+      "neural": "Selamat Selamat yang ingin.",
+      "det": "Abad selamat.",
+      "rep": "Abad selamat."
+    },
+    {
+      "en": "Mammals are warm.",
+      "ref": [
+        "Mamalia itu berdarah panas."
+      ],
+      "neural": "M M M M.",
+      "det": "Mamalia hangat.",
+      "rep": "Mamalia hangat."
+    },
+    {
+      "en": "In my opinion, she is the most beautiful and talented actress in Türkiye.",
+      "ref": [
+        "Menurutku, dia aktris yang paling cantik dan paling berbakat di Turki."
+      ],
+      "neural": "Di, saya, saya, dan yang tidak ada yang tidak ada yang tidak ada yang yang tidak ada yang yang yang yang yang yang yang tidak ada yang yang yang.",
+      "det": "Dalam yang mana saya dia banyak cantik dan satu aktor dalam Türkiye.",
+      "rep": "Dalam yang mana saya dia banyak cantik dan satu aktor dalam Türkiye."
+    },
+    {
+      "en": "What a scorcher!",
+      "ref": [
+        "Panasnya!"
+      ],
+      "neural": "Apa yang!",
+      "det": "Apa hari.",
+      "rep": "Apa hari?"
+    },
+    {
+      "en": "A drink in a carton would be nice.",
+      "ref": [
+        "Minuman bungkus karton itu enak ya."
+      ],
+      "neural": "Kamu minum di dalam dalam dalam.",
+      "det": "Minum dalam kotak akan jadi orang.",
+      "rep": "Minum dalam kotak akan jadi orang."
+    },
+    {
+      "en": "A juice box drink would be nice.",
+      "ref": [
+        "Minuman bungkus karton itu enak ya."
+      ],
+      "neural": "Mobil Mobil Mobil yang akan yang akan.",
+      "det": "Jus minum jadi kotak akan orang.",
+      "rep": "Jus minum jadi kotak akan orang."
+    },
+    {
+      "en": "Mother was the backbone of this house.",
+      "ref": [
+        "Di rumah tangga ini ibu adalah tulang punggungnya."
+      ],
+      "neural": "M M M ini.",
+      "det": "Ibu dari rumah apa pun ini.",
+      "rep": "Ibu dari rumah apa pun ini."
+    },
+    {
+      "en": "The person was of average height.",
+      "ref": [
+        "Dia orang yang bertinggi sedang loh."
+      ],
+      "neural": "B itu.",
+      "det": "Manusia dari rata tinggi.",
+      "rep": "Manusia dari rata tinggi."
+    },
+    {
+      "en": "He is my friend, not my boyfriend.",
+      "ref": [
+        "Dia temanku, bukan pacarku."
+      ],
+      "neural": "Dia bukan bukan bukan bukan bukan.",
+      "det": "Dia teman saya tidak pacar saya.",
+      "rep": "Dia teman saya tidak pacar saya."
+    },
+    {
+      "en": "I'm a potato.",
+      "ref": [
+        "Aku kentang."
+      ],
+      "neural": "Aku lebih.",
+      "det": "Kentang galaksi.",
+      "rep": "Kentang galaksi."
+    },
+    {
+      "en": "Yeah, I have a bike.",
+      "ref": [
+        "Ya, aku punya sepeda."
+      ],
+      "neural": "Aku sudah, saya.",
+      "det": "Iya saya punya sepeda.",
+      "rep": "Iya saya punya sepeda."
+    },
+    {
+      "en": "Make sure the bandage not get wet, okay?",
+      "ref": [
+        "Perbannya tidak boleh terkena air, ya."
+      ],
+      "neural": "?",
+      "det": "Membuat yakin mendukung tidak mendapat baik basah?",
+      "rep": "Membuat yakin mendukung tidak mendapat baik basah?"
+    },
+    {
+      "en": "Who's she in the photo?",
+      "ref": [
+        "Siapa itu yang di foto?"
+      ],
+      "neural": "Siapa yang dia?",
+      "det": "Siapa s dia dalam foto?",
+      "rep": "Siapa s dia dalam foto?"
+    },
+    {
+      "en": "Every person needs sleep.",
+      "ref": [
+        "Semua orang perlu tidur."
+      ],
+      "neural": "Tidak ada yang tidur.",
+      "det": "Kata kerja setiap manusia tidur.",
+      "rep": "Kata kerja setiap manusia tidur."
+    },
+    {
+      "en": "She is my friend, not my girlfriend.",
+      "ref": [
+        "Dia temanku, bukan pacarku."
+      ],
+      "neural": "Dia bukan bukan bukan bukan.",
+      "det": "Dia teman saya tidak pacar saya.",
+      "rep": "Dia teman saya tidak pacar saya."
+    },
+    {
+      "en": "Love is more important than money.",
+      "ref": [
+        "Cinta lebih penting daripada uang."
+      ],
+      "neural": "tidak lebih lebih lebih lebih lebih.",
+      "det": "Mencintai banyak penting daripada uang.",
+      "rep": "Mencintai banyak penting daripada uang."
+    },
+    {
+      "en": "The children like to play soccer.",
+      "ref": [
+        "Anak-anak suka bermain sepak bola."
+      ],
+      "neural": "Anak- suka bermain.",
+      "det": "Anak suka bermain sepak bola.",
+      "rep": "Anak suka bermain sepak bola."
+    },
+    {
+      "en": "You must go without me.",
+      "ref": [
+        "Kalian harus pergi tanpa aku."
+      ],
+      "neural": "Kamu harus saya.",
+      "det": "Kamu harus pergi tanpa saya.",
+      "rep": "Kamu harus pergi tanpa saya."
+    },
+    {
+      "en": "I am not forcing you to do anything.",
+      "ref": [
+        "Aku tidak memaksamu melakukan apa pun."
+      ],
+      "neural": "Aku tidak akan apa-apa.",
+      "det": "Yang saya tidak melakukan apa mana kamu pun.",
+      "rep": "Yang saya tidak melakukan apa mana kamu pun."
+    },
+    {
+      "en": "Confirm that you are human.",
+      "ref": [
+        "Buktikan bahwa Anda manusia."
+      ],
+      "neural": "Aku akan.",
+      "det": "Teguh manusia kamu itu.",
+      "rep": "Teguh manusia kamu itu."
+    },
+    {
+      "en": "Nobody wants Tom there.",
+      "ref": [
+        "Tidak ada yang menginginkan Tom di sana."
+      ],
+      "neural": "Tidak ada yang ingin Tom.",
+      "det": "Apa pun ingin tom di sana.",
+      "rep": "Apa pun ingin tom di sana?"
+    },
+    {
+      "en": "Let's head west.",
+      "ref": [
+        "Ayo pergi ke barat."
+      ],
+      "neural": "Mari kita.",
+      "det": "Kepala barat bentuk jamak.",
+      "rep": "Kepala barat bentuk jamak."
+    },
+    {
+      "en": "I have the same problem as Tom.",
+      "ref": [
+        "Aku punya masalah yang sama dengan Tom."
+      ],
+      "neural": "Aku punya yang sama Tom.",
+      "det": "Saya punya masalah tom sama sama.",
+      "rep": "Saya punya masalah tom sama sama."
+    },
+    {
+      "en": "Pelé is the greatest football legend of all time.",
+      "ref": [
+        "Pelé adalah legenda sepak bola terbesar sepanjang masa."
+      ],
+      "neural": "Dia adalah adalah adalah adalah yang akan.",
+      "det": "Pelé greatest sepak bola hidup dari sepanjang.",
+      "rep": "Pelé greatest sepak bola hidup dari sepanjang."
+    },
+    {
+      "en": "What did you buy in that shop?",
+      "ref": [
+        "Apa yang kalian beli di toko itu?"
+      ],
+      "neural": "Apa yang kamu membeli",
+      "det": "Apa membeli dalam kala lampau toko kamu itu?",
+      "rep": "Apa membeli dalam kala lampau toko kamu itu?"
+    },
+    {
+      "en": "How are you faring?",
+      "ref": [
+        "Apa kabar?"
+      ],
+      "neural": "Bagaimana kamu sudah sudah sudah?",
+      "det": "Bagaimana kamu an adventure?",
+      "rep": "Bagaimana kamu an adventure?"
+    },
+    {
+      "en": "It’s better not to drink sugary beverages.",
+      "ref": [
+        "Sebaiknya hindari minum minuman manis."
+      ],
+      "neural": "Sudah tidak ada yang tidak akan.",
+      "det": "S tidak diminum makanan lebih baik bentuk jamak untuk dia.",
+      "rep": "S tidak diminum lebih baik makanan bentuk jamak untuk dia."
+    },
+    {
+      "en": "Tom didn't even ask me for permission.",
+      "ref": [
+        "Tom bahkan tidak meminta izinku."
+      ],
+      "neural": "Tom tidak bisa.",
+      "det": "Tom didn t without great variation tanya karena akses.",
+      "rep": "Tom didn t without great variation tanya karena akses."
+    },
+    {
+      "en": "What's the difference between an elephant and a lion?",
+      "ref": [
+        "Apa perbedaan antara gajah dan singa?"
+      ],
+      "neural": "Apa yang sudah",
+      "det": "Bentuk jamak antara gajah dan singa?",
+      "rep": "Bentuk jamak antara gajah dan singa?"
+    },
+    {
+      "en": "We have to work.",
+      "ref": [
+        "Kita harus bekerja."
+      ],
+      "neural": "Kita harus bekerja.",
+      "det": "Kami memiliki bekerja.",
+      "rep": "Kami memiliki bekerja."
+    },
+    {
+      "en": "I like this hotel.",
+      "ref": [
+        "Aku suka hotel ini."
+      ],
+      "neural": "Aku suka ini.",
+      "det": "Aku suka arloji ini hotel.",
+      "rep": "Aku suka arloji ini hotel."
+    },
+    {
+      "en": "She thought long and hard before saying \"yes.\" She knew her mother-in-law would make her life a living hell.",
+      "ref": [
+        "Dia berpikir panjang sebelum berkata \"ya\". Dia tahu bahwa ibu mertuanya akan menjadikan hidupnya bagai neraka."
+      ],
+      "neural": "Dia sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah sudah",
+      "det": "Dan sulit berkata ya tahu ibu akan membuat hidup dia dalam hukum hidup neraka tanpa panjang sebelum.",
+      "rep": "Dan sulit berkata ya tahu ibu akan membuat hidup dia dalam hukum hidup neraka tanpa panjang sebelum."
+    },
+    {
+      "en": "I'd like to buy some apples.",
+      "ref": [
+        "Aku ingin membeli apel."
+      ],
+      "neural": "Aku ingin membeli membeli membeli membeli",
+      "det": "Suka membeli apel beberapa ID.",
+      "rep": "Suka membeli apel beberapa ID."
+    },
+    {
+      "en": "I went to the museum.",
+      "ref": [
+        "Aku pergi ke museum."
+      ],
+      "neural": "Saya pergi ke ke.",
+      "det": "Saya pergi ke museum.",
+      "rep": "Saya pergi ke museum."
+    },
+    {
+      "en": "The envy he felt gradually turned into hatred.",
+      "ref": [
+        "Iri hati yang ia rasakan perlahan-lahan berubah menjadi kebencian."
+      ],
+      "neural": "B B B B B.",
+      "det": "Perasaan merasa lambat dia belok ke dalam kuat.",
+      "rep": "Perasaan merasa lambat dia belok ke dalam kuat."
+    },
+    {
+      "en": "He was blinded by hatred.",
+      "ref": [
+        "Ia dibutakan oleh kebencian."
+      ],
+      "neural": "Dia di sana.",
+      "det": "Dia mudah di kuat.",
+      "rep": "Dia mudah di kuat."
+    },
+    {
+      "en": "I don't know who is and isn't a spy.",
+      "ref": [
+        "Aku tidak tahu siapa yang mata-mata dan siapa yang bukan."
+      ],
+      "neural": "Aku tidak tahu dan yang tidak.",
+      "det": "Yang dan saya tahu siapa lain isn t.",
+      "rep": "Yang dan saya tahu siapa lain isn t."
+    },
+    {
+      "en": "After the appointment with the therapist, she now feels relieved.",
+      "ref": [
+        "Setelah pertemuan dengan terapis, kini dia merasa lega."
+      ],
+      "neural": "Setelah Setelah Setelah yang tidak ada yang paling.",
+      "det": "Setelah orang dengan siapa ia sekarang bentuk jamak stres.",
+      "rep": "Setelah orang dengan siapa ia sekarang bentuk jamak stres."
+    },
+    {
+      "en": "Tamajeq is the language of the ancestors.",
+      "ref": [
+        "Tamajeq adalah bahasa para leluhur."
+      ],
+      "neural": "yang ingin bahasa Jepang.",
+      "det": "Tamajeq bahasa dari bentuk jamak.",
+      "rep": "Tamajeq bahasa dari bentuk jamak."
+    },
+    {
+      "en": "Taiwan is the center of diversity for the Austronesian language family.",
+      "ref": [
+        "Taiwan adalah pusat keberagaman keluarga bahasa Austronesia."
+      ],
+      "neural": "Aku adalah adalah adalah yang akan pergi ke.",
+      "det": "Paling penting tengah dari keragaman karena bahasa bahasa keluarga.",
+      "rep": "Paling penting tengah dari keragaman karena bahasa bahasa keluarga."
+    },
+    {
+      "en": "Unfortunately, I don't have a ticket.",
+      "ref": [
+        "Sayangnya, aku tidak punya tiket."
+      ],
+      "neural": "Aku, saya tidak punya.",
+      "det": "Siapa saya punya karcis t sayangnya.",
+      "rep": "Siapa saya punya karcis t sayangnya?"
+    },
+    {
+      "en": "I like surrealist paintings.",
+      "ref": [
+        "Aku suka lukisan surealisme."
+      ],
+      "neural": "Aku suka yang tidak akan.",
+      "det": "Saya suka surealis lukisan.",
+      "rep": "Saya suka surealis lukisan."
+    },
+    {
+      "en": "I like hot dishes.",
+      "ref": [
+        "Aku suka makanan pedas."
+      ],
+      "neural": "Aku suka panas.",
+      "det": "Saya suka panas bentuk jamak.",
+      "rep": "Saya suka panas bentuk jamak."
+    },
+    {
+      "en": "I like hot food.",
+      "ref": [
+        "Aku suka makanan pedas."
+      ],
+      "neural": "Aku suka panas.",
+      "det": "Saya suka panas makanan.",
+      "rep": "Saya suka panas makanan."
+    },
+    {
+      "en": "More than seventy films were screened at the event.",
+      "ref": [
+        "Lebih dari tujuh puluh film ditayangkan di acara itu."
+      ],
+      "neural": "M M M M M.",
+      "det": "Banyak daripada tujuh puluh film kala lampau di acara.",
+      "rep": "Banyak daripada tujuh puluh film kala lampau di acara."
+    },
+    {
+      "en": "I don't know why I love him.",
+      "ref": [
+        "Aku tak tahu mengapa aku mencintainya."
+      ],
+      "neural": "Aku tidak tahu aku tidak tahu.",
+      "det": "Saya tahu mengapa aku saya cinta dia.",
+      "rep": "Saya tahu mengapa aku saya cinta dia."
+    },
+    {
+      "en": "We have too much money.",
+      "ref": [
+        "Kita punya terlalu banyak uang."
+      ],
+      "neural": "Kami banyak banyak banyak.",
+      "det": "Kami terlalu banyak uang punya.",
+      "rep": "Kami terlalu banyak uang punya."
+    },
+    {
+      "en": "Your eyes are black.",
+      "ref": [
+        "Matamu hitam."
+      ],
+      "neural": "P.",
+      "det": "Indra penglihatan hitam kamu.",
+      "rep": "Indra penglihatan hitam kamu."
+    },
+    {
+      "en": "Animals aren't people.",
+      "ref": [
+        "Binatang itu bukan manusia."
+      ],
+      "neural": "Tom tidak punya tidak orang orang orang.",
+      "det": "Hewan bentuk jamak t orang-orang.",
+      "rep": "Hewan bentuk jamak t orang-orang."
+    },
+    {
+      "en": "Dogs aren't people.",
+      "ref": [
+        "Binatang itu bukan manusia."
+      ],
+      "neural": "Jangan tidak orang orang orang orang orang orang.",
+      "det": "Anjing bentuk jamak t orang-orang.",
+      "rep": "Anjing bentuk jamak t orang-orang."
+    },
+    {
+      "en": "I'm not hungry. I just had lunch.",
+      "ref": [
+        "Saya tidak lapar. Saya baru saja makan siang."
+      ],
+      "neural": "Aku tidak lapar.",
+      "det": "Tidak lapar saya galaksi saja makan siang.",
+      "rep": "Tidak lapar saya galaksi saja makan siang."
+    },
+    {
+      "en": "Your husband isn't dead; he's still alive.",
+      "ref": [
+        "Suamimu belum mati, dia masih hidup."
+      ],
+      "neural": "Dia tidak akan tidak akan akan.",
+      "det": "Suami mati isn t kamu bentuk jamak masih hidup.",
+      "rep": "Suami mati isn t kamu bentuk jamak masih hidup."
+    },
+    {
+      "en": "Are there rabbits on the Moon?",
+      "ref": [
+        "Apakah di bulan ada kelinci?"
+      ],
+      "neural": "Apakah ada di sana di atas?",
+      "det": "Kelinci ada bulan di sana?",
+      "rep": "Kelinci ada bulan di sana?"
+    },
+    {
+      "en": "What kind of mushroom is that?",
+      "ref": [
+        "Ini jamur apa?"
+      ],
+      "neural": "Apa yang sedang yang apa?",
+      "det": "Itu ini jamur apa?",
+      "rep": "Itu ini jamur apa?"
+    },
+    {
+      "en": "I'm not going to buy this book.",
+      "ref": [
+        "Saya tidak akan membeli buku ini."
+      ],
+      "neural": "Aku tidak akan membeli buku ini.",
+      "det": "Tidak pergi membeli buku ini galaksi.",
+      "rep": "Tidak pergi membeli buku ini galaksi."
+    },
+    {
+      "en": "I won't buy this book.",
+      "ref": [
+        "Saya tidak akan membeli buku ini."
+      ],
+      "neural": "Aku tidak akan akan ini.",
+      "det": "Saya menang membeli buku t ini.",
+      "rep": "Saya menang membeli buku t ini."
+    },
+    {
+      "en": "I don't know why I love her.",
+      "ref": [
+        "Aku tak tahu mengapa aku mencintainya."
+      ],
+      "neural": "Aku tidak tahu aku tidak tahu.",
+      "det": "Saya tahu mengapa aku saya cinta dia.",
+      "rep": "Saya tahu mengapa aku saya cinta dia."
+    },
+    {
+      "en": "Are you friends of Tom's?",
+      "ref": [
+        "Apakah kalian teman-teman Tom?"
+      ],
+      "neural": "Apa kamu teman Tom?",
+      "det": "Kamu teman dari Tom's?",
+      "rep": "Kamu teman dari Tom's?"
+    },
+    {
+      "en": "The books are interesting.",
+      "ref": [
+        "Buku-bukunya menarik."
+      ],
+      "neural": "B buku.",
+      "det": "Buku menarik.",
+      "rep": "Buku menarik."
+    },
+    {
+      "en": "Take off your hat when you come in.",
+      "ref": [
+        "Lepas topimu ketika kamu masuk!"
+      ],
+      "neural": "Hari ini, kamu.",
+      "det": "Mengambil menjadi topi masuk kapan kamu kamu.",
+      "rep": "Mengambil menjadi topi masuk kapan kamu kamu."
+    },
+    {
+      "en": "Remove your hat when you enter.",
+      "ref": [
+        "Lepas topimu ketika kamu masuk!"
+      ],
+      "neural": "Jangan banyak banyak banyak.",
+      "det": "Pindah datang kapan topi kamu kamu.",
+      "rep": "Pindah datang kapan topi kamu kamu."
+    },
+    {
+      "en": "Listening a radio is a classic thing in this era.",
+      "ref": [
+        "Mendengarkan radio sudah menjadi hal klasik di zaman ini."
+      ],
+      "neural": "Dengarkan Dengarkan Dengarkan yang baik di dalam ini.",
+      "det": "Mendengarkan lain dicontoh ini hal dalam masa patut.",
+      "rep": "Mendengarkan lain dicontoh hal ini dalam masa patut."
+    },
+    {
+      "en": "I wash my face every day.",
+      "ref": [
+        "Aku mencuci mukaku setiap hari."
+      ],
+      "neural": "Aku lebih hari hari.",
+      "det": "Aku mencuci wajah saya setiap hari.",
+      "rep": "Aku mencuci wajah saya setiap hari."
+    },
+    {
+      "en": "Why did WTC 7 collapse?",
+      "ref": [
+        "Kenapa gedung WTC 7 runtuh?"
+      ],
+      "neural": "Mengapa Mengapa!",
+      "det": "Mengapa terlepas WTC kala lampau 7?",
+      "rep": "Mengapa terlepas WTC kala lampau 7?"
+    },
+    {
+      "en": "Everyone has parents.",
+      "ref": [
+        "Semua punya orang tua."
+      ],
+      "neural": "Semua orang orang orang.",
+      "det": "Semua orang memiliki orang tua.",
+      "rep": "Semua orang memiliki orang tua."
+    },
+    {
+      "en": "He's always in his room.",
+      "ref": [
+        "Dia selalu di kamarnya."
+      ],
+      "neural": "Dia selalu di dalam di dalam.",
+      "det": "Dalam dia kamar bentuk jamak selalu.",
+      "rep": "Dalam dia kamar bentuk jamak selalu."
+    },
+    {
+      "en": "She would not believe that.",
+      "ref": [
+        "Dia tidak akan percaya itu."
+      ],
+      "neural": "Dia tidak percaya itu.",
+      "det": "Dia tidak akan pikir.",
+      "rep": "Dia tidak akan pikir."
+    },
+    {
+      "en": "He would not believe it.",
+      "ref": [
+        "Dia tidak akan percaya itu."
+      ],
+      "neural": "Dia tidak percaya.",
+      "det": "Dia tidak akan percaya dia.",
+      "rep": "Dia tidak akan percaya dia."
+    },
+    {
+      "en": "I wished his death.",
+      "ref": [
+        "Aku mengharapkan kematiannya."
+      ],
+      "neural": "Aku sudah",
+      "det": "Saya harapan kematian dia.",
+      "rep": "Saya harapan kematian dia."
+    },
+    {
+      "en": "I wished death on him.",
+      "ref": [
+        "Aku mengharapkan kematiannya."
+      ],
+      "neural": "Aku tidak bisa.",
+      "det": "Saya harapan ada kematian dia.",
+      "rep": "Saya harapan ada kematian dia."
+    },
+    {
+      "en": "There are twenty-five students in my class.",
+      "ref": [
+        "Di kelasku ada dua puluh lima orang murid."
+      ],
+      "neural": "Ada banyak banyak banyak.",
+      "det": "Di sana dua puluh lima siswa di kelas saya.",
+      "rep": "Di sana dua puluh lima siswa di kelas saya."
+    },
+    {
+      "en": "I want to thank all of the fans for their support.",
+      "ref": [
+        "Aku ingin berterimakasih ke para semua penggemar untuk dukungannya."
+      ],
+      "neural": "Aku ingin orang orang orang orang.",
+      "det": "Saya mau terima kasih mendukung semua karena mereka dari bentuk jamak.",
+      "rep": "Saya mau terima kasih mendukung semua karena mereka dari bentuk jamak."
+    },
+    {
+      "en": "That's not your beer.",
+      "ref": [
+        "Itu bukan ciumu."
+      ],
+      "neural": "Itu bukan Anda Anda.",
+      "det": "Tidak bir kamu bentuk jamak.",
+      "rep": "Tidak bir kamu bentuk jamak."
+    },
+    {
+      "en": "I sold it on the black market.",
+      "ref": [
+        "Aku menjualnya di pasar ilegal."
+      ],
+      "neural": "Aku makan di-laki.",
+      "det": "Saya menjadi hitam jual dia pasar.",
+      "rep": "Saya menjadi hitam jual dia pasar."
+    },
+    {
+      "en": "Don't speak with foreign people.",
+      "ref": [
+        "Jangan bicara dengan orang asing."
+      ],
+      "neural": "Jangan berbicara berbicara.",
+      "det": "Bisa menempatkan orang-orang dengan bahasa.",
+      "rep": "Bisa menempatkan orang-orang dengan bahasa."
+    },
+    {
+      "en": "The soup is not hot anymore.",
+      "ref": [
+        "Supnya sudah tidak panas lagi."
+      ],
+      "neural": "L tidak panas.",
+      "det": "Tidak sup panas tidak lagi.",
+      "rep": "Tidak sup panas tidak lagi."
+    },
+    {
+      "en": "Tom, do you need medical attention?",
+      "ref": [
+        "Tom, apakah kamu butuh perhatian medis?"
+      ],
+      "neural": "Tom, kamu yang kamu.",
+      "det": "Kamu tidak perlu medis mental focus melakukan tom?",
+      "rep": "Kamu tidak perlu medis mental focus melakukan tom?"
+    },
+    {
+      "en": "What was going on inside you when you heard that?",
+      "ref": [
+        "Apa yang terjadi denganmu? kapan kamu mendengarnya?"
+      ],
+      "neural": "Apa yang akan yang kamu kamu?",
+      "det": "Apa pergi kapan mendengar itu kamu di dalam kamu?",
+      "rep": "Apa pergi kapan mendengar kamu itu di dalam kamu?"
+    },
+    {
+      "en": "I can hear something, but I don't know what it is.",
+      "ref": [
+        "Aku bisa mendengar sesuatu, tetapi aku tidak tahu apa itu."
+      ],
+      "neural": "Aku bisa sesuatu, saya tidak tahu apa yang tidak tahu apa yang tidak tahu apa yang tidak tahu apa yang tidak tahu apa yang tidak tahu apa yang tidak tahu apa yang tidak tahu apa yang tidak tahu apa yang bisa.",
+      "det": "Tapi aku bisa dengar siapa itu tahu t sesuatu apa.",
+      "rep": "Tapi aku bisa dengar siapa itu tahu t sesuatu apa."
+    },
+    {
+      "en": "I don't see any contradiction in that.",
+      "ref": [
+        "Saya tidak melihat kontradiksi apapun di hal itu."
+      ],
+      "neural": "Aku tidak melihat itu.",
+      "det": "Siapa lihat dalam saya t sama kontradiksi itu.",
+      "rep": "Siapa lihat dalam saya t sama kontradiksi itu?"
+    },
+    {
+      "en": "I didn't find a single picture of him smiling.",
+      "ref": [
+        "Aku tidak menemukan satu gambar apapun ketika dia sedang tersenyum."
+      ],
+      "neural": "Aku tidak menemukan menemukan menemukan.",
+      "det": "Saya menemukan apa tersenyum pun didn t pun apa dari dia.",
+      "rep": "Saya menemukan apa tersenyum pun didn t pun apa dari dia."
+    },
+    {
+      "en": "Now it's your turn to say something to me.",
+      "ref": [
+        "Sekarang ini giliranmu untuk berkata sesuatu ke aku."
+      ],
+      "neural": "Sekarang Sekarang yang ingin yang akan yang untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk untuk",
+      "det": "Sekarang dia s belok kamu ke kata sesuatu ke saya.",
+      "rep": "Sekarang dia s belok kamu ke kata sesuatu ke saya."
+    },
+    {
+      "en": "That's a difficult question, because the scope of the topic is limitless.",
+      "ref": [
+        "Itu pertanyaan susah karna cakupan topiknya sangat luas."
+      ],
+      "neural": "Itu Itu yang akan yang akan.",
+      "det": "Bentuk jamak sulit pertanyaan karena potensi dari aktual tanpa.",
+      "rep": "Bentuk jamak sulit pertanyaan karena potensi dari aktual tanpa."
+    },
+    {
+      "en": "My tea's gone cold.",
+      "ref": [
+        "Tehku akan dingin."
+      ],
+      "neural": "Ayah saya.",
+      "det": "Teh pergi s dingin saya.",
+      "rep": "Teh pergi s dingin saya."
+    },
+    {
+      "en": "If I could do it again, but differently, I would.",
+      "ref": [
+        "Jika aku bisa melakukannya lagi, tetapi kali ini beda, maka akan aku lakukan."
+      ],
+      "neural": "Jika saya bisa bisa, aku.",
+      "det": "Tetapi jika kala akan berbeda lakukan itu lampau saya lagi secara.",
+      "rep": "Tetapi jika kala akan berbeda lagi lakukan itu lampau saya secara."
+    },
+    {
+      "en": "\"They won't do that.\" \"How do you know?\"",
+      "ref": [
+        "\"Dia tidak melakukan itu.\" \"Bagaimana kamu bisa tahu?\""
+      ],
+      "neural": "\" tidak akan akan tidak akan akan tidak akan akan tidak akan tidak akan tidak akan tidak akan akan akan akan akan akan akan akan tidak akan tidak akan tidak akan akan akan akan akan akan akan akan akan akan akan akan akan akan akan akan akan akan akan akan akan akan akan akan tidak akan tidak akan tidak akan akan akan akan tidak",
+      "det": "Mereka menang bagaimana melakukan t itu tahu apa kamu.",
+      "rep": "Mereka menang bagaimana melakukan t itu tahu apa kamu."
+    },
+    {
+      "en": "He's on edge.",
+      "ref": [
+        "Dia sudah tidak kuat."
+      ],
+      "neural": "Dia.",
+      "det": "Ada tepi bentuk jamak.",
+      "rep": "Ada tepi bentuk jamak."
+    },
+    {
+      "en": "He sells sugar and salt in the shop.",
+      "ref": [
+        "Dia menjual gula dan garam di toko."
+      ],
+      "neural": "Dia menjual menjual dan dan dan dan dan dan dan dan dan dan.",
+      "det": "Dan dia menjual gula garam dalam toko.",
+      "rep": "Dan dia menjual gula garam dalam toko."
+    },
+    {
+      "en": "It's called Lake Ontario, Tom.",
+      "ref": [
+        "Itu disebut danau Ontario, Tom."
+      ],
+      "neural": "Itu adalah yang akan tidak akan.",
+      "det": "Dia memanggil Lake s Ontario tom.",
+      "rep": "Dia memanggil Lake s Ontario tom."
+    },
+    {
+      "en": "\"How did you hear about it?\" \"My wife told me.\"",
+      "ref": [
+        "\"Bagaimana kamu dengar tentang itu?\" \"Istriku berkata seperti itu kepada ku.\""
+      ],
+      "neural": "\" \" \" kamu?\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"",
+      "det": "Bagaimana bisa mendengar saya memberitahuku kamu tentang dia istri.",
+      "rep": "Bagaimana bisa mendengar saya memberitahuku kamu tentang dia istri?"
+    },
+    {
+      "en": "Why don't you care about it?",
+      "ref": [
+        "Mengapa kamu tidak peduli tentang itu?"
+      ],
+      "neural": "Mengapa kamu tidak kamu tidak kamu?",
+      "det": "Kalau siap membantunya bagaimana kamu tentang hal itu?",
+      "rep": "Kalau siap membantunya bagaimana kamu tentang hal itu?"
+    },
+    {
+      "en": "Everyone congratulates him, but no one me.",
+      "ref": [
+        "Semuanya merayakan keberhasilannya, tetapi tidak denganku."
+      ],
+      "neural": "Semua orang orang yang tidak ada yang.",
+      "det": "Semua orang tidak mudah dia tetapi satu saya.",
+      "rep": "Semua orang tidak mudah dia tetapi satu saya."
+    },
+    {
+      "en": "Enjoy your coffee, Mrs. Wolf.",
+      "ref": [
+        "Nikmati kopimu, Ibu Wolf."
+      ],
+      "neural": "Tidak ada, kopi.",
+      "det": "Menikmati kopi serigala Mrs kamu.",
+      "rep": "Menikmati kopi serigala Mrs kamu."
+    },
+    {
+      "en": "Know your place!",
+      "ref": [
+        "Ketahui tempatmu!"
+      ],
+      "neural": "K!",
+      "det": "Tahu tempat kamu.",
+      "rep": "Tahu tempat kamu."
+    },
+    {
+      "en": "This video explained Japanese grammar comprehensively.",
+      "ref": [
+        "Video ini menjelaskan tata bahasa Jepang secara sangat komprehensif."
+      ],
+      "neural": "Ini ini, ini.",
+      "det": "Ini menjelaskan tata termasuk bahasa video Jepang.",
+      "rep": "Ini menjelaskan tata termasuk bahasa video Jepang."
+    },
+    {
+      "en": "It's so hot that there's no way I can sleep without the air conditioner running.",
+      "ref": [
+        "Ini sangat panas sampai aku tidak bisa tidur tanpa pendingin ruangan yang menyala."
+      ],
+      "neural": "Ini tidak ada yang tidak bisa tidak bisa.",
+      "det": "Dia jalan saya bisa tidur pun berlari s jadi panas itu bukti tanpa air apa.",
+      "rep": "Dia jalan saya bisa tidur pun berlari s jadi panas itu bukti tanpa air apa."
+    },
+    {
+      "en": "Is this computer reliable?",
+      "ref": [
+        "Apakah komputer ini bisa diandalkan?"
+      ],
+      "neural": "Apakah ini.",
+      "det": "Komputer ini akan?",
+      "rep": "Komputer ini akan?"
+    },
+    {
+      "en": "It's difficult to use your time wisely.",
+      "ref": [
+        "Ini sangat susah untuk memakai waktumu secara bijak."
+      ],
+      "neural": "Ini adalah yang akan.",
+      "det": "Dia dimengerti menggunakan kamu s bijak waktu.",
+      "rep": "Dia dimengerti menggunakan kamu s bijak waktu."
+    },
+    {
+      "en": "Tom is always wearing the same clothes.",
+      "ref": [
+        "Tom selalu memakai baju yang sama."
+      ],
+      "neural": "Tom selalu yang sama.",
+      "det": "Tom kesabaran pakaian sama selalu.",
+      "rep": "Tom kesabaran pakaian sama selalu."
+    },
+    {
+      "en": "Why are you asking me \"why?\".",
+      "ref": [
+        "Kenapa kamu menanyaiku \"kenapa?\""
+      ],
+      "neural": "Mengapa kamu sudah sudah sudah?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"?\"",
+      "det": "Mengapa minta saya kamu kenapa.",
+      "rep": "Mengapa minta saya kamu kenapa?"
+    },
+    {
+      "en": "Tom asked me where I got this.",
+      "ref": [
+        "Tom bertanya padaku dimanakah aku mendapatkan ini."
+      ],
+      "neural": "Tom lebih saya ini.",
+      "det": "Tom meminta saya harus ini di mana saya.",
+      "rep": "Tom meminta saya harus ini di mana saya."
+    },
+    {
+      "en": "Do you want some pumpkin pie?",
+      "ref": [
+        "Apa kamu mau beberapa potong kue pai?"
+      ],
+      "neural": "Apa kau ingin kamu.",
+      "det": "Melakukan apa pun beberapa kamu babak?",
+      "rep": "Melakukan apa pun beberapa kamu babak?"
+    },
+    {
+      "en": "Customer is king.",
+      "ref": [
+        "Pembeli adalah raja."
+      ],
+      "neural": "B B B.",
+      "det": "Pelanggan raja.",
+      "rep": "Pelanggan raja."
+    },
+    {
+      "en": "We can go after lunch.",
+      "ref": [
+        "Kita bisa pergi setelah makan siang."
+      ],
+      "neural": "Kita bisa makan makan makan.",
+      "det": "Kita bisa pergi makan siang setelah.",
+      "rep": "Kita bisa pergi makan siang setelah."
+    },
+    {
+      "en": "Tom likes to make paper airplanes.",
+      "ref": [
+        "Tom suka membuat pesawat kertas."
+      ],
+      "neural": "Tom suka yang ingin.",
+      "det": "Tom suka membuat pesawat kertas.",
+      "rep": "Tom suka membuat pesawat kertas."
+    },
+    {
+      "en": "Tom slowly looked around the room.",
+      "ref": [
+        "Tom melihat sekitar ruangan secara perlahan."
+      ],
+      "neural": "Tom sudah sudah.",
+      "det": "Tom tertutup kamar kala lampau perlahan.",
+      "rep": "Tom tertutup kamar kala lampau perlahan."
+    },
+    {
+      "en": "I am counting on you.",
+      "ref": [
+        "Aku mengandalkanmu."
+      ],
+      "neural": "Aku sudah sudah sudah.",
+      "det": "Saya menghitung ada kamu.",
+      "rep": "Saya menghitung ada kamu."
+    },
+    {
+      "en": "Tom speaks French, too.",
+      "ref": [
+        "Tom juga bisa bahasa Prancis."
+      ],
+      "neural": "Tom bisa bahasa Prancis.",
+      "det": "Tom berbicara juga belajar bahasa prancis.",
+      "rep": "Tom berbicara juga belajar bahasa prancis."
+    },
+    {
+      "en": "The law says that all men are equal.",
+      "ref": [
+        "Peraturan mengatakan bahwa setiap warga negara sama."
+      ],
+      "neural": "B B B B yang akan.",
+      "det": "Hukum mengatakan sama semua itu pria.",
+      "rep": "Hukum mengatakan sama semua itu pria."
+    },
+    {
+      "en": "If I was born again, I'd like to be a cat.",
+      "ref": [
+        "Jika aku bisa terlahir kembali, aku ingin jadi kucing."
+      ],
+      "neural": "Jika aku lahir, aku akan, aku.",
+      "det": "Jika kelahiran suka lagi jadi kucing saya ID.",
+      "rep": "Jika kelahiran suka lagi jadi kucing saya ID."
+    },
+    {
+      "en": "I continued talking.",
+      "ref": [
+        "Saya terus berbicara."
+      ],
+      "neural": "Aku sedang sedang.",
+      "det": "Saya berbicara setelah.",
+      "rep": "Saya berbicara setelah."
+    },
+    {
+      "en": "She cried herself to sleep.",
+      "ref": [
+        "Dia menangis hingga tertidur."
+      ],
+      "neural": "Dia ingin tidur.",
+      "det": "Dia menangis tidur kata kerja.",
+      "rep": "Dia menangis tidur kata kerja."
+    },
+    {
+      "en": "They haven't come back home yet.",
+      "ref": [
+        "Mereka belum pulang ke rumah."
+      ],
+      "neural": "Mereka belum kembali.",
+      "det": "Mereka datang punggung laut rumah belum t.",
+      "rep": "Mereka datang punggung laut rumah belum t."
+    },
+    {
+      "en": "There's no need to shout.",
+      "ref": [
+        "Kamu tidak perlu berteriak"
+      ],
+      "neural": "Tidak ada yang perlu.",
+      "det": "Tidak perlu berteriak bentuk jamak.",
+      "rep": "Tidak perlu berteriak bentuk jamak."
+    },
+    {
+      "en": "We talked on the telephone.",
+      "ref": [
+        "Kami berbicara melalui telepon."
+      ],
+      "neural": "Kami tidak bisa di atas.",
+      "det": "Kami berbicara ada telepon.",
+      "rep": "Kami berbicara ada telepon."
+    },
+    {
+      "en": "How do you call this vegetable in English?",
+      "ref": [
+        "Apa bahasa Inggrisnya sayuran ini?"
+      ],
+      "neural": "Bagaimana kamu sudah sudah ini?",
+      "det": "Bagaimana melakukan menelepon kamu bahasa inggrisnya sayuran ini?",
+      "rep": "Bagaimana melakukan menelepon kamu bahasa inggrisnya sayuran ini?"
+    },
+    {
+      "en": "What language is spoken in America?",
+      "ref": [
+        "Bahasa apa yang digunakan di Amerika Serikat"
+      ],
+      "neural": "Apa yang baik?",
+      "det": "Apa bahasa di amerika?",
+      "rep": "Apa bahasa di amerika?"
+    },
+    {
+      "en": "No need to be bothered, brother.",
+      "ref": [
+        "Tidak perlu repot-repot abang."
+      ],
+      "neural": "Tidak ada yang bisa.",
+      "det": "Tidak perlu jadi akan saudara laki-laki.",
+      "rep": "Tidak perlu jadi akan saudara laki-laki."
+    },
+    {
+      "en": "You need to go to bed.",
+      "ref": [
+        "Kau harus pergi tidur sekarang."
+      ],
+      "neural": "Kamu harus pergi.",
+      "det": "Kamu tidak perlu pergi tidur.",
+      "rep": "Kamu tidak perlu pergi tidur."
+    },
+    {
+      "en": "Is he Tom?",
+      "ref": [
+        "Apakah dia Tom?"
+      ],
+      "neural": "Apakah dia Tom?",
+      "det": "Dia tom?",
+      "rep": "Dia tom?"
+    },
+    {
+      "en": "New Year's arriving.",
+      "ref": [
+        "Tahun baru segera tiba."
+      ],
+      "neural": "Tidak ada yang akan.",
+      "det": "Baru tiba tahun.",
+      "rep": "Baru tiba tahun."
+    },
+    {
+      "en": "What did I eat?",
+      "ref": [
+        "Apa yang kau makan?"
+      ],
+      "neural": "Apa yang makan?",
+      "det": "Apa makan lampau kala saya?",
+      "rep": "Apa makan lampau kala saya?"
+    },
+    {
+      "en": "Excuse me.",
+      "ref": [
+        "Permisi."
+      ],
+      "neural": "Aku padaku.",
+      "det": "Permisi.",
+      "rep": "Permisi."
+    },
+    {
+      "en": "You see?",
+      "ref": [
+        "Kamu masih belum mengerti?"
+      ],
+      "neural": "Kamu melihat?",
+      "det": "Kamu lihat?",
+      "rep": "Kamu lihat?"
+    },
+    {
+      "en": "No, I did not write this.",
+      "ref": [
+        "Tidak, saya tidak menulis ini."
+      ],
+      "neural": "Tidak, saya tidak!",
+      "det": "Saya tidak tidak menulis ini kala lampau.",
+      "rep": "Saya tidak menulis kala ini lampau."
+    },
+    {
+      "en": "We aren't going to stop them.",
+      "ref": [
+        "Kami tidak akan menghentikan mereka."
+      ],
+      "neural": "Kami tidak akan mereka.",
+      "det": "Kita pergi jamak berhenti mereka bentuk t.",
+      "rep": "Kita pergi jamak berhenti mereka bentuk t."
+    },
+    {
+      "en": "Take hold of the rope.",
+      "ref": [
+        "Pegang talinya."
+      ],
+      "neural": "ini lebih dari",
+      "det": "Mengambil pegang dari tali.",
+      "rep": "Mengambil pegang dari tali."
+    },
+    {
+      "en": "All the windows face south.",
+      "ref": [
+        "Semua jendelanya menghadap ke selatan."
+      ],
+      "neural": "Semua orang orang orang orang.",
+      "det": "Semua jendela hadapan selatan.",
+      "rep": "Semua jendela hadapan selatan."
+    },
+    {
+      "en": "Tom is nervous.",
+      "ref": [
+        "Tom gugup."
+      ],
+      "neural": "Tom.",
+      "det": "Tom gugup.",
+      "rep": "Tom gugup."
+    },
+    {
+      "en": "Penicillin was discovered by accident.",
+      "ref": [
+        "Penisilin ditemukan secara tidak sengaja."
+      ],
+      "neural": "punya yang sedang di dalam dalam dalam.",
+      "det": "Penisilin menemukan di kecelakaan.",
+      "rep": "Penisilin menemukan di kecelakaan."
+    },
+    {
+      "en": "The weather has been good until today.",
+      "ref": [
+        "Sampai hari ini cuacanya selalu dalam keadaan baik."
+      ],
+      "neural": "T T ini hari ini.",
+      "det": "Cuaca sampai hari ini selalu dalam keadaan.",
+      "rep": "Cuaca sampai hari ini selalu dalam keadaan."
+    },
+    {
+      "en": "Tom is big.",
+      "ref": [
+        "Tom besar."
+      ],
+      "neural": "Tom.",
+      "det": "Tom besar.",
+      "rep": "Tom besar."
+    },
+    {
+      "en": "She is always smoking.",
+      "ref": [
+        "Dia selalu merokok."
+      ],
+      "neural": "Dia selalu merokok.",
+      "det": "Dia merokok selalu.",
+      "rep": "Dia merokok selalu."
+    },
+    {
+      "en": "The wind is blowing from the east.",
+      "ref": [
+        "Angin bertiup dari arah timur."
+      ],
+      "neural": "L L L L dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari dari",
+      "det": "Angin bertiup dari timur.",
+      "rep": "Angin bertiup dari timur."
+    },
+    {
+      "en": "Tom sat at his desk reading a report.",
+      "ref": [
+        "Tom duduk membaca laporan di mejanya."
+      ],
+      "neural": "Tom di dalam dalam dalam dalam dalam.",
+      "det": "Tom duduk membaca ambil di meja dia.",
+      "rep": "Tom duduk membaca ambil di meja dia."
+    },
+    {
+      "en": "I should think you are in the wrong.",
+      "ref": [
+        "Aku pikir kau salah."
+      ],
+      "neural": "Aku harus yang kamu salah salah.",
+      "det": "Seharusnya saya pikir dalam salah kamu.",
+      "rep": "Seharusnya saya pikir dalam salah kamu."
+    },
+    {
+      "en": "Eat, while it's still hot.",
+      "ref": [
+        "Makanlah selagi masih panas."
+      ],
+      "neural": ", ya, itu.",
+      "det": "Sementara makan dia s masih panas.",
+      "rep": "Sementara makan dia s masih panas."
+    },
+    {
+      "en": "The nearest post office is in Cavendon Road.",
+      "ref": [
+        "Kantor pos terdekat ada di jalan Cavendon."
+      ],
+      "neural": "B B B B B.",
+      "det": "Terdekat tanah jalan dalam kantor Cavendon.",
+      "rep": "Terdekat tanah jalan dalam kantor Cavendon."
+    },
+    {
+      "en": "Please shut the door behind you.",
+      "ref": [
+        "Tolong tutup pintu di belakangmu."
+      ],
+      "neural": "Tolong Tolong yang pintu.",
+      "det": "Tolong dekat pintu di belakangmu.",
+      "rep": "Tolong dekat pintu di belakangmu."
+    },
+    {
+      "en": "I am learning Korean.",
+      "ref": [
+        "Aku sedang belajar bahasa Korea."
+      ],
+      "neural": "Aku belajar bahasa.",
+      "det": "Saya belajar bahasa.",
+      "rep": "Saya belajar bahasa."
+    },
+    {
+      "en": "Why are you looking so sad?",
+      "ref": [
+        "Mengapa kamu terlihat begitu sedih?"
+      ],
+      "neural": "Mengapa kamu mencari mencari?",
+      "det": "Mengapa melihat begitu kamu sedih?",
+      "rep": "Mengapa melihat begitu kamu sedih?"
+    },
+    {
+      "en": "That'll remain our secret.",
+      "ref": [
+        "Itu akan tetap menjadi rahasia kita."
+      ],
+      "neural": "Itu akan pergi ke kita.",
+      "det": "Akan itu tetap rahasia kita.",
+      "rep": "Akan itu tetap rahasia kita."
+    },
+    {
+      "en": "Tom has just come back from Boston.",
+      "ref": [
+        "Tom baru saja kembali dari Boston."
+      ],
+      "neural": "Tom baru baru baru.",
+      "det": "Datang punggung tom baru saja dari boston.",
+      "rep": "Datang punggung tom baru saja dari boston."
+    },
+    {
+      "en": "She has a strong wish to work as an interpreter.",
+      "ref": [
+        "Dia memiliki keinginan yang kuat untuk bekerja sebagai seorang penerjemah."
+      ],
+      "neural": "Dia punya yang ingin yang bisa.",
+      "det": "Dia bekerja sama kuat air muka penerjemah.",
+      "rep": "Dia bekerja sama kuat air muka penerjemah."
+    },
+    {
+      "en": "That's my bed.",
+      "ref": [
+        "Itu tempat tidurku."
+      ],
+      "neural": "Itu yang akan.",
+      "det": "Tempat tidur saya bentuk jamak.",
+      "rep": "Tempat tidur saya bentuk jamak."
+    },
+    {
+      "en": "Tom pointed to the chair next to his.",
+      "ref": [
+        "Tom menunjuk kursi disebelahnya."
+      ],
+      "neural": "Tom.",
+      "det": "Kursi berikutnya tom menunjuk dia.",
+      "rep": "Kursi berikutnya tom menunjuk dia."
+    },
+    {
+      "en": "That's none of your business.",
+      "ref": [
+        "Ini bukan urusanmu."
+      ],
+      "neural": "Itu bukan bukan.",
+      "det": "Urusanmu bisnis kamu bentuk jamak.",
+      "rep": "Urusanmu bisnis kamu bentuk jamak."
+    },
+    {
+      "en": "\"Thanks for the help.\" \"Don't mention it.\"",
+      "ref": [
+        "\"Terima kasih karena kamu tolong saya.\" \"Terima kasih kembali.\""
+      ],
+      "neural": "\" ada yang akan tidak akan akan tidak akan akan.",
+      "det": "Karena terima kasih menolong siapa t apa pun dia.",
+      "rep": "Karena terima kasih menolong siapa t apa pun dia."
+    },
+    {
+      "en": "I frequently think about my mother who passed away.",
+      "ref": [
+        "Aku sering kali memikirkan ibuku yang telah meninggal."
+      ],
+      "neural": "Aku rasa-benar yang akan.",
+      "det": "Siapa meninggal sering arah saya pikirkan ibu saya.",
+      "rep": "Siapa meninggal sering arah saya pikirkan ibu saya?"
+    },
+    {
+      "en": "Did I answer correctly?",
+      "ref": [
+        "Apakah jawaban saya benar?"
+      ],
+      "neural": "Apakah saya benar?",
+      "det": "Kala lampau jawaban saya dengan benar?",
+      "rep": "Kala lampau jawaban saya dengan benar?"
+    }
+  ]
+}
