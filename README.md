@@ -13,7 +13,7 @@ Mesin terjemahan deterministik 6 bahasa (**id · en · ja · zh · ko · ru**) y
 | Metrik | Nilai |
 |---|---|
 | Kata (`01-kata`) | **4.219.732** (terurut T1 **91.482** > T2 **195.220** > T3 **3.713.679**) |
-| Arti terverifikasi (`07`) | **159.583** makna tunggal (07⊆01) |
+| Arti terverifikasi (`07`) | **159.584** makna tunggal (07⊆01) |
 | Kalimat (`02`) | **34.333** (taat pola hukum) |
 | Baris kandidat mesin (`03`) | **6.358.970** jsonl + **299.983** baris kandidat md (glosa·WSD·frasa) |
 | Label + POS (`04`) | **1.008.594** label + **1.636.583** POS (ja label **641.232**) |
@@ -140,6 +140,7 @@ Selesai: Tahap C [distilasi frasa guru] · Tahap E [rilis v1.0.0] — lihat Riwa
 | 2026-12-19 | **RILIS v1.0.0** [github.com/lutherrio25-svg/kataid/releases/tag/v1.0.0]: sterilitas Lite LOLOS [33 berkas, nol pola terlarang] · wheel `kataid` import terbukti · 4 aset [lite 11,4 MB · full 339 MB · SHA256SUMS] |
 | 2026-12-19 | **Tahap C — distilasi OPUS-MT**: 8.421 frasa guru [ja +3.048 · tl +1.774 · ru +1.858 · ko +1.741] · auto-rollback jujur [vi/th/zh dibuang — F1 turun] · bench campuran tipis [recall −0,001 · prec +0,001 · bigram +0,003] |
 | 2026-12-19 | **Gelombang T1-80 tahap-4**: **ja 63,9→81,5%** [tembus 80%, +1.763] · 07 = 217.147 [kini 217.177] · sisa gap ko/zh/th tanpa glosa tersaring [jujur] |
+| 2026-12-20 | **Bitext matriks 6×6**: 9,65 juta pasangan bersih [TED2020·WikiMatrix·ParaCrawl·NLLB·CCMatrix·CCAligned] -> 01 4.000.381→**4.219.732** · korpus-paralel +600rb baris · fix 3-bug [longest-match frasa, lemmatiser ko, beam zh] · gerbang 8/8 |
 | 2026-12-19 | **Penghalus kalimat neural-style** [rephrase.py, deterministik tanpa jaringan]: sacreBLEU 5,8→**7,6** · recall 0,540 terjaga · struktur ja [pro-drop · SOV→SVO · komposit `流れ星`→bintang jatuh] |
 | 2026-12-19 | **Panen sastra ja**: Aozora Bunko 1.233 karya [domain publik] + Wiktionary sastra — `こなごな`→serpihan kecil · `しじま`→keheningan · +21 entri tersaring |
 | 2026-12-19 | **Multi-referensi** [dua kunci: baku + santai] + **portal verifikasi penutur** [docs/verifikasi + 13 lembar] + label sumber dinetralkan |
