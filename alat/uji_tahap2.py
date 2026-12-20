@@ -39,9 +39,11 @@ for nama, kode in NAMA.items():
     n_p1 = n_p2 = n_p3 = 0
     gagal1, gagal2 = [], []
     # P1: label kata -> harus utuh di output tokenisasi
-    for w in sorted(lab, key=len, reverse=True)[:40]:
-        if " " in w:
-            continue                     # multi-kata: bukan kasus pemecahan
+    # [2026-12-20] sampling diperbaiki: filter KATA TUNGGAL dulu baru ambil 40
+    # terpanjang — sebelumnya 40 terpanjang = frasa multi-kata semua ->
+    # ru/id lolos kosong [0/0 vakum] meski label berisi 14rb+
+    satu = [w for w in lab if " " not in w and "-" not in w]  # [2026-12-20] label berhubung-silang = adjektiva majemuk [mis. алеутско-лисьевский] — pemisahan tanda hubung MEMANG benar, bukan kasus pemecahan
+    for w in sorted(satu, key=len, reverse=True)[:40]:
         if kode in ("ja", "zh", "ko", "ru"):
             toks = T.tokenisasi(kode, w)
             if w in toks:
